@@ -10708,5 +10708,515 @@
     "answer": 0,
     "explanation": "A eficácia horizontal reconhece que direitos fundamentais também podem produzir efeitos nas relações privadas.",
     "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "O controle de constitucionalidade tem por fundamento:",
+    "options": [
+      "a supremacia da Constituição e a necessidade de compatibilidade das normas inferiores com ela",
+      "a prevalência automática da lei mais recente",
+      "a subordinação da Constituição às leis complementares",
+      "a competência exclusiva do Poder Executivo",
+      "a impossibilidade de controle de atos normativos"
+    ],
+    "answer": 0,
+    "explanation": "O controle assegura a supremacia constitucional, afastando normas incompatíveis com a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "No controle difuso, a questão constitucional é apreciada:",
+    "options": [
+      "necessariamente em ação direta proposta por legitimado do art. 103",
+      "como questão incidental em um caso concreto submetido ao Judiciário",
+      "apenas pelo Senado Federal",
+      "exclusivamente pelo STF em processo abstrato",
+      "somente antes da publicação da lei"
+    ],
+    "answer": 1,
+    "explanation": "O controle difuso surge em caso concreto, quando a constitucionalidade é relevante para a solução da controvérsia.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A cláusula de reserva de plenário, prevista no art. 97 da Constituição, exige que:",
+    "options": [
+      "qualquer juiz singular submeta toda dúvida constitucional ao Senado",
+      "somente o plenário ou órgão especial dos tribunais declare a inconstitucionalidade, pelo voto da maioria absoluta de seus membros",
+      "a declaração de inconstitucionalidade seja unânime",
+      "o STF autorize previamente todos os tribunais",
+      "a turma julgadora seja composta por todos os desembargadores"
+    ],
+    "answer": 1,
+    "explanation": "Nos tribunais, a declaração de inconstitucionalidade exige maioria absoluta do plenário ou órgão especial, ressalvadas hipóteses reconhecidas pela jurisprudência.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A ação direta de inconstitucionalidade (ADI), no âmbito federal, tem por objeto:",
+    "options": [
+      "lei ou ato normativo federal ou estadual em face da Constituição Federal",
+      "qualquer ato municipal em face da Constituição Federal, diretamente",
+      "decisões judiciais transitadas em julgado",
+      "contratos administrativos individuais",
+      "normas anteriores à Constituição de 1988, para declarar sua inconstitucionalidade originária"
+    ],
+    "answer": 0,
+    "explanation": "A ADI perante o STF alcança leis e atos normativos federais ou estaduais posteriores à Constituição, em confronto com ela.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A ação declaratória de constitucionalidade (ADC) pode ter por objeto:",
+    "options": [
+      "lei ou ato normativo estadual",
+      "lei ou ato normativo federal",
+      "lei municipal em face da Constituição Estadual",
+      "qualquer decisão administrativa",
+      "norma constitucional originária"
+    ],
+    "answer": 1,
+    "explanation": "A ADC perante o STF tem por objeto lei ou ato normativo federal e pressupõe controvérsia judicial relevante.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A arguição de descumprimento de preceito fundamental (ADPF) possui caráter subsidiário, o que significa que:",
+    "options": [
+      "somente pode ser ajuizada por cidadão",
+      "não será admitida quando houver outro meio eficaz de sanar a lesividade",
+      "substitui automaticamente a ADI",
+      "exige sempre decisão judicial anterior do STF",
+      "somente alcança leis federais"
+    ],
+    "answer": 1,
+    "explanation": "A Lei 9.882/1999 prevê a subsidiariedade: a ADPF não é cabível quando houver outro meio eficaz para sanar a lesividade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "Entre os legitimados para propor ADI e ADC perante o STF está:",
+    "options": [
+      "qualquer eleitor individualmente",
+      "o Conselho Federal da Ordem dos Advogados do Brasil",
+      "qualquer associação local, independentemente de requisitos",
+      "um juiz de primeiro grau em nome próprio",
+      "qualquer partido político sem representação no Congresso"
+    ],
+    "answer": 1,
+    "explanation": "O Conselho Federal da OAB integra o rol do art. 103, sem exigência de pertinência temática.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A pertinência temática é exigida, em regra, de legitimados especiais porque:",
+    "options": [
+      "devem demonstrar relação entre suas finalidades ou interesses institucionais e o objeto impugnado",
+      "todos os legitimados precisam comprovar prejuízo financeiro pessoal",
+      "o STF exige autorização do Congresso",
+      "é requisito exclusivo para partidos políticos",
+      "substitui a necessidade de capacidade postulatória"
+    ],
+    "answer": 0,
+    "explanation": "Governadores, mesas legislativas e confederações sindicais ou entidades de classe de âmbito nacional, entre outros, submetem-se à pertinência temática.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "No controle concentrado federal, a competência originária para processar e julgar ADI contra lei federal em face da Constituição Federal é:",
+    "options": [
+      "do Superior Tribunal de Justiça",
+      "do Supremo Tribunal Federal",
+      "do Tribunal de Contas da União",
+      "do Senado Federal",
+      "do Tribunal Regional Federal competente"
+    ],
+    "answer": 1,
+    "explanation": "Compete ao STF exercer o controle concentrado federal de constitucionalidade nos termos do art. 102, I, a.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A decisão definitiva de mérito proferida pelo STF em ADI e ADC produz, em regra:",
+    "options": [
+      "efeitos apenas entre as partes e sem força vinculante",
+      "eficácia contra todos e efeito vinculante em relação aos órgãos indicados na Constituição",
+      "efeitos apenas após aprovação do Senado",
+      "efeitos restritos ao Poder Judiciário estadual",
+      "efeitos condicionados à sanção presidencial"
+    ],
+    "answer": 1,
+    "explanation": "O art. 102, § 2º, prevê eficácia contra todos e efeito vinculante em relação aos demais órgãos do Judiciário e à Administração Pública.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A modulação temporal dos efeitos de decisão em controle concentrado pode ser adotada pelo STF:",
+    "options": [
+      "por maioria simples, sem justificativa",
+      "por dois terços de seus membros, por razões de segurança jurídica ou excepcional interesse social",
+      "apenas com autorização do Congresso Nacional",
+      "somente em controle difuso",
+      "sempre que solicitada pelo chefe do Executivo"
+    ],
+    "answer": 1,
+    "explanation": "A Lei 9.868/1999 admite modulação por maioria de dois terços, diante de segurança jurídica ou excepcional interesse social.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A ação direta de inconstitucionalidade por omissão (ADO) destina-se a:",
+    "options": [
+      "corrigir omissão inconstitucional na adoção de medida necessária à efetividade de norma constitucional",
+      "anular sentença judicial por erro de julgamento",
+      "revisar emenda constitucional por vício de mérito",
+      "substituir mandado de segurança individual",
+      "questionar exclusivamente leis municipais"
+    ],
+    "answer": 0,
+    "explanation": "A ADO enfrenta omissão total ou parcial que inviabiliza a efetividade de norma constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "O mandado de injunção é cabível quando:",
+    "options": [
+      "a falta de norma regulamentadora torna inviável o exercício de direitos e liberdades constitucionais ou prerrogativas ligadas à nacionalidade, soberania e cidadania",
+      "há qualquer discordância com uma lei vigente",
+      "se pretende retirar abstratamente uma lei do ordenamento",
+      "há necessidade de revisar decisão administrativa discricionária",
+      "se questiona exclusivamente a constitucionalidade de lei em tese"
+    ],
+    "answer": 0,
+    "explanation": "O mandado de injunção tutela situação concreta em que a ausência de regulamentação impede o exercício de direitos constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "No controle difuso, a declaração de inconstitucionalidade por órgão fracionário de tribunal:",
+    "options": [
+      "é livre, ainda que o plenário nunca tenha examinado a questão",
+      "deve observar a reserva de plenário, salvo quando já houver pronunciamento do plenário do próprio tribunal ou do STF sobre a questão",
+      "depende de autorização do Senado em todos os casos",
+      "somente pode ocorrer em ação direta",
+      "é vedada em qualquer hipótese"
+    ],
+    "answer": 1,
+    "explanation": "A Súmula Vinculante 10 e o art. 97 impedem órgão fracionário de afastar norma por fundamento constitucional sem observar a reserva de plenário, ressalvada prévia decisão pertinente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A declaração de inconstitucionalidade de lei municipal em face da Constituição Federal:",
+    "options": [
+      "é objeto de ADI perante o STF, como regra geral",
+      "não pode ser examinada em controle difuso",
+      "não é objeto de ADI federal perante o STF, mas pode ser discutida incidentalmente e, em hipóteses cabíveis, por ADPF",
+      "compete exclusivamente ao Senado",
+      "é matéria administrativa sem controle judicial"
+    ],
+    "answer": 2,
+    "explanation": "A ADI federal não abrange lei municipal diretamente perante a Constituição Federal; permanecem possíveis vias como controle difuso e ADPF, observados seus requisitos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "O controle de constitucionalidade tem por fundamento:",
+    "options": [
+      "a supremacia da Constituição e a necessidade de compatibilidade das normas inferiores com ela",
+      "a prevalência automática da lei mais recente",
+      "a subordinação da Constituição às leis complementares",
+      "a competência exclusiva do Poder Executivo",
+      "a impossibilidade de controle de atos normativos"
+    ],
+    "answer": 0,
+    "explanation": "O controle assegura a supremacia constitucional, afastando normas incompatíveis com a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "No controle difuso, a questão constitucional é apreciada:",
+    "options": [
+      "necessariamente em ação direta proposta por legitimado do art. 103",
+      "como questão incidental em um caso concreto submetido ao Judiciário",
+      "apenas pelo Senado Federal",
+      "exclusivamente pelo STF em processo abstrato",
+      "somente antes da publicação da lei"
+    ],
+    "answer": 1,
+    "explanation": "O controle difuso surge em caso concreto, quando a constitucionalidade é relevante para a solução da controvérsia.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A cláusula de reserva de plenário, prevista no art. 97 da Constituição, exige que:",
+    "options": [
+      "qualquer juiz singular submeta toda dúvida constitucional ao Senado",
+      "somente o plenário ou órgão especial dos tribunais declare a inconstitucionalidade, pelo voto da maioria absoluta de seus membros",
+      "a declaração de inconstitucionalidade seja unânime",
+      "o STF autorize previamente todos os tribunais",
+      "a turma julgadora seja composta por todos os desembargadores"
+    ],
+    "answer": 1,
+    "explanation": "Nos tribunais, a declaração de inconstitucionalidade exige maioria absoluta do plenário ou órgão especial, ressalvadas hipóteses reconhecidas pela jurisprudência.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A ação direta de inconstitucionalidade (ADI), no âmbito federal, tem por objeto:",
+    "options": [
+      "lei ou ato normativo federal ou estadual em face da Constituição Federal",
+      "qualquer ato municipal em face da Constituição Federal, diretamente",
+      "decisões judiciais transitadas em julgado",
+      "contratos administrativos individuais",
+      "normas anteriores à Constituição de 1988, para declarar sua inconstitucionalidade originária"
+    ],
+    "answer": 0,
+    "explanation": "A ADI perante o STF alcança leis e atos normativos federais ou estaduais posteriores à Constituição, em confronto com ela.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A ação declaratória de constitucionalidade (ADC) pode ter por objeto:",
+    "options": [
+      "lei ou ato normativo estadual",
+      "lei ou ato normativo federal",
+      "lei municipal em face da Constituição Estadual",
+      "qualquer decisão administrativa",
+      "norma constitucional originária"
+    ],
+    "answer": 1,
+    "explanation": "A ADC perante o STF tem por objeto lei ou ato normativo federal e pressupõe controvérsia judicial relevante.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A arguição de descumprimento de preceito fundamental (ADPF) possui caráter subsidiário, o que significa que:",
+    "options": [
+      "somente pode ser ajuizada por cidadão",
+      "não será admitida quando houver outro meio eficaz de sanar a lesividade",
+      "substitui automaticamente a ADI",
+      "exige sempre decisão judicial anterior do STF",
+      "somente alcança leis federais"
+    ],
+    "answer": 1,
+    "explanation": "A Lei 9.882/1999 prevê a subsidiariedade: a ADPF não é cabível quando houver outro meio eficaz para sanar a lesividade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "Entre os legitimados para propor ADI e ADC perante o STF está:",
+    "options": [
+      "qualquer eleitor individualmente",
+      "o Conselho Federal da Ordem dos Advogados do Brasil",
+      "qualquer associação local, independentemente de requisitos",
+      "um juiz de primeiro grau em nome próprio",
+      "qualquer partido político sem representação no Congresso"
+    ],
+    "answer": 1,
+    "explanation": "O Conselho Federal da OAB integra o rol do art. 103, sem exigência de pertinência temática.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A pertinência temática é exigida, em regra, de legitimados especiais porque:",
+    "options": [
+      "devem demonstrar relação entre suas finalidades ou interesses institucionais e o objeto impugnado",
+      "todos os legitimados precisam comprovar prejuízo financeiro pessoal",
+      "o STF exige autorização do Congresso",
+      "é requisito exclusivo para partidos políticos",
+      "substitui a necessidade de capacidade postulatória"
+    ],
+    "answer": 0,
+    "explanation": "Governadores, mesas legislativas e confederações sindicais ou entidades de classe de âmbito nacional, entre outros, submetem-se à pertinência temática.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "No controle concentrado federal, a competência originária para processar e julgar ADI contra lei federal em face da Constituição Federal é:",
+    "options": [
+      "do Superior Tribunal de Justiça",
+      "do Supremo Tribunal Federal",
+      "do Tribunal de Contas da União",
+      "do Senado Federal",
+      "do Tribunal Regional Federal competente"
+    ],
+    "answer": 1,
+    "explanation": "Compete ao STF exercer o controle concentrado federal de constitucionalidade nos termos do art. 102, I, a.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A decisão definitiva de mérito proferida pelo STF em ADI e ADC produz, em regra:",
+    "options": [
+      "efeitos apenas entre as partes e sem força vinculante",
+      "eficácia contra todos e efeito vinculante em relação aos órgãos indicados na Constituição",
+      "efeitos apenas após aprovação do Senado",
+      "efeitos restritos ao Poder Judiciário estadual",
+      "efeitos condicionados à sanção presidencial"
+    ],
+    "answer": 1,
+    "explanation": "O art. 102, § 2º, prevê eficácia contra todos e efeito vinculante em relação aos demais órgãos do Judiciário e à Administração Pública.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A modulação temporal dos efeitos de decisão em controle concentrado pode ser adotada pelo STF:",
+    "options": [
+      "por maioria simples, sem justificativa",
+      "por dois terços de seus membros, por razões de segurança jurídica ou excepcional interesse social",
+      "apenas com autorização do Congresso Nacional",
+      "somente em controle difuso",
+      "sempre que solicitada pelo chefe do Executivo"
+    ],
+    "answer": 1,
+    "explanation": "A Lei 9.868/1999 admite modulação por maioria de dois terços, diante de segurança jurídica ou excepcional interesse social.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A ação direta de inconstitucionalidade por omissão (ADO) destina-se a:",
+    "options": [
+      "corrigir omissão inconstitucional na adoção de medida necessária à efetividade de norma constitucional",
+      "anular sentença judicial por erro de julgamento",
+      "revisar emenda constitucional por vício de mérito",
+      "substituir mandado de segurança individual",
+      "questionar exclusivamente leis municipais"
+    ],
+    "answer": 0,
+    "explanation": "A ADO enfrenta omissão total ou parcial que inviabiliza a efetividade de norma constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "O mandado de injunção é cabível quando:",
+    "options": [
+      "a falta de norma regulamentadora torna inviável o exercício de direitos e liberdades constitucionais ou prerrogativas ligadas à nacionalidade, soberania e cidadania",
+      "há qualquer discordância com uma lei vigente",
+      "se pretende retirar abstratamente uma lei do ordenamento",
+      "há necessidade de revisar decisão administrativa discricionária",
+      "se questiona exclusivamente a constitucionalidade de lei em tese"
+    ],
+    "answer": 0,
+    "explanation": "O mandado de injunção tutela situação concreta em que a ausência de regulamentação impede o exercício de direitos constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "No controle difuso, a declaração de inconstitucionalidade por órgão fracionário de tribunal:",
+    "options": [
+      "é livre, ainda que o plenário nunca tenha examinado a questão",
+      "deve observar a reserva de plenário, salvo quando já houver pronunciamento do plenário do próprio tribunal ou do STF sobre a questão",
+      "depende de autorização do Senado em todos os casos",
+      "somente pode ocorrer em ação direta",
+      "é vedada em qualquer hipótese"
+    ],
+    "answer": 1,
+    "explanation": "A Súmula Vinculante 10 e o art. 97 impedem órgão fracionário de afastar norma por fundamento constitucional sem observar a reserva de plenário, ressalvada prévia decisão pertinente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-controle-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "A declaração de inconstitucionalidade de lei municipal em face da Constituição Federal:",
+    "options": [
+      "é objeto de ADI perante o STF, como regra geral",
+      "não pode ser examinada em controle difuso",
+      "não é objeto de ADI federal perante o STF, mas pode ser discutida incidentalmente e, em hipóteses cabíveis, por ADPF",
+      "compete exclusivamente ao Senado",
+      "é matéria administrativa sem controle judicial"
+    ],
+    "answer": 2,
+    "explanation": "A ADI federal não abrange lei municipal diretamente perante a Constituição Federal; permanecem possíveis vias como controle difuso e ADPF, observados seus requisitos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
   }
 ]
