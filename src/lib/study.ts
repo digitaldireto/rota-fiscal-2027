@@ -118,30 +118,127 @@ export type PlanSession = {
 export function createPlan(role: Role, hours: number, days: number, weeks: number): PlanSession[] {
   const safeDays = Math.max(1, Math.min(7, Math.floor(days)));
   const minutes = Math.max(30, Math.min(480, Math.round(hours * 60)));
+  const safeWeeks = Math.max(1, Math.min(24, Math.floor(weeks)));
   const list = subjects.filter((s) => s.role === role);
+
+  // Pontuação potencial por disciplina: questões do edital × peso da questão.
+  // Específicas valem 2 pontos; básicas valem 1 ponto.
+  const scoreWeights: Record<string, number> =
+    role === "auditor"
+      ? {
+          portugues: 10, ingles: 6, logica: 6, constitucional: 8, administrativo: 8,
+          economia: 6, administracao: 6, dados: 10,
+          "contabilidade-avancada": 24, auditoria: 20, tributario: 24,
+          previdenciario: 20, "legislacao-tributaria": 24, comercio: 24, aduaneira: 24,
+        }
+      : {
+          portugues: 10, ingles: 8, logica: 8, constitucional: 8, administrativo: 8,
+          "administracao-financas": 8, dados: 10, contabilidade: 32,
+          "tributario-previdenciario": 40, "legislacao-tributaria": 44, aduaneira: 44,
+        };
+
+  // Smooth weighted round-robin: distribui o tempo proporcionalmente aos pontos,
+  // sem deixar disciplinas de menor peso desaparecerem do ciclo.
+  const weighted = list.map((subject) => ({
+    subject,
+    weight: scoreWeights[subject.id] ?? 1,
+    current: 0,
+  }));
+  const totalWeight = weighted.reduce((sum, item) => sum + item.weight, 0);
+  function nextWeightedSubject() {
+    let selected = weighted[0];
+    for (const item of weighted) {
+      item.current += item.weight;
+      if (!selected || item.current > selected.current) selected = item;
+    }
+    if (!selected) return list[0];
+    selected.current -= totalWeight;
+    return selected.subject;
+  }
+
+  const topicCursor: Record<string, number> = {};
+  function nextTopic(subject: (typeof list)[number]) {
+    const index = topicCursor[subject.id] ?? 0;
+    topicCursor[subject.id] = index + 1;
+    return subject.topics[index % Math.max(1, subject.topics.length)]?.title ?? subject.name;
+  }
+
   const result: PlanSession[] = [];
-  let cursor = 0;
-  for (let week = 0; week < Math.max(1, Math.min(24, weeks)); week++)
-    for (let day = 0; day < safeDays; day++) {
-      const index = week * safeDays + day;
+  const recent: { subject: (typeof list)[number]; topic: string }[] = [];
+  for (let week = 0; week < safeWeeks; week++) {
+    for (let dayOfWeek = 0; dayOfWeek < safeDays; dayOfWeek++) {
+      const day = week * safeDays + dayOfWeek;
       const blocks = minutes >= 90 ? 3 : 2;
-      const base = Math.floor(minutes / blocks);
-      for (let b = 0; b < blocks; b++) {
-        const s = list[cursor % list.length];
-        if (!s) continue;
-        const topic = s.topics[Math.floor(cursor / list.length) % Math.max(1, s.topics.length)];
+      const isLastStudyDay = dayOfWeek === safeDays - 1;
+      const percentages =
+        blocks === 3
+          ? isLastStudyDay ? [30, 30, 40] : [40, 40, 20]
+          : isLastStudyDay ? [60, 40] : [65, 35];
+      let allocated = 0;
+      const todays: { subject: (typeof list)[number]; topic: string }[] = [];
+
+      for (let block = 0; block < blocks; block++) {
+        const blockMinutes =
+          block === blocks - 1
+            ? minutes - allocated
+            : Math.round((minutes * percentages[block]!) / 100);
+        allocated += blockMinutes;
+
+        if (block === blocks - 1 && isLastStudyDay) {
+          const writingSubjectId =
+            role === "auditor"
+              ? week % 2 === 0 ? "tributario" : "aduaneira"
+              : "tributario-previdenciario";
+          const writingSubject =
+            list.find((subject) => subject.id === writingSubjectId) ?? nextWeightedSubject();
+          const writingTopic = nextTopic(writingSubject);
+          result.push({
+            id: `${role}-${day}-${block}`,
+            day,
+            subject: writingSubject.name,
+            topic: `Treino de resposta: ${writingTopic} (20–30 linhas)`,
+            minutes: blockMinutes,
+            done: false,
+            kind: "Treino discursivo · 20–30 linhas",
+          });
+          continue;
+        }
+
+        if (block === blocks - 1) {
+          const target = recent.length
+            ? recent[Math.max(0, recent.length - Math.min(4, recent.length))]
+            : todays[0];
+          const subject = target?.subject ?? nextWeightedSubject();
+          const topic = target?.topic ?? nextTopic(subject);
+          result.push({
+            id: `${role}-${day}-${block}`,
+            day,
+            subject: subject.name,
+            topic,
+            minutes: blockMinutes,
+            done: false,
+            kind: "Questões e revisão",
+          });
+          continue;
+        }
+
+        const subject = nextWeightedSubject();
+        const topic = nextTopic(subject);
+        todays.push({ subject, topic });
+        recent.push({ subject, topic });
+        if (recent.length > 14) recent.shift();
         result.push({
-          id: `${role}-${index}-${b}`,
-          day: index,
-          subject: s.name,
-          topic: topic?.title ?? s.name,
-          minutes: b === blocks - 1 ? minutes - base * (blocks - 1) : base,
+          id: `${role}-${day}-${block}`,
+          day,
+          subject: subject.name,
+          topic,
+          minutes: blockMinutes,
           done: false,
-          kind: b === blocks - 1 ? "Questões e revisão" : "Teoria e resumo",
+          kind: block === 0 ? "Teoria ativa e legislação" : "Questões FGV e correção",
         });
-        cursor++;
       }
     }
+  }
   return result;
 }
 export type ExamState = {
