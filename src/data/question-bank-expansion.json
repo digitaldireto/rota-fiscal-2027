@@ -4588,5 +4588,1025 @@
     "answer": 0,
     "explanation": "A pontuação organiza relações sintáticas e também pode produzir efeitos semânticos e discursivos.",
     "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “A comissão analisou os recursos e publicou o resultado” mantém o sentido básico em:",
+    "options": [
+      "Após analisar os recursos, a comissão publicou o resultado.",
+      "A comissão publicou o resultado antes de analisar os recursos.",
+      "Os recursos analisaram a comissão e publicaram o resultado.",
+      "A comissão deixou de analisar os recursos, mas publicou o resultado.",
+      "O resultado analisou e publicou os recursos."
+    ],
+    "answer": 0,
+    "explanation": "A reescrita preserva a sequência lógica: análise dos recursos seguida da publicação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A substituição de “contudo” por “entretanto” em um contexto adversativo:",
+    "options": [
+      "preserva, em regra, a relação de oposição",
+      "transforma a oposição em causa",
+      "indica finalidade",
+      "altera necessariamente o tempo verbal",
+      "elimina a relação entre as orações"
+    ],
+    "answer": 0,
+    "explanation": "“Contudo” e “entretanto” são conectores adversativos em usos equivalentes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “Embora estivesse atrasado, o candidato concluiu a prova” pode ser reescrita, sem alteração essencial, como:",
+    "options": [
+      "Apesar do atraso, o candidato concluiu a prova.",
+      "Como estava atrasado, o candidato concluiu a prova.",
+      "O candidato concluiu a prova porque não estava atrasado.",
+      "O candidato não concluiu a prova, embora estivesse atrasado.",
+      "O atraso impediu a conclusão da prova."
+    ],
+    "answer": 0,
+    "explanation": "“Embora” expressa concessão, preservada pela locução “apesar de”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "Em “A equipe revisou o documento para evitar erros”, a oração final pode ser substituída por:",
+    "options": [
+      "com o objetivo de evitar erros",
+      "porque evitou erros",
+      "apesar de evitar erros",
+      "quando evitou erros",
+      "portanto evitou erros"
+    ],
+    "answer": 0,
+    "explanation": "“Para” introduz finalidade, equivalente a “com o objetivo de”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A reescrita que preserva o sentido de “O prazo foi prorrogado porque houve instabilidade” é:",
+    "options": [
+      "Houve instabilidade; por isso, o prazo foi prorrogado.",
+      "O prazo foi prorrogado, embora não houvesse instabilidade.",
+      "A instabilidade ocorreu porque o prazo foi prorrogado.",
+      "O prazo não foi prorrogado, apesar da instabilidade.",
+      "A prorrogação impediu a ocorrência de instabilidade."
+    ],
+    "answer": 0,
+    "explanation": "A relação causal é mantida: a instabilidade é a causa da prorrogação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "Ao transformar “A equipe concluiu a auditoria” em “A auditoria foi concluída pela equipe”, ocorre:",
+    "options": [
+      "transposição da voz ativa para a passiva analítica",
+      "mudança de discurso direto para indireto",
+      "alteração do tempo verbal para o futuro",
+      "eliminação do agente da ação",
+      "mudança de oração declarativa para interrogativa"
+    ],
+    "answer": 0,
+    "explanation": "O objeto direto da ativa passa a sujeito paciente na passiva, e o agente é introduzido por “pela”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “É indispensável que os dados sejam conferidos” pode ser reescrita como:",
+    "options": [
+      "A conferência dos dados é indispensável.",
+      "Os dados são dispensáveis de conferência.",
+      "É provável que os dados não sejam conferidos.",
+      "A conferência ocorreu antes dos dados.",
+      "Os dados indispensavelmente conferiram."
+    ],
+    "answer": 0,
+    "explanation": "A oração subordinada substantiva subjetiva pode ser nominalizada sem alteração central do sentido.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A substituição de “em razão de” por “devido a” é adequada quando se pretende manter ideia de:",
+    "options": [
+      "causa",
+      "oposição",
+      "concessão",
+      "condição",
+      "alternância"
+    ],
+    "answer": 0,
+    "explanation": "Ambas as expressões podem introduzir causa, conforme a construção.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "Em “Somente após a publicação o prazo começou a correr”, o deslocamento para “O prazo começou a correr somente após a publicação”:",
+    "options": [
+      "preserva a informação temporal restritiva",
+      "afirma que o prazo começou antes da publicação",
+      "transforma a publicação em consequência",
+      "elimina a restrição temporal",
+      "altera a frase para uma ordem"
+    ],
+    "answer": 0,
+    "explanation": "O advérbio “somente” continua restringindo o momento de início do prazo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “Os documentos que estavam incompletos foram devolvidos” contém oração relativa:",
+    "options": [
+      "restritiva, delimitando quais documentos foram devolvidos",
+      "explicativa, indicando que todos estavam incompletos",
+      "causal, explicando a devolução de todos",
+      "final, indicando o objetivo dos documentos",
+      "conclusiva, encerrando o parágrafo"
+    ],
+    "answer": 0,
+    "explanation": "Sem vírgulas, a oração restringe o conjunto de documentos aos que estavam incompletos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A reescrita “A norma entrou em vigor, mas sua aplicação foi adiada” por “Embora a norma tenha entrado em vigor, sua aplicação foi adiada”:",
+    "options": [
+      "mantém a relação de contraste/concessão",
+      "transforma a relação em finalidade",
+      "indica que a norma não entrou em vigor",
+      "afirma identidade entre vigor e aplicação",
+      "elimina a informação sobre adiamento"
+    ],
+    "answer": 0,
+    "explanation": "A segunda construção explicita a concessão: apesar da entrada em vigor, a aplicação foi adiada.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "Em “O servidor não apenas conferiu os dados, mas também validou o cadastro”, a expressão correlativa indica:",
+    "options": [
+      "adição enfática",
+      "oposição excludente",
+      "causa e consequência",
+      "condição necessária",
+      "comparação de igualdade"
+    ],
+    "answer": 0,
+    "explanation": "“Não apenas... mas também” acrescenta uma segunda ação à primeira.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “Caso o sistema falhe, o atendimento será realizado manualmente” pode ser reescrita por:",
+    "options": [
+      "Se o sistema falhar, o atendimento será realizado manualmente.",
+      "Como o sistema falhou, o atendimento foi manual.",
+      "Embora o sistema falhe, o atendimento não ocorrerá.",
+      "O atendimento manual causará falha no sistema.",
+      "O sistema falhou para que o atendimento fosse manual."
+    ],
+    "answer": 0,
+    "explanation": "“Caso” e “se” introduzem condição em construções equivalentes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A alteração da ordem dos termos em uma frase é adequada quando:",
+    "options": [
+      "preserva as relações sintáticas e o sentido pretendido",
+      "muda livremente o referente dos pronomes",
+      "elimina elementos essenciais sem recuperação contextual",
+      "separa sujeito e verbo sem justificativa",
+      "altera a relação lógica entre as orações"
+    ],
+    "answer": 0,
+    "explanation": "A reorganização sintática deve preservar as relações gramaticais e semânticas relevantes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "O paralelismo sintático é observado em:",
+    "options": [
+      "A equipe pretende analisar os dados, revisar os cálculos e publicar o relatório.",
+      "A equipe pretende analisar os dados, a revisão dos cálculos e que o relatório seja publicado.",
+      "A equipe pretende análise dos dados, revisar cálculos e a publicação do relatório.",
+      "A equipe pretende analisar, a revisão e que publique o relatório.",
+      "A equipe pretende os dados, revisar cálculos e publicação."
+    ],
+    "answer": 0,
+    "explanation": "A sequência mantém estruturas verbais coordenadas: analisar, revisar e publicar.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “A comissão analisou os recursos e publicou o resultado” mantém o sentido básico em:",
+    "options": [
+      "Após analisar os recursos, a comissão publicou o resultado.",
+      "A comissão publicou o resultado antes de analisar os recursos.",
+      "Os recursos analisaram a comissão e publicaram o resultado.",
+      "A comissão deixou de analisar os recursos, mas publicou o resultado.",
+      "O resultado analisou e publicou os recursos."
+    ],
+    "answer": 0,
+    "explanation": "A reescrita preserva a sequência lógica: análise dos recursos seguida da publicação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A substituição de “contudo” por “entretanto” em um contexto adversativo:",
+    "options": [
+      "preserva, em regra, a relação de oposição",
+      "transforma a oposição em causa",
+      "indica finalidade",
+      "altera necessariamente o tempo verbal",
+      "elimina a relação entre as orações"
+    ],
+    "answer": 0,
+    "explanation": "“Contudo” e “entretanto” são conectores adversativos em usos equivalentes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “Embora estivesse atrasado, o candidato concluiu a prova” pode ser reescrita, sem alteração essencial, como:",
+    "options": [
+      "Apesar do atraso, o candidato concluiu a prova.",
+      "Como estava atrasado, o candidato concluiu a prova.",
+      "O candidato concluiu a prova porque não estava atrasado.",
+      "O candidato não concluiu a prova, embora estivesse atrasado.",
+      "O atraso impediu a conclusão da prova."
+    ],
+    "answer": 0,
+    "explanation": "“Embora” expressa concessão, preservada pela locução “apesar de”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "Em “A equipe revisou o documento para evitar erros”, a oração final pode ser substituída por:",
+    "options": [
+      "com o objetivo de evitar erros",
+      "porque evitou erros",
+      "apesar de evitar erros",
+      "quando evitou erros",
+      "portanto evitou erros"
+    ],
+    "answer": 0,
+    "explanation": "“Para” introduz finalidade, equivalente a “com o objetivo de”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A reescrita que preserva o sentido de “O prazo foi prorrogado porque houve instabilidade” é:",
+    "options": [
+      "Houve instabilidade; por isso, o prazo foi prorrogado.",
+      "O prazo foi prorrogado, embora não houvesse instabilidade.",
+      "A instabilidade ocorreu porque o prazo foi prorrogado.",
+      "O prazo não foi prorrogado, apesar da instabilidade.",
+      "A prorrogação impediu a ocorrência de instabilidade."
+    ],
+    "answer": 0,
+    "explanation": "A relação causal é mantida: a instabilidade é a causa da prorrogação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "Ao transformar “A equipe concluiu a auditoria” em “A auditoria foi concluída pela equipe”, ocorre:",
+    "options": [
+      "transposição da voz ativa para a passiva analítica",
+      "mudança de discurso direto para indireto",
+      "alteração do tempo verbal para o futuro",
+      "eliminação do agente da ação",
+      "mudança de oração declarativa para interrogativa"
+    ],
+    "answer": 0,
+    "explanation": "O objeto direto da ativa passa a sujeito paciente na passiva, e o agente é introduzido por “pela”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “É indispensável que os dados sejam conferidos” pode ser reescrita como:",
+    "options": [
+      "A conferência dos dados é indispensável.",
+      "Os dados são dispensáveis de conferência.",
+      "É provável que os dados não sejam conferidos.",
+      "A conferência ocorreu antes dos dados.",
+      "Os dados indispensavelmente conferiram."
+    ],
+    "answer": 0,
+    "explanation": "A oração subordinada substantiva subjetiva pode ser nominalizada sem alteração central do sentido.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A substituição de “em razão de” por “devido a” é adequada quando se pretende manter ideia de:",
+    "options": [
+      "causa",
+      "oposição",
+      "concessão",
+      "condição",
+      "alternância"
+    ],
+    "answer": 0,
+    "explanation": "Ambas as expressões podem introduzir causa, conforme a construção.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "Em “Somente após a publicação o prazo começou a correr”, o deslocamento para “O prazo começou a correr somente após a publicação”:",
+    "options": [
+      "preserva a informação temporal restritiva",
+      "afirma que o prazo começou antes da publicação",
+      "transforma a publicação em consequência",
+      "elimina a restrição temporal",
+      "altera a frase para uma ordem"
+    ],
+    "answer": 0,
+    "explanation": "O advérbio “somente” continua restringindo o momento de início do prazo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “Os documentos que estavam incompletos foram devolvidos” contém oração relativa:",
+    "options": [
+      "restritiva, delimitando quais documentos foram devolvidos",
+      "explicativa, indicando que todos estavam incompletos",
+      "causal, explicando a devolução de todos",
+      "final, indicando o objetivo dos documentos",
+      "conclusiva, encerrando o parágrafo"
+    ],
+    "answer": 0,
+    "explanation": "Sem vírgulas, a oração restringe o conjunto de documentos aos que estavam incompletos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A reescrita “A norma entrou em vigor, mas sua aplicação foi adiada” por “Embora a norma tenha entrado em vigor, sua aplicação foi adiada”:",
+    "options": [
+      "mantém a relação de contraste/concessão",
+      "transforma a relação em finalidade",
+      "indica que a norma não entrou em vigor",
+      "afirma identidade entre vigor e aplicação",
+      "elimina a informação sobre adiamento"
+    ],
+    "answer": 0,
+    "explanation": "A segunda construção explicita a concessão: apesar da entrada em vigor, a aplicação foi adiada.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "Em “O servidor não apenas conferiu os dados, mas também validou o cadastro”, a expressão correlativa indica:",
+    "options": [
+      "adição enfática",
+      "oposição excludente",
+      "causa e consequência",
+      "condição necessária",
+      "comparação de igualdade"
+    ],
+    "answer": 0,
+    "explanation": "“Não apenas... mas também” acrescenta uma segunda ação à primeira.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A frase “Caso o sistema falhe, o atendimento será realizado manualmente” pode ser reescrita por:",
+    "options": [
+      "Se o sistema falhar, o atendimento será realizado manualmente.",
+      "Como o sistema falhou, o atendimento foi manual.",
+      "Embora o sistema falhe, o atendimento não ocorrerá.",
+      "O atendimento manual causará falha no sistema.",
+      "O sistema falhou para que o atendimento fosse manual."
+    ],
+    "answer": 0,
+    "explanation": "“Caso” e “se” introduzem condição em construções equivalentes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "A alteração da ordem dos termos em uma frase é adequada quando:",
+    "options": [
+      "preserva as relações sintáticas e o sentido pretendido",
+      "muda livremente o referente dos pronomes",
+      "elimina elementos essenciais sem recuperação contextual",
+      "separa sujeito e verbo sem justificativa",
+      "altera a relação lógica entre as orações"
+    ],
+    "answer": 0,
+    "explanation": "A reorganização sintática deve preservar as relações gramaticais e semânticas relevantes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-reescrita-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Reescrita de frases, períodos e parágrafos",
+    "statement": "O paralelismo sintático é observado em:",
+    "options": [
+      "A equipe pretende analisar os dados, revisar os cálculos e publicar o relatório.",
+      "A equipe pretende analisar os dados, a revisão dos cálculos e que o relatório seja publicado.",
+      "A equipe pretende análise dos dados, revisar cálculos e a publicação do relatório.",
+      "A equipe pretende analisar, a revisão e que publique o relatório.",
+      "A equipe pretende os dados, revisar cálculos e publicação."
+    ],
+    "answer": 0,
+    "explanation": "A sequência mantém estruturas verbais coordenadas: analisar, revisar e publicar.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A escolha entre linguagem formal e informal deve considerar principalmente:",
+    "options": [
+      "a situação comunicativa, o interlocutor e a finalidade do texto",
+      "a ideia de que uma variedade linguística é sempre superior às demais",
+      "apenas a região geográfica do falante",
+      "a proibição de qualquer marca de oralidade",
+      "o número de palavras do enunciado"
+    ],
+    "answer": 0,
+    "explanation": "A adequação linguística depende do contexto, dos interlocutores e dos objetivos comunicativos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Em um requerimento dirigido a uma autoridade pública, espera-se geralmente:",
+    "options": [
+      "registro formal e observância da norma-padrão adequada ao gênero",
+      "uso obrigatório de gírias e abreviações",
+      "reprodução integral da fala espontânea",
+      "ausência de coesão textual",
+      "linguagem exclusivamente regional"
+    ],
+    "answer": 0,
+    "explanation": "O gênero institucional e a relação entre interlocutores favorecem registro formal.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A variação regional da língua manifesta-se, entre outros aspectos, por:",
+    "options": [
+      "diferenças de vocabulário e pronúncia entre regiões",
+      "erros que tornam incompreensível toda comunicação",
+      "mudanças obrigatórias na estrutura de todos os textos",
+      "ausência de regras linguísticas",
+      "uso exclusivo da linguagem escrita"
+    ],
+    "answer": 0,
+    "explanation": "Variedades regionais apresentam diferenças sistemáticas de pronúncia, léxico e construções.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A variação situacional ocorre quando:",
+    "options": [
+      "o falante ajusta a linguagem conforme o contexto e o grau de formalidade",
+      "uma palavra muda de grafia por erro de digitação",
+      "a língua deixa de possuir gramática",
+      "a pronúncia varia apenas entre países",
+      "um texto é traduzido para outro idioma"
+    ],
+    "answer": 0,
+    "explanation": "A situação comunicativa influencia as escolhas de registro e estilo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A norma-padrão deve ser compreendida como:",
+    "options": [
+      "uma convenção de referência para usos formais, sem invalidar a existência de outras variedades",
+      "a única forma legítima de comunicação em qualquer contexto",
+      "um conjunto de expressões regionais obrigatórias",
+      "uma regra que impede mudanças históricas na língua",
+      "um padrão exclusivo da linguagem oral"
+    ],
+    "answer": 0,
+    "explanation": "A norma-padrão é referência em contextos formais, mas a língua apresenta variedades legítimas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Em um e-mail profissional, a expressão “E aí, beleza?” pode ser inadequada quando:",
+    "options": [
+      "o contexto exige tratamento formal e impessoal",
+      "o destinatário é um amigo próximo",
+      "a comunicação ocorre em conversa informal",
+      "há relação de intimidade entre os interlocutores",
+      "o gênero admite coloquialidade"
+    ],
+    "answer": 0,
+    "explanation": "A adequação depende do grau de formalidade esperado no contexto profissional.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "O preconceito linguístico ocorre quando:",
+    "options": [
+      "uma variedade ou modo de falar é desqualificado socialmente como inferior",
+      "um texto formal observa a concordância",
+      "um falante adapta o registro ao interlocutor",
+      "uma palavra apresenta mais de um sentido",
+      "um documento utiliza vocabulário técnico"
+    ],
+    "answer": 0,
+    "explanation": "O preconceito linguístico associa diferenças de variedade a julgamentos sociais depreciativos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A variação histórica da língua pode ser observada:",
+    "options": [
+      "nas mudanças de vocabulário, pronúncia e construções ao longo do tempo",
+      "somente em textos produzidos por estrangeiros",
+      "apenas em erros de ortografia atuais",
+      "na ausência de mudanças semânticas",
+      "exclusivamente na linguagem técnica"
+    ],
+    "answer": 0,
+    "explanation": "As línguas se transformam historicamente em seus diferentes níveis.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Em uma conversa espontânea, a presença de marcas de oralidade:",
+    "options": [
+      "pode ser adequada ao gênero e à situação comunicativa",
+      "constitui sempre erro que impede a compreensão",
+      "deve ser eliminada mesmo em diálogos literários",
+      "é incompatível com qualquer interação formal",
+      "indica necessariamente desconhecimento da língua"
+    ],
+    "answer": 0,
+    "explanation": "Marcas de oralidade são recursos próprios de certos gêneros e contextos, devendo ser avaliadas pela adequação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Um texto oficial emprega termos técnicos definidos e frases objetivas. Essa escolha busca:",
+    "options": [
+      "adequar o registro à finalidade institucional e reduzir ambiguidades",
+      "imitar uma conversa íntima",
+      "produzir variação regional",
+      "eliminar toda informação contextual",
+      "substituir a norma-padrão por gírias"
+    ],
+    "answer": 0,
+    "explanation": "A linguagem técnica e objetiva pode favorecer precisão e adequação ao gênero institucional.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A expressão “a gente” em contexto informal pode equivaler semanticamente a:",
+    "options": [
+      "nós",
+      "vós",
+      "eles, necessariamente",
+      "tu",
+      "isso"
+    ],
+    "answer": 0,
+    "explanation": "No português brasileiro, “a gente” frequentemente funciona com sentido de primeira pessoa do plural.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A variação social da língua relaciona-se, entre outros fatores, a:",
+    "options": [
+      "grupos sociais, escolarização, redes de interação e práticas culturais",
+      "somente à idade do texto",
+      "apenas ao clima de uma região",
+      "exclusivamente à ortografia oficial",
+      "à quantidade de parágrafos"
+    ],
+    "answer": 0,
+    "explanation": "As práticas linguísticas variam entre grupos e redes sociais, sem que isso implique inferioridade linguística.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Ao revisar um texto para publicação oficial, o revisor deve:",
+    "options": [
+      "adequar escolhas linguísticas ao gênero e à norma exigida, preservando o sentido",
+      "apagar toda marca de identidade do autor, independentemente do gênero",
+      "substituir termos claros por palavras raras",
+      "transformar todo texto em linguagem coloquial",
+      "ignorar a finalidade comunicativa"
+    ],
+    "answer": 0,
+    "explanation": "A revisão considera gênero, público e padrão formal esperado, sem alterar indevidamente o conteúdo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A existência de diferentes variedades linguísticas demonstra que:",
+    "options": [
+      "a língua é heterogênea e se adapta a contextos e comunidades",
+      "não existem padrões de uso em situações formais",
+      "todas as formas são intercambiáveis em qualquer gênero",
+      "a comunicação depende de uma única pronúncia",
+      "a língua permanece invariável no tempo"
+    ],
+    "answer": 0,
+    "explanation": "A heterogeneidade é característica natural das línguas e reflete diversidade de usos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Um candidato utiliza abreviações típicas de mensagens instantâneas em uma resposta discursiva formal. O problema central é:",
+    "options": [
+      "inadequação do registro ao gênero e à situação",
+      "variação regional obrigatória",
+      "ausência de sujeito em todas as frases",
+      "uso de linguagem figurada",
+      "emprego de vocabulário técnico"
+    ],
+    "answer": 0,
+    "explanation": "A escolha pode ser compreensível, mas não corresponde ao registro esperado em uma resposta formal.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A escolha entre linguagem formal e informal deve considerar principalmente:",
+    "options": [
+      "a situação comunicativa, o interlocutor e a finalidade do texto",
+      "a ideia de que uma variedade linguística é sempre superior às demais",
+      "apenas a região geográfica do falante",
+      "a proibição de qualquer marca de oralidade",
+      "o número de palavras do enunciado"
+    ],
+    "answer": 0,
+    "explanation": "A adequação linguística depende do contexto, dos interlocutores e dos objetivos comunicativos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Em um requerimento dirigido a uma autoridade pública, espera-se geralmente:",
+    "options": [
+      "registro formal e observância da norma-padrão adequada ao gênero",
+      "uso obrigatório de gírias e abreviações",
+      "reprodução integral da fala espontânea",
+      "ausência de coesão textual",
+      "linguagem exclusivamente regional"
+    ],
+    "answer": 0,
+    "explanation": "O gênero institucional e a relação entre interlocutores favorecem registro formal.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A variação regional da língua manifesta-se, entre outros aspectos, por:",
+    "options": [
+      "diferenças de vocabulário e pronúncia entre regiões",
+      "erros que tornam incompreensível toda comunicação",
+      "mudanças obrigatórias na estrutura de todos os textos",
+      "ausência de regras linguísticas",
+      "uso exclusivo da linguagem escrita"
+    ],
+    "answer": 0,
+    "explanation": "Variedades regionais apresentam diferenças sistemáticas de pronúncia, léxico e construções.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A variação situacional ocorre quando:",
+    "options": [
+      "o falante ajusta a linguagem conforme o contexto e o grau de formalidade",
+      "uma palavra muda de grafia por erro de digitação",
+      "a língua deixa de possuir gramática",
+      "a pronúncia varia apenas entre países",
+      "um texto é traduzido para outro idioma"
+    ],
+    "answer": 0,
+    "explanation": "A situação comunicativa influencia as escolhas de registro e estilo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A norma-padrão deve ser compreendida como:",
+    "options": [
+      "uma convenção de referência para usos formais, sem invalidar a existência de outras variedades",
+      "a única forma legítima de comunicação em qualquer contexto",
+      "um conjunto de expressões regionais obrigatórias",
+      "uma regra que impede mudanças históricas na língua",
+      "um padrão exclusivo da linguagem oral"
+    ],
+    "answer": 0,
+    "explanation": "A norma-padrão é referência em contextos formais, mas a língua apresenta variedades legítimas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Em um e-mail profissional, a expressão “E aí, beleza?” pode ser inadequada quando:",
+    "options": [
+      "o contexto exige tratamento formal e impessoal",
+      "o destinatário é um amigo próximo",
+      "a comunicação ocorre em conversa informal",
+      "há relação de intimidade entre os interlocutores",
+      "o gênero admite coloquialidade"
+    ],
+    "answer": 0,
+    "explanation": "A adequação depende do grau de formalidade esperado no contexto profissional.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "O preconceito linguístico ocorre quando:",
+    "options": [
+      "uma variedade ou modo de falar é desqualificado socialmente como inferior",
+      "um texto formal observa a concordância",
+      "um falante adapta o registro ao interlocutor",
+      "uma palavra apresenta mais de um sentido",
+      "um documento utiliza vocabulário técnico"
+    ],
+    "answer": 0,
+    "explanation": "O preconceito linguístico associa diferenças de variedade a julgamentos sociais depreciativos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A variação histórica da língua pode ser observada:",
+    "options": [
+      "nas mudanças de vocabulário, pronúncia e construções ao longo do tempo",
+      "somente em textos produzidos por estrangeiros",
+      "apenas em erros de ortografia atuais",
+      "na ausência de mudanças semânticas",
+      "exclusivamente na linguagem técnica"
+    ],
+    "answer": 0,
+    "explanation": "As línguas se transformam historicamente em seus diferentes níveis.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Em uma conversa espontânea, a presença de marcas de oralidade:",
+    "options": [
+      "pode ser adequada ao gênero e à situação comunicativa",
+      "constitui sempre erro que impede a compreensão",
+      "deve ser eliminada mesmo em diálogos literários",
+      "é incompatível com qualquer interação formal",
+      "indica necessariamente desconhecimento da língua"
+    ],
+    "answer": 0,
+    "explanation": "Marcas de oralidade são recursos próprios de certos gêneros e contextos, devendo ser avaliadas pela adequação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Um texto oficial emprega termos técnicos definidos e frases objetivas. Essa escolha busca:",
+    "options": [
+      "adequar o registro à finalidade institucional e reduzir ambiguidades",
+      "imitar uma conversa íntima",
+      "produzir variação regional",
+      "eliminar toda informação contextual",
+      "substituir a norma-padrão por gírias"
+    ],
+    "answer": 0,
+    "explanation": "A linguagem técnica e objetiva pode favorecer precisão e adequação ao gênero institucional.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A expressão “a gente” em contexto informal pode equivaler semanticamente a:",
+    "options": [
+      "nós",
+      "vós",
+      "eles, necessariamente",
+      "tu",
+      "isso"
+    ],
+    "answer": 0,
+    "explanation": "No português brasileiro, “a gente” frequentemente funciona com sentido de primeira pessoa do plural.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A variação social da língua relaciona-se, entre outros fatores, a:",
+    "options": [
+      "grupos sociais, escolarização, redes de interação e práticas culturais",
+      "somente à idade do texto",
+      "apenas ao clima de uma região",
+      "exclusivamente à ortografia oficial",
+      "à quantidade de parágrafos"
+    ],
+    "answer": 0,
+    "explanation": "As práticas linguísticas variam entre grupos e redes sociais, sem que isso implique inferioridade linguística.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Ao revisar um texto para publicação oficial, o revisor deve:",
+    "options": [
+      "adequar escolhas linguísticas ao gênero e à norma exigida, preservando o sentido",
+      "apagar toda marca de identidade do autor, independentemente do gênero",
+      "substituir termos claros por palavras raras",
+      "transformar todo texto em linguagem coloquial",
+      "ignorar a finalidade comunicativa"
+    ],
+    "answer": 0,
+    "explanation": "A revisão considera gênero, público e padrão formal esperado, sem alterar indevidamente o conteúdo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "A existência de diferentes variedades linguísticas demonstra que:",
+    "options": [
+      "a língua é heterogênea e se adapta a contextos e comunidades",
+      "não existem padrões de uso em situações formais",
+      "todas as formas são intercambiáveis em qualquer gênero",
+      "a comunicação depende de uma única pronúncia",
+      "a língua permanece invariável no tempo"
+    ],
+    "answer": 0,
+    "explanation": "A heterogeneidade é característica natural das línguas e reflete diversidade de usos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-variacao-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Variação linguística",
+    "statement": "Um candidato utiliza abreviações típicas de mensagens instantâneas em uma resposta discursiva formal. O problema central é:",
+    "options": [
+      "inadequação do registro ao gênero e à situação",
+      "variação regional obrigatória",
+      "ausência de sujeito em todas as frases",
+      "uso de linguagem figurada",
+      "emprego de vocabulário técnico"
+    ],
+    "answer": 0,
+    "explanation": "A escolha pode ser compreensível, mas não corresponde ao registro esperado em uma resposta formal.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
   }
 ]
