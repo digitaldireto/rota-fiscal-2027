@@ -35,7 +35,7 @@ function Plano() {
   const [role, setRole] = useState<Role>(state.role);
   const [hours, setHours] = useState("2");
   const [days, setDays] = useState("5");
-  const [weeks, setWeeks] = useState("8");
+  const [weeks, setWeeks] = useState("12");
   const [confirm, setConfirm] = useState(false);
   const hasPlan = state.plan.length > 0;
   useEffect(() => {
@@ -85,6 +85,84 @@ function Plano() {
         <h1>Plano de estudos</h1>
         <p>Um objetivo claro e uma rotina possível. Seu plano começa com o tempo que você tem.</p>
       </div>
+      <section className="panel plan-exam-guide">
+        <span className="section-kicker">ESTRATÉGIA BASEADA NO EDITAL 1/2026</span>
+        <h2 style={{ marginTop: 9 }}>Onde concentrar seu tempo</h2>
+        <div className="callout">
+          A prova objetiva tem 60 questões básicas com peso 1 e 80 específicas com peso 2.
+          Portanto, os conhecimentos específicos representam 160 dos 220 pontos. Para não ser
+          eliminado, é preciso alcançar pelo menos 50% em cada módulo e não zerar nenhuma disciplina.
+        </div>
+        <div className="plan-priority-grid">
+          <div className="plan-priority-card">
+            <h3>Específicos · prioridade máxima</h3>
+            <p className="helper">Cada questão vale 2 pontos.</p>
+            <ul>
+              {(role === "auditor"
+                ? [
+                    ["Contabilidade Geral e Avançada", 12, 24],
+                    ["Direito Tributário", 12, 24],
+                    ["Legislação Tributária", 12, 24],
+                    ["Comércio Internacional", 12, 24],
+                    ["Legislação Aduaneira", 12, 24],
+                    ["Auditoria", 10, 20],
+                    ["Direito Previdenciário", 10, 20],
+                  ]
+                : [
+                    ["Legislação Tributária", 22, 44],
+                    ["Legislação Aduaneira", 22, 44],
+                    ["Direito Tributário e Previdenciário", 20, 40],
+                    ["Contabilidade Geral", 16, 32],
+                  ]
+              ).map(([name, questions, points]) => (
+                <li key={name}>
+                  <strong>{name}</strong>
+                  <span>{questions} questões · {points} pontos</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div className="plan-priority-card">
+            <h3>Básicos · manutenção obrigatória</h3>
+            <p className="helper">Cada questão vale 1 ponto. Não deixe nenhuma disciplina zerada.</p>
+            <ul>
+              {(role === "auditor"
+                ? [
+                    ["Língua Portuguesa", 10],
+                    ["Fluência em Dados", 10],
+                    ["Direito Constitucional", 8],
+                    ["Direito Administrativo", 8],
+                    ["Língua Inglesa", 6],
+                    ["Raciocínio Lógico e Estatística", 6],
+                    ["Economia e Finanças Públicas", 6],
+                    ["Administração Geral e Pública", 6],
+                  ]
+                : [
+                    ["Língua Portuguesa", 10],
+                    ["Fluência em Dados", 10],
+                    ["Língua Inglesa", 8],
+                    ["Raciocínio Lógico e Estatística", 8],
+                    ["Direito Constitucional", 8],
+                    ["Direito Administrativo", 8],
+                    ["Administração Geral e Pública e Finanças Públicas", 8],
+                  ]
+              ).map(([name, questions]) => (
+                <li key={name}>
+                  <strong>{name}</strong>
+                  <span>{questions} questões · {questions} pontos</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+        <p className="plan-discursive-note">
+          <strong>Prova discursiva:</strong>{" "}
+          {role === "auditor"
+            ? "duas respostas de 20 a 30 linhas: uma de Direito Tributário e outra de Legislação Aduaneira."
+            : "uma resposta de 20 a 30 linhas sobre Direito Tributário e Previdenciário."}
+          {" "}O cronograma reserva um treino discursivo por semana.
+        </p>
+      </section>
       <section className="panel plan-config">
         <h2>Personalize sua preparação</h2>
         <RolePicker compact role={role} onChange={setRole} />
@@ -111,13 +189,13 @@ function Plano() {
             label="Duração do plano"
             value={weeks}
             onChange={setWeeks}
-            options={["4", "8", "12", "16", "24"].map((n) => ({ value: n, label: `${n} semanas` }))}
+            options={["4", "8", "10", "12"].map((n) => ({ value: n, label: `${n} semanas` }))}
           />
         </div>
         <div className="callout">
-          O ciclo alterna todas as disciplinas do cargo, avança nos assuntos do edital e reserva um
-          bloco diário para questões e revisão. É um plano de rotina, não uma promessa de concluir
-          todo o conteúdo no período escolhido.
+          A distribuição considera a pontuação de cada disciplina no edital: os específicos recebem
+          mais tempo porque cada questão vale o dobro. O ciclo alterna teoria, questões, revisão
+          espaçada e treino discursivo semanal.
         </div>
         <div className="action-row">
           <span className="helper">
