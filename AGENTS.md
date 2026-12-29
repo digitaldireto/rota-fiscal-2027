@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start file routes with the shared study shell in the root layout; this keeps navigation consistent across every study page.
+- Keep the student's state in versioned browser localStorage with hydration and failure handling, never an account or remote database; the owner explicitly requires browser-only saving.
+- Keep syllabus and question content in src/data, and pure selection, correction and schedule rules in src/lib/study.ts; this makes educational behavior independently testable.
+- Historical questions retain FGV provenance and the legislation date, while generated arithmetic exercises are labeled as original; do not present historical material as current law.

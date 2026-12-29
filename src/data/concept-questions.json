@@ -1,0 +1,2042 @@
+[
+  {
+    "id": "conceito-analista-0",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Coerência e coesão textual",
+    "statement": "Em “O contribuinte entregou os documentos. Eles foram conferidos”, o pronome “eles” retoma:",
+    "options": [
+      "os documentos",
+      "o contribuinte",
+      "o ato de conferir",
+      "a entrega",
+      "nenhum termo anterior"
+    ],
+    "answer": 0,
+    "explanation": "O pronome masculino plural concorda com “documentos” e retoma esse referente, criando coesão referencial.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-0",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Coerência e coesão textual",
+    "statement": "Em “O contribuinte entregou os documentos. Eles foram conferidos”, o pronome “eles” retoma:",
+    "options": [
+      "os documentos",
+      "o contribuinte",
+      "o ato de conferir",
+      "a entrega",
+      "nenhum termo anterior"
+    ],
+    "answer": 0,
+    "explanation": "O pronome masculino plural concorda com “documentos” e retoma esse referente, criando coesão referencial.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-1",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego de conectores",
+    "statement": "Em “Estudou muito, porém não foi aprovado”, o conectivo “porém” estabelece relação de:",
+    "options": [
+      "oposição",
+      "causa",
+      "conclusão",
+      "condição",
+      "finalidade"
+    ],
+    "answer": 0,
+    "explanation": "“Porém” é uma conjunção adversativa: contrapõe a expectativa de aprovação ao resultado.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-1",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego de conectores",
+    "statement": "Em “Estudou muito, porém não foi aprovado”, o conectivo “porém” estabelece relação de:",
+    "options": [
+      "oposição",
+      "causa",
+      "conclusão",
+      "condição",
+      "finalidade"
+    ],
+    "answer": 0,
+    "explanation": "“Porém” é uma conjunção adversativa: contrapõe a expectativa de aprovação ao resultado.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-2",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Qual frase apresenta uso correto da crase?",
+    "options": [
+      "A servidora dirigiu-se à repartição.",
+      "A servidora começou à estudar.",
+      "O documento pertence à ele.",
+      "A reunião ocorrerá à partir das nove.",
+      "O auditor foi à pé."
+    ],
+    "answer": 0,
+    "explanation": "“Dirigir-se” exige preposição a; “repartição” admite artigo a. A combinação é à. Não há crase antes de verbo, pronome pessoal ou em “a pé”.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-2",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Qual frase apresenta uso correto da crase?",
+    "options": [
+      "A servidora dirigiu-se à repartição.",
+      "A servidora começou à estudar.",
+      "O documento pertence à ele.",
+      "A reunião ocorrerá à partir das nove.",
+      "O auditor foi à pé."
+    ],
+    "answer": 0,
+    "explanation": "“Dirigir-se” exige preposição a; “repartição” admite artigo a. A combinação é à. Não há crase antes de verbo, pronome pessoal ou em “a pé”.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-3",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Concordância nominal e verbal",
+    "statement": "Qual frase está de acordo com a norma-padrão?",
+    "options": [
+      "Faz dois anos que ela estuda.",
+      "Fazem dois anos que ela estuda.",
+      "Houveram muitas inscrições.",
+      "Existe muitas dúvidas.",
+      "Os documento foram entregues."
+    ],
+    "answer": 0,
+    "explanation": "O verbo fazer, indicando tempo decorrido, é impessoal e fica no singular. Haver no sentido de existir também é impessoal.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-3",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Concordância nominal e verbal",
+    "statement": "Qual frase está de acordo com a norma-padrão?",
+    "options": [
+      "Faz dois anos que ela estuda.",
+      "Fazem dois anos que ela estuda.",
+      "Houveram muitas inscrições.",
+      "Existe muitas dúvidas.",
+      "Os documento foram entregues."
+    ],
+    "answer": 0,
+    "explanation": "O verbo fazer, indicando tempo decorrido, é impessoal e fica no singular. Haver no sentido de existir também é impessoal.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-4",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “O candidato, dedicado aos estudos, revisou a matéria”, as vírgulas:",
+    "options": [
+      "isolam uma expressão explicativa",
+      "separam sujeito e verbo sem intercalação",
+      "indicam uma pergunta",
+      "introduzem uma citação direta",
+      "substituem a concordância verbal"
+    ],
+    "answer": 0,
+    "explanation": "“Dedicado aos estudos” é uma expressão intercalada de valor explicativo e deve ser isolada.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-4",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “O candidato, dedicado aos estudos, revisou a matéria”, as vírgulas:",
+    "options": [
+      "isolam uma expressão explicativa",
+      "separam sujeito e verbo sem intercalação",
+      "indicam uma pergunta",
+      "introduzem uma citação direta",
+      "substituem a concordância verbal"
+    ],
+    "answer": 0,
+    "explanation": "“Dedicado aos estudos” é uma expressão intercalada de valor explicativo e deve ser isolada.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-5",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Na frase “A notícia foi um balde de água fria”, a expressão destacada foi usada em sentido:",
+    "options": [
+      "figurado",
+      "literal",
+      "técnico hidráulico",
+      "exclusivamente jurídico",
+      "numérico"
+    ],
+    "answer": 0,
+    "explanation": "A expressão comunica decepção, não o derramamento literal de água.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-5",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Na frase “A notícia foi um balde de água fria”, a expressão destacada foi usada em sentido:",
+    "options": [
+      "figurado",
+      "literal",
+      "técnico hidráulico",
+      "exclusivamente jurídico",
+      "numérico"
+    ],
+    "answer": 0,
+    "explanation": "A expressão comunica decepção, não o derramamento literal de água.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-6",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos",
+    "statement": "Read: “Taxpayers must keep records because they may be requested during an audit.” Why should taxpayers keep records?",
+    "options": [
+      "They may be requested during an audit.",
+      "They are always destroyed after an audit.",
+      "Audits prohibit written records.",
+      "Taxes are never documented.",
+      "Records eliminate all taxes."
+    ],
+    "answer": 0,
+    "explanation": "“Because” introduces the reason: the records may be requested during an audit. Must expresses obligation.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-6",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos",
+    "statement": "Read: “Taxpayers must keep records because they may be requested during an audit.” Why should taxpayers keep records?",
+    "options": [
+      "They may be requested during an audit.",
+      "They are always destroyed after an audit.",
+      "Audits prohibit written records.",
+      "Taxes are never documented.",
+      "Records eliminate all taxes."
+    ],
+    "answer": 0,
+    "explanation": "“Because” introduces the reason: the records may be requested during an audit. Must expresses obligation.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-7",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Vocabulário em contexto",
+    "statement": "Read: “Although the system was complex, the team completed the task.” The word “although” introduces:",
+    "options": [
+      "concession",
+      "purpose",
+      "addition",
+      "consequence",
+      "chronological sequence"
+    ],
+    "answer": 0,
+    "explanation": "“Although” means “embora” and introduces a circumstance contrary to the expected outcome.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-7",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Vocabulário em contexto",
+    "statement": "Read: “Although the system was complex, the team completed the task.” The word “although” introduces:",
+    "options": [
+      "concession",
+      "purpose",
+      "addition",
+      "consequence",
+      "chronological sequence"
+    ],
+    "answer": 0,
+    "explanation": "“Although” means “embora” and introduces a circumstance contrary to the expected outcome.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-8",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Inferências",
+    "statement": "Read: “The office has reduced paper use by adopting digital forms.” What can be inferred?",
+    "options": [
+      "Digital forms contributed to lower paper consumption.",
+      "Paper use has necessarily risen.",
+      "All offices abandoned computers.",
+      "Digital forms require no electricity.",
+      "The office stopped receiving forms."
+    ],
+    "answer": 0,
+    "explanation": "The adoption of digital forms is presented as the means by which paper use was reduced.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-8",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Inferências",
+    "statement": "Read: “The office has reduced paper use by adopting digital forms.” What can be inferred?",
+    "options": [
+      "Digital forms contributed to lower paper consumption.",
+      "Paper use has necessarily risen.",
+      "All offices abandoned computers.",
+      "Digital forms require no electricity.",
+      "The office stopped receiving forms."
+    ],
+    "answer": 0,
+    "explanation": "The adoption of digital forms is presented as the means by which paper use was reduced.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-9",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "statement": "O habeas corpus é destinado a proteger:",
+    "options": [
+      "a liberdade de locomoção",
+      "qualquer interesse patrimonial",
+      "apenas o acesso a dados pessoais",
+      "a propriedade intelectual",
+      "o direito de receber dividendos"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição, art. 5º, LXVIII, prevê habeas corpus quando alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-9",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "statement": "O habeas corpus é destinado a proteger:",
+    "options": [
+      "a liberdade de locomoção",
+      "qualquer interesse patrimonial",
+      "apenas o acesso a dados pessoais",
+      "a propriedade intelectual",
+      "o direito de receber dividendos"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição, art. 5º, LXVIII, prevê habeas corpus quando alguém sofrer ou se achar ameaçado de sofrer violência ou coação em sua liberdade de locomoção.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "statement": "O habeas data permite, entre outras finalidades:",
+    "options": [
+      "conhecer informações pessoais em registros de entidades governamentais ou de caráter público",
+      "liberar automaticamente qualquer preso",
+      "anular qualquer tributo",
+      "revisar toda decisão judicial",
+      "substituir uma ação penal"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição, art. 5º, LXXII, prevê conhecimento e retificação de informações relativas à pessoa do impetrante em registros de caráter público.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "statement": "O habeas data permite, entre outras finalidades:",
+    "options": [
+      "conhecer informações pessoais em registros de entidades governamentais ou de caráter público",
+      "liberar automaticamente qualquer preso",
+      "anular qualquer tributo",
+      "revisar toda decisão judicial",
+      "substituir uma ação penal"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição, art. 5º, LXXII, prevê conhecimento e retificação de informações relativas à pessoa do impetrante em registros de caráter público.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Princípios da Administração Pública",
+    "statement": "Qual princípio está expressamente previsto no art. 37, caput, da Constituição?",
+    "options": [
+      "impessoalidade",
+      "lucratividade",
+      "competição comercial",
+      "rentabilidade",
+      "exclusividade"
+    ],
+    "answer": 0,
+    "explanation": "O art. 37 enuncia legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Princípios da Administração Pública",
+    "statement": "Qual princípio está expressamente previsto no art. 37, caput, da Constituição?",
+    "options": [
+      "impessoalidade",
+      "lucratividade",
+      "competição comercial",
+      "rentabilidade",
+      "exclusividade"
+    ],
+    "answer": 0,
+    "explanation": "O art. 37 enuncia legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Organização político-administrativa",
+    "statement": "A organização político-administrativa da República Federativa do Brasil compreende:",
+    "options": [
+      "União, Estados, Distrito Federal e Municípios",
+      "apenas União e Estados",
+      "União e regiões administrativas sem autonomia",
+      "Estados e Territórios, exclusivamente",
+      "somente os Municípios"
+    ],
+    "answer": 0,
+    "explanation": "O art. 18 da Constituição prevê os quatro entes federativos, todos autônomos nos termos constitucionais.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Organização político-administrativa",
+    "statement": "A organização político-administrativa da República Federativa do Brasil compreende:",
+    "options": [
+      "União, Estados, Distrito Federal e Municípios",
+      "apenas União e Estados",
+      "União e regiões administrativas sem autonomia",
+      "Estados e Territórios, exclusivamente",
+      "somente os Municípios"
+    ],
+    "answer": 0,
+    "explanation": "O art. 18 da Constituição prevê os quatro entes federativos, todos autônomos nos termos constitucionais.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "No controle difuso de constitucionalidade, a questão constitucional é apreciada:",
+    "options": [
+      "incidentalmente em um caso concreto",
+      "somente por decreto do Executivo",
+      "apenas pelo Congresso em votação popular",
+      "sem qualquer processo judicial",
+      "exclusivamente por tribunal administrativo"
+    ],
+    "answer": 0,
+    "explanation": "O controle difuso ocorre no julgamento de casos concretos por juízes e tribunais, observadas as regras de competência e de reserva de plenário.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Controle de constitucionalidade",
+    "statement": "No controle difuso de constitucionalidade, a questão constitucional é apreciada:",
+    "options": [
+      "incidentalmente em um caso concreto",
+      "somente por decreto do Executivo",
+      "apenas pelo Congresso em votação popular",
+      "sem qualquer processo judicial",
+      "exclusivamente por tribunal administrativo"
+    ],
+    "answer": 0,
+    "explanation": "O controle difuso ocorre no julgamento de casos concretos por juízes e tribunais, observadas as regras de competência e de reserva de plenário.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-14",
+    "role": "analista",
+    "subject": "administrativo",
+    "topic": "Ato administrativo",
+    "statement": "A revogação de um ato administrativo válido decorre, em regra, de:",
+    "options": [
+      "razões de conveniência e oportunidade",
+      "ilegalidade que exige necessariamente anulação",
+      "ausência de competência judicial penal",
+      "falsificação obrigatória do ato",
+      "mera alteração do nome do agente"
+    ],
+    "answer": 0,
+    "explanation": "A revogação incide sobre ato válido, por mérito administrativo. A anulação decorre de ilegalidade, conforme art. 53 da Lei 9.784/1999.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-14",
+    "role": "auditor",
+    "subject": "administrativo",
+    "topic": "Ato administrativo",
+    "statement": "A revogação de um ato administrativo válido decorre, em regra, de:",
+    "options": [
+      "razões de conveniência e oportunidade",
+      "ilegalidade que exige necessariamente anulação",
+      "ausência de competência judicial penal",
+      "falsificação obrigatória do ato",
+      "mera alteração do nome do agente"
+    ],
+    "answer": 0,
+    "explanation": "A revogação incide sobre ato válido, por mérito administrativo. A anulação decorre de ilegalidade, conforme art. 53 da Lei 9.784/1999.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-15",
+    "role": "analista",
+    "subject": "administrativo",
+    "topic": "Ato administrativo",
+    "statement": "A anulação de um ato administrativo está ligada à sua:",
+    "options": [
+      "ilegalidade",
+      "conveniência exclusiva",
+      "oportunidade econômica apenas",
+      "popularidade",
+      "rentabilidade"
+    ],
+    "answer": 0,
+    "explanation": "Atos ilegais devem ser anulados, observadas as garantias processuais e limites legais. Não se confunde com revogação de atos válidos.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-15",
+    "role": "auditor",
+    "subject": "administrativo",
+    "topic": "Ato administrativo",
+    "statement": "A anulação de um ato administrativo está ligada à sua:",
+    "options": [
+      "ilegalidade",
+      "conveniência exclusiva",
+      "oportunidade econômica apenas",
+      "popularidade",
+      "rentabilidade"
+    ],
+    "answer": 0,
+    "explanation": "Atos ilegais devem ser anulados, observadas as garantias processuais e limites legais. Não se confunde com revogação de atos válidos.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-16",
+    "role": "analista",
+    "subject": "administrativo",
+    "topic": "Organização administrativa",
+    "statement": "Uma autarquia é uma entidade:",
+    "options": [
+      "de direito público criada por lei",
+      "privada criada exclusivamente por contrato verbal",
+      "sem personalidade jurídica",
+      "sempre empresarial e de direito privado",
+      "integrante do Poder Judiciário por definição"
+    ],
+    "answer": 0,
+    "explanation": "Autarquias integram a administração indireta e têm personalidade de direito público; sua criação ocorre por lei específica.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-16",
+    "role": "auditor",
+    "subject": "administrativo",
+    "topic": "Organização administrativa",
+    "statement": "Uma autarquia é uma entidade:",
+    "options": [
+      "de direito público criada por lei",
+      "privada criada exclusivamente por contrato verbal",
+      "sem personalidade jurídica",
+      "sempre empresarial e de direito privado",
+      "integrante do Poder Judiciário por definição"
+    ],
+    "answer": 0,
+    "explanation": "Autarquias integram a administração indireta e têm personalidade de direito público; sua criação ocorre por lei específica.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-17",
+    "role": "analista",
+    "subject": "administrativo",
+    "topic": "Poderes administrativos",
+    "statement": "O poder de polícia administrativa consiste, em essência, em:",
+    "options": [
+      "condicionar e restringir direitos em benefício do interesse público, nos limites legais",
+      "julgar definitivamente qualquer crime",
+      "substituir toda lei por decisão pessoal",
+      "eliminar o controle judicial",
+      "autorizar atos arbitrários sem motivação"
+    ],
+    "answer": 0,
+    "explanation": "O poder de polícia limita o exercício de direitos, atividades e bens em favor do interesse público, observada a legalidade.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-17",
+    "role": "auditor",
+    "subject": "administrativo",
+    "topic": "Poderes administrativos",
+    "statement": "O poder de polícia administrativa consiste, em essência, em:",
+    "options": [
+      "condicionar e restringir direitos em benefício do interesse público, nos limites legais",
+      "julgar definitivamente qualquer crime",
+      "substituir toda lei por decisão pessoal",
+      "eliminar o controle judicial",
+      "autorizar atos arbitrários sem motivação"
+    ],
+    "answer": 0,
+    "explanation": "O poder de polícia limita o exercício de direitos, atividades e bens em favor do interesse público, observada a legalidade.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-18",
+    "role": "analista",
+    "subject": "administrativo",
+    "topic": "Lei de Licitações e Contratos",
+    "statement": "A inexigibilidade de licitação é caracterizada pela:",
+    "options": [
+      "inviabilidade de competição",
+      "existência de qualquer emergência, exclusivamente",
+      "preferência pessoal do gestor",
+      "ausência total de planejamento",
+      "competição plenamente viável em todos os casos"
+    ],
+    "answer": 0,
+    "explanation": "O art. 74 da Lei 14.133/2021 disciplina a inexigibilidade quando inviável a competição. Dispensa e inexigibilidade têm pressupostos diferentes.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-18",
+    "role": "auditor",
+    "subject": "administrativo",
+    "topic": "Lei de Licitações e Contratos",
+    "statement": "A inexigibilidade de licitação é caracterizada pela:",
+    "options": [
+      "inviabilidade de competição",
+      "existência de qualquer emergência, exclusivamente",
+      "preferência pessoal do gestor",
+      "ausência total de planejamento",
+      "competição plenamente viável em todos os casos"
+    ],
+    "answer": 0,
+    "explanation": "O art. 74 da Lei 14.133/2021 disciplina a inexigibilidade quando inviável a competição. Dispensa e inexigibilidade têm pressupostos diferentes.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-19",
+    "role": "analista",
+    "subject": "administrativo",
+    "topic": "Proteção de dados pessoais",
+    "statement": "Segundo a LGPD, dado pessoal é informação relacionada a:",
+    "options": [
+      "pessoa natural identificada ou identificável",
+      "qualquer pessoa jurídica, exclusivamente",
+      "somente empresas estrangeiras",
+      "apenas objetos sem relação com pessoas",
+      "exclusivamente dados publicados em jornais"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, I, da Lei 13.709/2018 define dado pessoal pela vinculação a pessoa natural identificada ou identificável.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-19",
+    "role": "auditor",
+    "subject": "administrativo",
+    "topic": "Proteção de dados pessoais",
+    "statement": "Segundo a LGPD, dado pessoal é informação relacionada a:",
+    "options": [
+      "pessoa natural identificada ou identificável",
+      "qualquer pessoa jurídica, exclusivamente",
+      "somente empresas estrangeiras",
+      "apenas objetos sem relação com pessoas",
+      "exclusivamente dados publicados em jornais"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, I, da Lei 13.709/2018 define dado pessoal pela vinculação a pessoa natural identificada ou identificável.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-20",
+    "role": "analista",
+    "subject": "administracao-financas",
+    "topic": "Funções da administração",
+    "statement": "A função administrativa que define objetivos e os meios para alcançá-los é:",
+    "options": [
+      "planejamento",
+      "controle posterior, exclusivamente",
+      "escrituração tributária",
+      "execução judicial",
+      "auditoria externa"
+    ],
+    "answer": 0,
+    "explanation": "Planejar é estabelecer objetivos e cursos de ação. Organização estrutura recursos, direção mobiliza pessoas e controle acompanha resultados.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-20",
+    "role": "auditor",
+    "subject": "administracao",
+    "topic": "Funções da administração",
+    "statement": "A função administrativa que define objetivos e os meios para alcançá-los é:",
+    "options": [
+      "planejamento",
+      "controle posterior, exclusivamente",
+      "escrituração tributária",
+      "execução judicial",
+      "auditoria externa"
+    ],
+    "answer": 0,
+    "explanation": "Planejar é estabelecer objetivos e cursos de ação. Organização estrutura recursos, direção mobiliza pessoas e controle acompanha resultados.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-21",
+    "role": "analista",
+    "subject": "administracao-financas",
+    "topic": "Níveis de planejamento",
+    "statement": "O planejamento estratégico se caracteriza principalmente por:",
+    "options": [
+      "abranger a organização como um todo e orientar o longo prazo",
+      "detalhar exclusivamente tarefas diárias",
+      "substituir a execução de todas as ações",
+      "ignorar o ambiente externo",
+      "ser reservado apenas ao nível operacional"
+    ],
+    "answer": 0,
+    "explanation": "O planejamento estratégico pertence ao nível institucional e trata do posicionamento global. O tático se refere a áreas e o operacional a atividades específicas.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-21",
+    "role": "auditor",
+    "subject": "administracao",
+    "topic": "Níveis de planejamento",
+    "statement": "O planejamento estratégico se caracteriza principalmente por:",
+    "options": [
+      "abranger a organização como um todo e orientar o longo prazo",
+      "detalhar exclusivamente tarefas diárias",
+      "substituir a execução de todas as ações",
+      "ignorar o ambiente externo",
+      "ser reservado apenas ao nível operacional"
+    ],
+    "answer": 0,
+    "explanation": "O planejamento estratégico pertence ao nível institucional e trata do posicionamento global. O tático se refere a áreas e o operacional a atividades específicas.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-22",
+    "role": "analista",
+    "subject": "administracao-financas",
+    "topic": "Gestão por resultados",
+    "statement": "Um indicador de eficácia mede principalmente:",
+    "options": [
+      "o alcance dos objetivos e metas",
+      "apenas o custo de cada recurso",
+      "somente a existência de organogramas",
+      "o valor de mercado dos equipamentos",
+      "exclusivamente o número de reuniões"
+    ],
+    "answer": 0,
+    "explanation": "Eficácia se relaciona ao alcance de metas. Eficiência trata da relação entre recursos utilizados e resultados produzidos.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-22",
+    "role": "auditor",
+    "subject": "administracao",
+    "topic": "Gestão por resultados",
+    "statement": "Um indicador de eficácia mede principalmente:",
+    "options": [
+      "o alcance dos objetivos e metas",
+      "apenas o custo de cada recurso",
+      "somente a existência de organogramas",
+      "o valor de mercado dos equipamentos",
+      "exclusivamente o número de reuniões"
+    ],
+    "answer": 0,
+    "explanation": "Eficácia se relaciona ao alcance de metas. Eficiência trata da relação entre recursos utilizados e resultados produzidos.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-23",
+    "role": "analista",
+    "subject": "administracao-financas",
+    "topic": "Governança pública",
+    "statement": "Na governança pública, as funções essenciais são:",
+    "options": [
+      "avaliar, direcionar e monitorar",
+      "registrar, depreciar e amortizar",
+      "autuar, condenar e prender",
+      "fabricar, distribuir e vender",
+      "comprar, pagar e consumir"
+    ],
+    "answer": 0,
+    "explanation": "Governança avalia o ambiente e os resultados, direciona a atuação e monitora a gestão. A execução cotidiana é função da gestão.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-23",
+    "role": "auditor",
+    "subject": "administracao",
+    "topic": "Governança pública",
+    "statement": "Na governança pública, as funções essenciais são:",
+    "options": [
+      "avaliar, direcionar e monitorar",
+      "registrar, depreciar e amortizar",
+      "autuar, condenar e prender",
+      "fabricar, distribuir e vender",
+      "comprar, pagar e consumir"
+    ],
+    "answer": 0,
+    "explanation": "Governança avalia o ambiente e os resultados, direciona a atuação e monitora a gestão. A execução cotidiana é função da gestão.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-24",
+    "role": "analista",
+    "subject": "administracao-financas",
+    "topic": "Microeconomia",
+    "statement": "Um bem público puro é caracterizado por:",
+    "options": [
+      "não rivalidade e não exclusão",
+      "rivalidade e exclusão obrigatórias",
+      "oferta exclusiva por empresas privadas",
+      "consumo necessariamente individual",
+      "preço sempre superior ao custo marginal"
+    ],
+    "answer": 0,
+    "explanation": "Não rivalidade significa que o consumo por alguém não reduz a disponibilidade a outros; não exclusão indica dificuldade de excluir usuários.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-24",
+    "role": "auditor",
+    "subject": "economia",
+    "topic": "Microeconomia",
+    "statement": "Um bem público puro é caracterizado por:",
+    "options": [
+      "não rivalidade e não exclusão",
+      "rivalidade e exclusão obrigatórias",
+      "oferta exclusiva por empresas privadas",
+      "consumo necessariamente individual",
+      "preço sempre superior ao custo marginal"
+    ],
+    "answer": 0,
+    "explanation": "Não rivalidade significa que o consumo por alguém não reduz a disponibilidade a outros; não exclusão indica dificuldade de excluir usuários.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-25",
+    "role": "analista",
+    "subject": "administracao-financas",
+    "topic": "Finanças públicas",
+    "statement": "A função estabilizadora do Estado relaciona-se a:",
+    "options": [
+      "estabilidade de preços e nível de emprego e atividade",
+      "apenas distribuição física de documentos",
+      "exclusivamente fiscalização de portos",
+      "eliminação de todas as políticas fiscais",
+      "apenas definição da forma jurídica de empresas"
+    ],
+    "answer": 0,
+    "explanation": "A função estabilizadora usa políticas públicas para amenizar flutuações macroeconômicas, inflação e desemprego.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-25",
+    "role": "auditor",
+    "subject": "economia",
+    "topic": "Finanças públicas",
+    "statement": "A função estabilizadora do Estado relaciona-se a:",
+    "options": [
+      "estabilidade de preços e nível de emprego e atividade",
+      "apenas distribuição física de documentos",
+      "exclusivamente fiscalização de portos",
+      "eliminação de todas as políticas fiscais",
+      "apenas definição da forma jurídica de empresas"
+    ],
+    "answer": 0,
+    "explanation": "A função estabilizadora usa políticas públicas para amenizar flutuações macroeconômicas, inflação e desemprego.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-26",
+    "role": "analista",
+    "subject": "administracao-financas",
+    "topic": "Microeconomia",
+    "statement": "Uma externalidade negativa ocorre quando:",
+    "options": [
+      "uma atividade impõe custos a terceiros não refletidos integralmente no preço",
+      "o consumidor paga exatamente todos os custos sociais",
+      "todos os benefícios são exclusivamente privados",
+      "não há qualquer efeito sobre terceiros",
+      "a produção sempre gera ganho gratuito a terceiros"
+    ],
+    "answer": 0,
+    "explanation": "Poluição é um exemplo clássico: terceiros suportam custos sem que esses custos estejam integralmente internalizados na transação.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-26",
+    "role": "auditor",
+    "subject": "economia",
+    "topic": "Microeconomia",
+    "statement": "Uma externalidade negativa ocorre quando:",
+    "options": [
+      "uma atividade impõe custos a terceiros não refletidos integralmente no preço",
+      "o consumidor paga exatamente todos os custos sociais",
+      "todos os benefícios são exclusivamente privados",
+      "não há qualquer efeito sobre terceiros",
+      "a produção sempre gera ganho gratuito a terceiros"
+    ],
+    "answer": 0,
+    "explanation": "Poluição é um exemplo clássico: terceiros suportam custos sem que esses custos estejam integralmente internalizados na transação.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-27",
+    "role": "analista",
+    "subject": "dados",
+    "topic": "Linguagem SQL",
+    "statement": "Em SQL, qual cláusula filtra linhas antes do agrupamento?",
+    "options": [
+      "WHERE",
+      "ORDER BY",
+      "GROUP BY",
+      "SELECT DISTINCT",
+      "HAVING"
+    ],
+    "answer": 0,
+    "explanation": "WHERE filtra registros antes de GROUP BY. HAVING filtra os grupos resultantes, e ORDER BY ordena resultados.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-27",
+    "role": "auditor",
+    "subject": "dados",
+    "topic": "Linguagem SQL",
+    "statement": "Em SQL, qual cláusula filtra linhas antes do agrupamento?",
+    "options": [
+      "WHERE",
+      "ORDER BY",
+      "GROUP BY",
+      "SELECT DISTINCT",
+      "HAVING"
+    ],
+    "answer": 0,
+    "explanation": "WHERE filtra registros antes de GROUP BY. HAVING filtra os grupos resultantes, e ORDER BY ordena resultados.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-28",
+    "role": "analista",
+    "subject": "dados",
+    "topic": "Linguagem SQL",
+    "statement": "Em SQL, a função COUNT(*) retorna:",
+    "options": [
+      "a quantidade de linhas do conjunto consultado",
+      "sempre a soma dos valores de todas as colunas",
+      "a média dos registros",
+      "somente a maior chave primária",
+      "a concatenação de todas as linhas"
+    ],
+    "answer": 0,
+    "explanation": "COUNT(*) conta linhas, inclusive quando há valores nulos em alguma coluna. COUNT(coluna) conta valores não nulos da coluna.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-28",
+    "role": "auditor",
+    "subject": "dados",
+    "topic": "Linguagem SQL",
+    "statement": "Em SQL, a função COUNT(*) retorna:",
+    "options": [
+      "a quantidade de linhas do conjunto consultado",
+      "sempre a soma dos valores de todas as colunas",
+      "a média dos registros",
+      "somente a maior chave primária",
+      "a concatenação de todas as linhas"
+    ],
+    "answer": 0,
+    "explanation": "COUNT(*) conta linhas, inclusive quando há valores nulos em alguma coluna. COUNT(coluna) conta valores não nulos da coluna.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-29",
+    "role": "analista",
+    "subject": "dados",
+    "topic": "Bancos de dados relacionais",
+    "statement": "Uma chave primária deve:",
+    "options": [
+      "identificar unicamente cada registro e não aceitar nulos",
+      "conter obrigatoriamente nomes de pessoas",
+      "permitir sempre duplicidades",
+      "ser necessariamente um texto longo",
+      "ser idêntica em todas as linhas"
+    ],
+    "answer": 0,
+    "explanation": "A chave primária impõe unicidade e não nulidade. Pode ser composta de uma ou mais colunas.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-29",
+    "role": "auditor",
+    "subject": "dados",
+    "topic": "Bancos de dados relacionais",
+    "statement": "Uma chave primária deve:",
+    "options": [
+      "identificar unicamente cada registro e não aceitar nulos",
+      "conter obrigatoriamente nomes de pessoas",
+      "permitir sempre duplicidades",
+      "ser necessariamente um texto longo",
+      "ser idêntica em todas as linhas"
+    ],
+    "answer": 0,
+    "explanation": "A chave primária impõe unicidade e não nulidade. Pode ser composta de uma ou mais colunas.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-30",
+    "role": "analista",
+    "subject": "dados",
+    "topic": "Segurança da informação",
+    "statement": "A propriedade que assegura que os dados não sejam alterados indevidamente é:",
+    "options": [
+      "integridade",
+      "disponibilidade",
+      "publicidade",
+      "redundância",
+      "portabilidade"
+    ],
+    "answer": 0,
+    "explanation": "Integridade protege contra alteração indevida. Confidencialidade restringe acesso e disponibilidade garante acesso quando necessário.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-30",
+    "role": "auditor",
+    "subject": "dados",
+    "topic": "Segurança da informação",
+    "statement": "A propriedade que assegura que os dados não sejam alterados indevidamente é:",
+    "options": [
+      "integridade",
+      "disponibilidade",
+      "publicidade",
+      "redundância",
+      "portabilidade"
+    ],
+    "answer": 0,
+    "explanation": "Integridade protege contra alteração indevida. Confidencialidade restringe acesso e disponibilidade garante acesso quando necessário.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-31",
+    "role": "analista",
+    "subject": "dados",
+    "topic": "Riscos humanos e engenharia social",
+    "statement": "Phishing é uma técnica que procura:",
+    "options": [
+      "enganar pessoas para obter informações ou induzir ações prejudiciais",
+      "melhorar automaticamente a qualidade dos dados",
+      "assegurar sempre a autenticidade de e-mails",
+      "substituir a criptografia em repouso",
+      "eliminar a necessidade de verificação de identidade"
+    ],
+    "answer": 0,
+    "explanation": "Phishing usa mensagens fraudulentas e engenharia social. É importante verificar remetente, domínio e destino dos links.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-31",
+    "role": "auditor",
+    "subject": "dados",
+    "topic": "Riscos humanos e engenharia social",
+    "statement": "Phishing é uma técnica que procura:",
+    "options": [
+      "enganar pessoas para obter informações ou induzir ações prejudiciais",
+      "melhorar automaticamente a qualidade dos dados",
+      "assegurar sempre a autenticidade de e-mails",
+      "substituir a criptografia em repouso",
+      "eliminar a necessidade de verificação de identidade"
+    ],
+    "answer": 0,
+    "explanation": "Phishing usa mensagens fraudulentas e engenharia social. É importante verificar remetente, domínio e destino dos links.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-32",
+    "role": "analista",
+    "subject": "dados",
+    "topic": "Inteligência artificial generativa",
+    "statement": "Uma alucinação em um modelo de linguagem é:",
+    "options": [
+      "uma resposta plausível, mas incorreta ou sem fundamento verificável",
+      "uma garantia matemática de correção",
+      "uma cópia sempre idêntica do banco de dados",
+      "um mecanismo infalível de auditoria",
+      "um sinônimo obrigatório de criptografia"
+    ],
+    "answer": 0,
+    "explanation": "Modelos podem gerar conteúdo que soa convincente sem corresponder aos fatos. Por isso, resultados exigem verificação e supervisão humana.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-32",
+    "role": "auditor",
+    "subject": "dados",
+    "topic": "Inteligência artificial generativa",
+    "statement": "Uma alucinação em um modelo de linguagem é:",
+    "options": [
+      "uma resposta plausível, mas incorreta ou sem fundamento verificável",
+      "uma garantia matemática de correção",
+      "uma cópia sempre idêntica do banco de dados",
+      "um mecanismo infalível de auditoria",
+      "um sinônimo obrigatório de criptografia"
+    ],
+    "answer": 0,
+    "explanation": "Modelos podem gerar conteúdo que soa convincente sem corresponder aos fatos. Por isso, resultados exigem verificação e supervisão humana.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-33",
+    "role": "analista",
+    "subject": "dados",
+    "topic": "Governança da inteligência artificial",
+    "statement": "Ao usar IA em decisões públicas, é importante:",
+    "options": [
+      "manter supervisão humana e responsabilidade decisória",
+      "transferir toda responsabilidade ao modelo",
+      "dispensar explicações e controles",
+      "enviar sempre dados sigilosos a qualquer ferramenta",
+      "presumir que resultados não têm vieses"
+    ],
+    "answer": 0,
+    "explanation": "Supervisão humana, verificação, proteção de dados e responsabilização são cuidados essenciais em aplicações de IA na administração pública.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-33",
+    "role": "auditor",
+    "subject": "dados",
+    "topic": "Governança da inteligência artificial",
+    "statement": "Ao usar IA em decisões públicas, é importante:",
+    "options": [
+      "manter supervisão humana e responsabilidade decisória",
+      "transferir toda responsabilidade ao modelo",
+      "dispensar explicações e controles",
+      "enviar sempre dados sigilosos a qualquer ferramenta",
+      "presumir que resultados não têm vieses"
+    ],
+    "answer": 0,
+    "explanation": "Supervisão humana, verificação, proteção de dados e responsabilização são cuidados essenciais em aplicações de IA na administração pública.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-34",
+    "role": "analista",
+    "subject": "dados",
+    "topic": "Versionamento de códigos",
+    "statement": "Em Git, um commit representa:",
+    "options": [
+      "um registro de alterações no histórico do repositório",
+      "a exclusão obrigatória de todos os arquivos",
+      "a instalação automática de um banco de dados",
+      "uma senha de acesso à nuvem",
+      "a conversão de código em arquivo PDF"
+    ],
+    "answer": 0,
+    "explanation": "Um commit registra uma versão das alterações acompanhadas, com metadados como autor e mensagem.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-34",
+    "role": "auditor",
+    "subject": "dados",
+    "topic": "Versionamento de códigos",
+    "statement": "Em Git, um commit representa:",
+    "options": [
+      "um registro de alterações no histórico do repositório",
+      "a exclusão obrigatória de todos os arquivos",
+      "a instalação automática de um banco de dados",
+      "uma senha de acesso à nuvem",
+      "a conversão de código em arquivo PDF"
+    ],
+    "answer": 0,
+    "explanation": "Um commit registra uma versão das alterações acompanhadas, com metadados como autor e mensagem.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-35",
+    "role": "analista",
+    "subject": "contabilidade",
+    "topic": "Equação fundamental do patrimônio",
+    "statement": "A equação patrimonial básica é:",
+    "options": [
+      "Ativo = Passivo + Patrimônio Líquido",
+      "Ativo = Passivo − Patrimônio Líquido",
+      "Passivo = Ativo + Patrimônio Líquido",
+      "Patrimônio Líquido = Ativo + Passivo",
+      "Ativo + Passivo + Patrimônio Líquido = 0"
+    ],
+    "answer": 0,
+    "explanation": "Os recursos controlados (ativo) são financiados por obrigações (passivo) e pela participação residual dos proprietários (patrimônio líquido).",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-35",
+    "role": "auditor",
+    "subject": "contabilidade-avancada",
+    "topic": "Equação fundamental do patrimônio",
+    "statement": "A equação patrimonial básica é:",
+    "options": [
+      "Ativo = Passivo + Patrimônio Líquido",
+      "Ativo = Passivo − Patrimônio Líquido",
+      "Passivo = Ativo + Patrimônio Líquido",
+      "Patrimônio Líquido = Ativo + Passivo",
+      "Ativo + Passivo + Patrimônio Líquido = 0"
+    ],
+    "answer": 0,
+    "explanation": "Os recursos controlados (ativo) são financiados por obrigações (passivo) e pela participação residual dos proprietários (patrimônio líquido).",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-36",
+    "role": "analista",
+    "subject": "contabilidade",
+    "topic": "Escrituração e partidas dobradas",
+    "statement": "No método das partidas dobradas:",
+    "options": [
+      "o total de débitos é igual ao total de créditos em cada lançamento",
+      "todos os lançamentos são apenas débitos",
+      "débitos sempre representam despesas",
+      "créditos sempre representam receitas",
+      "o balanço dispensa contas patrimoniais"
+    ],
+    "answer": 0,
+    "explanation": "Todo lançamento mantém a igualdade entre débitos e créditos, embora possa afetar múltiplas contas.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-36",
+    "role": "auditor",
+    "subject": "contabilidade-avancada",
+    "topic": "Escrituração e partidas dobradas",
+    "statement": "No método das partidas dobradas:",
+    "options": [
+      "o total de débitos é igual ao total de créditos em cada lançamento",
+      "todos os lançamentos são apenas débitos",
+      "débitos sempre representam despesas",
+      "créditos sempre representam receitas",
+      "o balanço dispensa contas patrimoniais"
+    ],
+    "answer": 0,
+    "explanation": "Todo lançamento mantém a igualdade entre débitos e créditos, embora possa afetar múltiplas contas.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-37",
+    "role": "analista",
+    "subject": "contabilidade",
+    "topic": "Depreciação",
+    "statement": "A depreciação representa:",
+    "options": [
+      "a alocação sistemática do valor depreciável ao longo da vida útil",
+      "a avaliação diária obrigatória pelo preço de bolsa",
+      "o pagamento de uma dívida bancária",
+      "o reconhecimento automático de receita",
+      "a baixa imediata de qualquer ativo adquirido"
+    ],
+    "answer": 0,
+    "explanation": "O valor depreciável é o custo ou valor que o substitui, menos o valor residual. A alocação deve refletir o padrão de consumo dos benefícios econômicos.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-37",
+    "role": "auditor",
+    "subject": "contabilidade-avancada",
+    "topic": "Depreciação",
+    "statement": "A depreciação representa:",
+    "options": [
+      "a alocação sistemática do valor depreciável ao longo da vida útil",
+      "a avaliação diária obrigatória pelo preço de bolsa",
+      "o pagamento de uma dívida bancária",
+      "o reconhecimento automático de receita",
+      "a baixa imediata de qualquer ativo adquirido"
+    ],
+    "answer": 0,
+    "explanation": "O valor depreciável é o custo ou valor que o substitui, menos o valor residual. A alocação deve refletir o padrão de consumo dos benefícios econômicos.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-38",
+    "role": "analista",
+    "subject": "contabilidade",
+    "topic": "Demonstrações contábeis",
+    "statement": "O balanço patrimonial evidencia:",
+    "options": [
+      "a posição patrimonial e financeira em uma data",
+      "exclusivamente as vendas do período",
+      "somente recebimentos em caixa",
+      "apenas os impostos pagos",
+      "somente projeções futuras"
+    ],
+    "answer": 0,
+    "explanation": "O balanço mostra ativos, passivos e patrimônio líquido em determinada data. A DRE evidencia desempenho do período.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-38",
+    "role": "auditor",
+    "subject": "contabilidade-avancada",
+    "topic": "Demonstrações contábeis",
+    "statement": "O balanço patrimonial evidencia:",
+    "options": [
+      "a posição patrimonial e financeira em uma data",
+      "exclusivamente as vendas do período",
+      "somente recebimentos em caixa",
+      "apenas os impostos pagos",
+      "somente projeções futuras"
+    ],
+    "answer": 0,
+    "explanation": "O balanço mostra ativos, passivos e patrimônio líquido em determinada data. A DRE evidencia desempenho do período.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-39",
+    "role": "analista",
+    "subject": "contabilidade",
+    "topic": "Demonstração do fluxo de caixa",
+    "statement": "A DFC classifica os fluxos de caixa em atividades:",
+    "options": [
+      "operacionais, de investimento e de financiamento",
+      "tributárias, judiciais e penais",
+      "somente internas e externas",
+      "de lucro real e lucro presumido",
+      "de risco baixo e risco alto"
+    ],
+    "answer": 0,
+    "explanation": "A classificação em três grupos permite compreender a origem e o uso do caixa na operação, nos investimentos e no financiamento.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-39",
+    "role": "auditor",
+    "subject": "contabilidade-avancada",
+    "topic": "Demonstração do fluxo de caixa",
+    "statement": "A DFC classifica os fluxos de caixa em atividades:",
+    "options": [
+      "operacionais, de investimento e de financiamento",
+      "tributárias, judiciais e penais",
+      "somente internas e externas",
+      "de lucro real e lucro presumido",
+      "de risco baixo e risco alto"
+    ],
+    "answer": 0,
+    "explanation": "A classificação em três grupos permite compreender a origem e o uso do caixa na operação, nos investimentos e no financiamento.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-40",
+    "role": "auditor",
+    "subject": "auditoria",
+    "topic": "Evidências de auditoria",
+    "statement": "A suficiência da evidência de auditoria está relacionada à sua:",
+    "options": [
+      "quantidade",
+      "cor da documentação",
+      "exclusiva forma digital",
+      "ordem alfabética",
+      "divulgação irrestrita"
+    ],
+    "answer": 0,
+    "explanation": "Suficiência se refere à quantidade; adequação é a qualidade, abrangendo relevância e confiabilidade da evidência.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-41",
+    "role": "auditor",
+    "subject": "auditoria",
+    "topic": "Procedimentos de auditoria",
+    "statement": "Confirmação externa é um procedimento que obtém evidência:",
+    "options": [
+      "por resposta direta de terceiro ao auditor",
+      "somente por opinião verbal da própria equipe",
+      "sem qualquer comunicação com terceiros",
+      "exclusivamente pela leitura do organograma",
+      "apenas pela inspeção física de mercadorias"
+    ],
+    "answer": 0,
+    "explanation": "A confirmação externa busca resposta diretamente de uma terceira parte, em papel, meio eletrônico ou outro meio, sob controle do auditor.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-42",
+    "role": "auditor",
+    "subject": "auditoria",
+    "topic": "Testes substantivos",
+    "statement": "Os testes substantivos têm como objetivo principal:",
+    "options": [
+      "detectar distorções relevantes no nível de afirmações",
+      "garantir que nunca haverá fraude futura",
+      "substituir todas as demonstrações contábeis",
+      "determinar a alíquota de todos os tributos",
+      "eliminar a necessidade de julgamento profissional"
+    ],
+    "answer": 0,
+    "explanation": "Procedimentos substantivos incluem testes de detalhes e procedimentos analíticos substantivos para detectar distorções relevantes.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-43",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Conceito de tributo",
+    "statement": "Segundo o CTN, tributo é prestação que:",
+    "options": [
+      "não constitui sanção de ato ilícito",
+      "é sempre uma penalidade criminal",
+      "pode ser instituída sem lei",
+      "é sempre voluntária",
+      "é cobrada apenas por escolha do contribuinte"
+    ],
+    "answer": 0,
+    "explanation": "O art. 3º do CTN define tributo como prestação pecuniária compulsória, instituída em lei, que não constitui sanção de ato ilícito e é cobrada mediante atividade vinculada.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-43",
+    "role": "auditor",
+    "subject": "tributario",
+    "topic": "Conceito de tributo",
+    "statement": "Segundo o CTN, tributo é prestação que:",
+    "options": [
+      "não constitui sanção de ato ilícito",
+      "é sempre uma penalidade criminal",
+      "pode ser instituída sem lei",
+      "é sempre voluntária",
+      "é cobrada apenas por escolha do contribuinte"
+    ],
+    "answer": 0,
+    "explanation": "O art. 3º do CTN define tributo como prestação pecuniária compulsória, instituída em lei, que não constitui sanção de ato ilícito e é cobrada mediante atividade vinculada.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-44",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Obrigação tributária principal e acessória",
+    "statement": "A obrigação tributária principal tem por objeto:",
+    "options": [
+      "o pagamento de tributo ou penalidade pecuniária",
+      "exclusivamente a entrega de declarações",
+      "somente a emissão de notas fiscais",
+      "apenas o cadastro do contribuinte",
+      "nenhuma prestação patrimonial"
+    ],
+    "answer": 0,
+    "explanation": "Conforme art. 113, §1º, do CTN, a obrigação principal surge com o fato gerador e tem por objeto pagar tributo ou penalidade pecuniária.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-44",
+    "role": "auditor",
+    "subject": "tributario",
+    "topic": "Obrigação tributária principal e acessória",
+    "statement": "A obrigação tributária principal tem por objeto:",
+    "options": [
+      "o pagamento de tributo ou penalidade pecuniária",
+      "exclusivamente a entrega de declarações",
+      "somente a emissão de notas fiscais",
+      "apenas o cadastro do contribuinte",
+      "nenhuma prestação patrimonial"
+    ],
+    "answer": 0,
+    "explanation": "Conforme art. 113, §1º, do CTN, a obrigação principal surge com o fato gerador e tem por objeto pagar tributo ou penalidade pecuniária.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-45",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Obrigação tributária principal e acessória",
+    "statement": "A obrigação tributária acessória compreende:",
+    "options": [
+      "prestações positivas ou negativas no interesse da arrecadação ou fiscalização",
+      "somente o pagamento do imposto",
+      "apenas contribuições previdenciárias",
+      "exclusivamente multas criminais",
+      "o pagamento obrigatório de honorários privados"
+    ],
+    "answer": 0,
+    "explanation": "O art. 113, §2º, do CTN prevê prestações de fazer ou não fazer ligadas à arrecadação e fiscalização, como escriturar e declarar.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-45",
+    "role": "auditor",
+    "subject": "tributario",
+    "topic": "Obrigação tributária principal e acessória",
+    "statement": "A obrigação tributária acessória compreende:",
+    "options": [
+      "prestações positivas ou negativas no interesse da arrecadação ou fiscalização",
+      "somente o pagamento do imposto",
+      "apenas contribuições previdenciárias",
+      "exclusivamente multas criminais",
+      "o pagamento obrigatório de honorários privados"
+    ],
+    "answer": 0,
+    "explanation": "O art. 113, §2º, do CTN prevê prestações de fazer ou não fazer ligadas à arrecadação e fiscalização, como escriturar e declarar.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-46",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Constituição do crédito tributário",
+    "statement": "O lançamento tributário é atividade administrativa:",
+    "options": [
+      "vinculada e obrigatória",
+      "sempre discricionária e facultativa",
+      "privativa do Poder Legislativo",
+      "exclusivamente judicial",
+      "dependente da vontade do contribuinte"
+    ],
+    "answer": 0,
+    "explanation": "O art. 142, parágrafo único, do CTN estabelece que a atividade administrativa de lançamento é vinculada e obrigatória.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-46",
+    "role": "auditor",
+    "subject": "tributario",
+    "topic": "Constituição do crédito tributário",
+    "statement": "O lançamento tributário é atividade administrativa:",
+    "options": [
+      "vinculada e obrigatória",
+      "sempre discricionária e facultativa",
+      "privativa do Poder Legislativo",
+      "exclusivamente judicial",
+      "dependente da vontade do contribuinte"
+    ],
+    "answer": 0,
+    "explanation": "O art. 142, parágrafo único, do CTN estabelece que a atividade administrativa de lançamento é vinculada e obrigatória.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-47",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Suspensão da exigibilidade",
+    "statement": "Qual hipótese suspende a exigibilidade do crédito tributário?",
+    "options": [
+      "parcelamento",
+      "pagamento integral",
+      "remissão",
+      "prescrição",
+      "decadência"
+    ],
+    "answer": 0,
+    "explanation": "O parcelamento é hipótese de suspensão no art. 151, VI, do CTN. Pagamento, remissão, prescrição e decadência são hipóteses de extinção.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-47",
+    "role": "auditor",
+    "subject": "tributario",
+    "topic": "Suspensão da exigibilidade",
+    "statement": "Qual hipótese suspende a exigibilidade do crédito tributário?",
+    "options": [
+      "parcelamento",
+      "pagamento integral",
+      "remissão",
+      "prescrição",
+      "decadência"
+    ],
+    "answer": 0,
+    "explanation": "O parcelamento é hipótese de suspensão no art. 151, VI, do CTN. Pagamento, remissão, prescrição e decadência são hipóteses de extinção.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-48",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Exclusão do crédito tributário",
+    "statement": "São modalidades de exclusão do crédito tributário:",
+    "options": [
+      "isenção e anistia",
+      "pagamento e compensação",
+      "moratória e depósito",
+      "prescrição e decadência",
+      "lançamento e fiscalização"
+    ],
+    "answer": 0,
+    "explanation": "O art. 175 do CTN indica isenção e anistia como exclusão do crédito, sem dispensar obrigações acessórias salvo disposição em contrário.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-48",
+    "role": "auditor",
+    "subject": "tributario",
+    "topic": "Exclusão do crédito tributário",
+    "statement": "São modalidades de exclusão do crédito tributário:",
+    "options": [
+      "isenção e anistia",
+      "pagamento e compensação",
+      "moratória e depósito",
+      "prescrição e decadência",
+      "lançamento e fiscalização"
+    ],
+    "answer": 0,
+    "explanation": "O art. 175 do CTN indica isenção e anistia como exclusão do crédito, sem dispensar obrigações acessórias salvo disposição em contrário.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-49",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Competência tributária",
+    "statement": "A competência tributária, em regra, é:",
+    "options": [
+      "indelegável",
+      "transferível por contrato privado",
+      "sempre atribuída a empresas",
+      "idêntica à capacidade tributária ativa",
+      "dependente de delegação entre contribuintes"
+    ],
+    "answer": 0,
+    "explanation": "O art. 7º do CTN declara indelegável a competência tributária; funções de arrecadação e fiscalização podem ser atribuídas nos termos legais.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-49",
+    "role": "auditor",
+    "subject": "tributario",
+    "topic": "Competência tributária",
+    "statement": "A competência tributária, em regra, é:",
+    "options": [
+      "indelegável",
+      "transferível por contrato privado",
+      "sempre atribuída a empresas",
+      "idêntica à capacidade tributária ativa",
+      "dependente de delegação entre contribuintes"
+    ],
+    "answer": 0,
+    "explanation": "O art. 7º do CTN declara indelegável a competência tributária; funções de arrecadação e fiscalização podem ser atribuídas nos termos legais.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-50",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Seguridade Social",
+    "statement": "A seguridade social compreende direitos relativos a:",
+    "options": [
+      "saúde, previdência e assistência social",
+      "apenas previdência privada",
+      "somente educação e transporte",
+      "exclusivamente seguro de automóveis",
+      "apenas segurança pública"
+    ],
+    "answer": 0,
+    "explanation": "O art. 194 da Constituição define a seguridade social como conjunto integrado de ações relativo à saúde, previdência e assistência social.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-50",
+    "role": "auditor",
+    "subject": "previdenciario",
+    "topic": "Seguridade Social",
+    "statement": "A seguridade social compreende direitos relativos a:",
+    "options": [
+      "saúde, previdência e assistência social",
+      "apenas previdência privada",
+      "somente educação e transporte",
+      "exclusivamente seguro de automóveis",
+      "apenas segurança pública"
+    ],
+    "answer": 0,
+    "explanation": "O art. 194 da Constituição define a seguridade social como conjunto integrado de ações relativo à saúde, previdência e assistência social.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-51",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Regime Geral de Previdência Social",
+    "statement": "A previdência social brasileira possui caráter:",
+    "options": [
+      "contributivo e de filiação obrigatória nos casos legais",
+      "integralmente não contributivo para todos",
+      "voluntário para todo empregado",
+      "exclusivamente assistencial",
+      "restrito aos servidores públicos federais"
+    ],
+    "answer": 0,
+    "explanation": "O art. 201 da Constituição prevê regime geral contributivo e de filiação obrigatória, observados os critérios legais.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-51",
+    "role": "auditor",
+    "subject": "previdenciario",
+    "topic": "Regime Geral de Previdência Social",
+    "statement": "A previdência social brasileira possui caráter:",
+    "options": [
+      "contributivo e de filiação obrigatória nos casos legais",
+      "integralmente não contributivo para todos",
+      "voluntário para todo empregado",
+      "exclusivamente assistencial",
+      "restrito aos servidores públicos federais"
+    ],
+    "answer": 0,
+    "explanation": "O art. 201 da Constituição prevê regime geral contributivo e de filiação obrigatória, observados os critérios legais.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-52",
+    "role": "analista",
+    "subject": "tributario-previdenciario",
+    "topic": "Segurados obrigatórios",
+    "statement": "A pessoa que exerce atividade remunerada por conta própria, em regra, enquadra-se como:",
+    "options": [
+      "contribuinte individual",
+      "segurado facultativo em qualquer hipótese",
+      "empregado doméstico necessariamente",
+      "dependente obrigatório do empregador",
+      "trabalhador avulso necessariamente"
+    ],
+    "answer": 0,
+    "explanation": "A atividade remunerada por conta própria, nos termos legais, leva à filiação como contribuinte individual. Facultativo é quem se filia sem exercer atividade que gere filiação obrigatória.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-52",
+    "role": "auditor",
+    "subject": "previdenciario",
+    "topic": "Segurados obrigatórios",
+    "statement": "A pessoa que exerce atividade remunerada por conta própria, em regra, enquadra-se como:",
+    "options": [
+      "contribuinte individual",
+      "segurado facultativo em qualquer hipótese",
+      "empregado doméstico necessariamente",
+      "dependente obrigatório do empregador",
+      "trabalhador avulso necessariamente"
+    ],
+    "answer": 0,
+    "explanation": "A atividade remunerada por conta própria, nos termos legais, leva à filiação como contribuinte individual. Facultativo é quem se filia sem exercer atividade que gere filiação obrigatória.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-53",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda",
+    "statement": "O fato gerador do imposto de renda envolve:",
+    "options": [
+      "a aquisição da disponibilidade econômica ou jurídica de renda ou proventos",
+      "somente a propriedade de qualquer bem",
+      "apenas importar mercadorias",
+      "exclusivamente a emissão de nota fiscal",
+      "o mero cadastro em órgão público"
+    ],
+    "answer": 0,
+    "explanation": "O art. 43 do CTN descreve a disponibilidade econômica ou jurídica de renda e proventos de qualquer natureza.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-53",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda",
+    "statement": "O fato gerador do imposto de renda envolve:",
+    "options": [
+      "a aquisição da disponibilidade econômica ou jurídica de renda ou proventos",
+      "somente a propriedade de qualquer bem",
+      "apenas importar mercadorias",
+      "exclusivamente a emissão de nota fiscal",
+      "o mero cadastro em órgão público"
+    ],
+    "answer": 0,
+    "explanation": "O art. 43 do CTN descreve a disponibilidade econômica ou jurídica de renda e proventos de qualquer natureza.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-54",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Lucro Real",
+    "statement": "No regime de lucro real, a base parte do:",
+    "options": [
+      "lucro líquido do período ajustado por adições, exclusões e compensações previstas",
+      "faturamento multiplicado por uma taxa única sem ajustes",
+      "valor total do ativo sem qualquer ajuste",
+      "saldo bancário do sócio",
+      "número de empregados"
+    ],
+    "answer": 0,
+    "explanation": "O lucro real é apurado a partir do lucro líquido contábil, com os ajustes definidos pela legislação tributária.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-54",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Lucro Real",
+    "statement": "No regime de lucro real, a base parte do:",
+    "options": [
+      "lucro líquido do período ajustado por adições, exclusões e compensações previstas",
+      "faturamento multiplicado por uma taxa única sem ajustes",
+      "valor total do ativo sem qualquer ajuste",
+      "saldo bancário do sócio",
+      "número de empregados"
+    ],
+    "answer": 0,
+    "explanation": "O lucro real é apurado a partir do lucro líquido contábil, com os ajustes definidos pela legislação tributária.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-55",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Simples Nacional",
+    "statement": "O Simples Nacional destina-se, observados os requisitos legais, a:",
+    "options": [
+      "microempresas e empresas de pequeno porte",
+      "qualquer companhia aberta sem restrições",
+      "exclusivamente órgãos públicos",
+      "apenas pessoas físicas assalariadas",
+      "todas as empresas multinacionais automaticamente"
+    ],
+    "answer": 0,
+    "explanation": "A Lei Complementar 123/2006 institui regime diferenciado para microempresas e empresas de pequeno porte, com requisitos e vedações.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-55",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Simples Nacional",
+    "statement": "O Simples Nacional destina-se, observados os requisitos legais, a:",
+    "options": [
+      "microempresas e empresas de pequeno porte",
+      "qualquer companhia aberta sem restrições",
+      "exclusivamente órgãos públicos",
+      "apenas pessoas físicas assalariadas",
+      "todas as empresas multinacionais automaticamente"
+    ],
+    "answer": 0,
+    "explanation": "A Lei Complementar 123/2006 institui regime diferenciado para microempresas e empresas de pequeno porte, com requisitos e vedações.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-56",
+    "role": "auditor",
+    "subject": "comercio",
+    "topic": "Integração econômica",
+    "statement": "Uma união aduaneira se diferencia de uma área de livre comércio pela adoção de:",
+    "options": [
+      "tarifa externa comum",
+      "moeda única obrigatória em todos os casos",
+      "proibição de comércio entre membros",
+      "ausência de qualquer política comercial",
+      "eliminação de toda legislação nacional"
+    ],
+    "answer": 0,
+    "explanation": "Na união aduaneira, além de liberalizar o comércio interno, os membros adotam uma tarifa externa comum em relação a terceiros.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-57",
+    "role": "auditor",
+    "subject": "comercio",
+    "topic": "Teorias do comércio internacional",
+    "statement": "A teoria das vantagens comparativas enfatiza:",
+    "options": [
+      "diferenças nos custos de oportunidade",
+      "exclusivamente diferenças no tamanho territorial",
+      "a proibição de especialização produtiva",
+      "a ausência de ganhos de comércio",
+      "somente a moeda utilizada"
+    ],
+    "answer": 0,
+    "explanation": "Mesmo sem vantagem absoluta, um país pode se beneficiar ao especializar-se no bem com menor custo de oportunidade relativo.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-58",
+    "role": "auditor",
+    "subject": "comercio",
+    "topic": "Incoterms",
+    "statement": "Os Incoterms tratam principalmente de:",
+    "options": [
+      "obrigações, custos e riscos na entrega de mercadorias",
+      "definição universal de alíquotas tributárias",
+      "forma obrigatória de pagamento em todas as operações",
+      "transferência automática da propriedade em qualquer contrato",
+      "normas penais aplicáveis a navios"
+    ],
+    "answer": 0,
+    "explanation": "Os Incoterms distribuem responsabilidades na entrega, incluindo custos e riscos; não substituem cláusulas de pagamento ou transferência de propriedade.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-59",
+    "role": "analista",
+    "subject": "aduaneira",
+    "topic": "Jurisdição aduaneira",
+    "statement": "O território aduaneiro brasileiro compreende:",
+    "options": [
+      "todo o território nacional",
+      "somente os portos marítimos",
+      "exclusivamente aeroportos internacionais",
+      "apenas zonas de fronteira",
+      "apenas recintos alfandegados"
+    ],
+    "answer": 0,
+    "explanation": "O Regulamento Aduaneiro divide o território aduaneiro em zona primária e secundária e abrange todo o território nacional.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-59",
+    "role": "auditor",
+    "subject": "aduaneira",
+    "topic": "Jurisdição aduaneira",
+    "statement": "O território aduaneiro brasileiro compreende:",
+    "options": [
+      "todo o território nacional",
+      "somente os portos marítimos",
+      "exclusivamente aeroportos internacionais",
+      "apenas zonas de fronteira",
+      "apenas recintos alfandegados"
+    ],
+    "answer": 0,
+    "explanation": "O Regulamento Aduaneiro divide o território aduaneiro em zona primária e secundária e abrange todo o território nacional.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-60",
+    "role": "analista",
+    "subject": "aduaneira",
+    "topic": "Regimes aduaneiros especiais",
+    "statement": "O regime de trânsito aduaneiro permite:",
+    "options": [
+      "transportar mercadoria sob controle aduaneiro entre pontos com suspensão de tributos, nas condições legais",
+      "vender livremente qualquer importação sem controle",
+      "eliminar toda obrigação acessória",
+      "dispensar definitivamente qualquer fiscalização",
+      "nacionalizar automaticamente toda carga"
+    ],
+    "answer": 0,
+    "explanation": "O trânsito aduaneiro permite transporte entre locais sob controle aduaneiro com suspensão do pagamento de tributos nas condições regulamentares.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-60",
+    "role": "auditor",
+    "subject": "aduaneira",
+    "topic": "Regimes aduaneiros especiais",
+    "statement": "O regime de trânsito aduaneiro permite:",
+    "options": [
+      "transportar mercadoria sob controle aduaneiro entre pontos com suspensão de tributos, nas condições legais",
+      "vender livremente qualquer importação sem controle",
+      "eliminar toda obrigação acessória",
+      "dispensar definitivamente qualquer fiscalização",
+      "nacionalizar automaticamente toda carga"
+    ],
+    "answer": 0,
+    "explanation": "O trânsito aduaneiro permite transporte entre locais sob controle aduaneiro com suspensão do pagamento de tributos nas condições regulamentares.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-61",
+    "role": "analista",
+    "subject": "aduaneira",
+    "topic": "Regimes de permanência temporária",
+    "statement": "A admissão temporária envolve, em regra:",
+    "options": [
+      "permanência de bens no país por prazo e finalidade determinados",
+      "importação definitiva sem qualquer condição",
+      "transferência de soberania territorial",
+      "proibição absoluta de reexportação",
+      "extinção de todo controle aduaneiro"
+    ],
+    "answer": 0,
+    "explanation": "A admissão temporária permite entrada e permanência por tempo determinado com tratamento tributário previsto, sujeita a condições e extinção do regime.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-61",
+    "role": "auditor",
+    "subject": "aduaneira",
+    "topic": "Regimes de permanência temporária",
+    "statement": "A admissão temporária envolve, em regra:",
+    "options": [
+      "permanência de bens no país por prazo e finalidade determinados",
+      "importação definitiva sem qualquer condição",
+      "transferência de soberania territorial",
+      "proibição absoluta de reexportação",
+      "extinção de todo controle aduaneiro"
+    ],
+    "answer": 0,
+    "explanation": "A admissão temporária permite entrada e permanência por tempo determinado com tratamento tributário previsto, sujeita a condições e extinção do regime.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-analista-62",
+    "role": "analista",
+    "subject": "aduaneira",
+    "topic": "Despacho aduaneiro",
+    "statement": "O despacho de importação tem como finalidade:",
+    "options": [
+      "verificar a exatidão dos dados declarados e o cumprimento da legislação aplicável",
+      "substituir todas as normas tributárias",
+      "impedir qualquer importação lícita",
+      "definir o preço de venda de todos os produtos",
+      "eliminar automaticamente a fiscalização posterior"
+    ],
+    "answer": 0,
+    "explanation": "O despacho verifica a declaração, os documentos e a mercadoria, conforme procedimentos e controles aduaneiros.",
+    "origin": "Questão autoral · revisão conceitual"
+  },
+  {
+    "id": "conceito-auditor-62",
+    "role": "auditor",
+    "subject": "aduaneira",
+    "topic": "Despacho aduaneiro",
+    "statement": "O despacho de importação tem como finalidade:",
+    "options": [
+      "verificar a exatidão dos dados declarados e o cumprimento da legislação aplicável",
+      "substituir todas as normas tributárias",
+      "impedir qualquer importação lícita",
+      "definir o preço de venda de todos os produtos",
+      "eliminar automaticamente a fiscalização posterior"
+    ],
+    "answer": 0,
+    "explanation": "O despacho verifica a declaração, os documentos e a mercadoria, conforme procedimentos e controles aduaneiros.",
+    "origin": "Questão autoral · revisão conceitual"
+  }
+]
