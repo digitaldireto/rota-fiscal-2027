@@ -112,6 +112,15 @@ function Materiais() {
               </button>
               {expanded && (
                 <div className="subject-content">
+                  <section className="apostila-intro">
+                    <span className="section-kicker">APOSTILA DA DISCIPLINA</span>
+                    <p>{guide.purpose}</p>
+                    <div className="apostila-columns">
+                      <div><h3>Fundamentos para estudar</h3><ul>{guide.foundations.map((item) => <li key={item}>{item}</li>)}</ul></div>
+                      <div><h3>Estratégia de preparação</h3><ul>{guide.tips.map((item) => <li key={item}>{item}</li>)}</ul></div>
+                    </div>
+                  </section>
+                  <h3 className="apostila-topic-heading">Conteúdo por assunto</h3>
                   {s.topics.map((t, i) => {
                     const key = `${state.role}-${s.id}-${i}`;
                     const notes = getTopicStudyNotes(s.id, t.title, t.content, state.role);
@@ -162,9 +171,7 @@ function Materiais() {
         </div>
       )}
       <div className="callout warning">
-        Confira sempre as retificações na página oficial da FGV. O guia foi extraído do edital de
-        abertura publicado em 18/12/2026; conteúdos legais devem ser estudados na versão aplicável
-        ao concurso.
+        Os padrões de cobrança e as dicas são orientações pedagógicas, não garantia de repetição de questões. Em matérias legais, confira a redação vigente e as retificações oficiais.
       </div>
     </div>
   );
