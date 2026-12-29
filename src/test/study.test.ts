@@ -67,6 +67,25 @@ describe("Regras de estudo", () => {
     ).toBe(true);
     expect(plan.some((p) => p.kind === "Questões e revisão")).toBe(true);
   });
+  it("prioriza disciplinas pelo peso do edital e inclui treino discursivo semanal", () => {
+    for (const role of ["auditor", "analista"] as const) {
+      const plan = createPlan(role, 2, 5, 4);
+      const writing = plan.filter((p) => p.kind.startsWith("Treino discursivo"));
+      expect(writing).toHaveLength(4);
+      expect(plan.filter((p) => p.day === 0).reduce((n, p) => n + p.minutes, 0)).toBe(120);
+      const specificIds =
+        role === "auditor"
+          ? ["contabilidade-avancada", "auditoria", "tributario", "previdenciario", "legislacao-tributaria", "comercio", "aduaneira"]
+          : ["contabilidade", "tributario-previdenciario", "legislacao-tributaria", "aduaneira"];
+      const specificNames = subjects
+        .filter((subject) => subject.role === role && specificIds.includes(subject.id))
+        .map((subject) => subject.name);
+      const content = plan.filter((p) => p.kind === "Teoria ativa e legislação" || p.kind === "Questões FGV e correção");
+      const specificSessions = content.filter((p) => specificNames.includes(p.subject)).length;
+      expect(specificSessions / content.length).toBeGreaterThan(0.68);
+      expect(writing.every((p) => p.topic.includes("20–30 linhas"))).toBe(true);
+    }
+  });
   it("recupera dados salvos e trata conteúdo inválido sem travar", () => {
     expect(parseSaved("invalid")).toEqual(initialState);
     expect(parseSaved(JSON.stringify({ ...initialState, role: "auditor" })).role).toBe("auditor");
