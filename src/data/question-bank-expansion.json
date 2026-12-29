@@ -12748,5 +12748,1025 @@
     "answer": 0,
     "explanation": "O art. 3º, IV, estabelece como objetivo promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e outras formas de discriminação.",
     "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O caput do art. 5º assegura a inviolabilidade do direito à:",
+    "options": [
+      "vida, liberdade, igualdade, segurança e propriedade",
+      "saúde, educação, moradia, trabalho e lazer, exclusivamente",
+      "nacionalidade, voto e filiação partidária",
+      "livre concorrência e defesa do consumidor",
+      "propriedade estatal e segurança nacional"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º inicia assegurando a brasileiros e estrangeiros residentes no País os direitos à vida, liberdade, igualdade, segurança e propriedade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A igualdade perante a lei, sem distinção de qualquer natureza, é garantia:",
+    "options": [
+      "apenas de brasileiros natos",
+      "de brasileiros e estrangeiros residentes no País, nos termos do caput do art. 5º",
+      "somente de servidores públicos",
+      "exclusiva de pessoas com direitos políticos",
+      "restrita às relações entre Estado e cidadão"
+    ],
+    "answer": 1,
+    "explanation": "O caput do art. 5º utiliza a expressão brasileiros e estrangeiros residentes no País, sem prejuízo da proteção reconhecida a outras pessoas conforme a jurisprudência.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A manifestação do pensamento é livre, sendo:",
+    "options": [
+      "permitido o anonimato para proteger o autor",
+      "vedado o anonimato",
+      "exigida autorização estatal prévia",
+      "restrita a manifestações políticas",
+      "proibida a crítica a agentes públicos"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, IV, assegura a livre manifestação do pensamento, vedado o anonimato.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A liberdade de expressão intelectual, artística, científica e de comunicação:",
+    "options": [
+      "depende de licença prévia do Estado",
+      "é livre, independentemente de censura ou licença",
+      "somente é assegurada a profissionais registrados",
+      "pode ser suspensa por decisão administrativa sem processo",
+      "não admite responsabilização posterior por abusos"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, IX, protege essas formas de expressão independentemente de censura ou licença.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A inviolabilidade do domicílio admite ingresso sem consentimento do morador:",
+    "options": [
+      "a qualquer hora, por ordem judicial",
+      "durante o dia, por determinação judicial; a qualquer hora, em flagrante delito, desastre ou para prestar socorro",
+      "somente com autorização do Ministério Público",
+      "apenas durante o dia, em qualquer hipótese",
+      "nunca, ainda que haja desastre"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XI, prevê exceções: flagrante delito, desastre, socorro a qualquer hora e, durante o dia, determinação judicial.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O sigilo das comunicações telefônicas pode ser afastado:",
+    "options": [
+      "por decisão administrativa fundamentada",
+      "por ordem judicial, nas hipóteses e na forma que a lei estabelecer, para investigação criminal ou instrução processual penal",
+      "por decisão de qualquer autoridade policial",
+      "para qualquer processo civil",
+      "por autorização de comissão parlamentar municipal"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XII, admite interceptação telefônica por ordem judicial, para investigação criminal ou instrução processual penal, nos termos legais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A liberdade de associação para fins lícitos:",
+    "options": [
+      "inclui associação de caráter paramilitar",
+      "é plena, vedada a de caráter paramilitar",
+      "depende de autorização estatal para sua criação",
+      "pode ser compulsória por decisão administrativa",
+      "exige registro prévio como condição de existência"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XVII, assegura a liberdade de associação para fins lícitos, vedada a de caráter paramilitar.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A criação de associações e, na forma da lei, de cooperativas:",
+    "options": [
+      "depende de autorização estatal",
+      "independe de autorização, sendo vedada a interferência estatal em seu funcionamento",
+      "exige aprovação judicial",
+      "depende de decreto presidencial",
+      "somente pode ocorrer por iniciativa de partido político"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XVIII, assegura a criação independente de autorização, vedada interferência estatal em seu funcionamento.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "As associações somente poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas:",
+    "options": [
+      "por decisão administrativa",
+      "por decisão judicial, exigindo-se trânsito em julgado no caso de dissolução compulsória",
+      "por deliberação do Ministério Público",
+      "por decisão policial",
+      "por decreto do chefe do Executivo"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XIX, exige decisão judicial e trânsito em julgado para dissolução compulsória; para suspensão, decisão judicial.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O direito de propriedade é garantido pela Constituição e:",
+    "options": [
+      "não se submete a qualquer condicionamento",
+      "deve atender à sua função social",
+      "impede desapropriação em qualquer hipótese",
+      "é absoluto em face de direitos coletivos",
+      "somente protege imóveis urbanos"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição garante a propriedade e determina que ela cumpra sua função social.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A desapropriação por necessidade ou utilidade pública, ou por interesse social, em regra, ocorre:",
+    "options": [
+      "sem indenização",
+      "mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos na Constituição",
+      "somente após autorização do STF",
+      "mediante indenização posterior em títulos privados",
+      "por decisão exclusiva do Poder Legislativo"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XXIV, prevê justa e prévia indenização em dinheiro, ressalvadas hipóteses constitucionais específicas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A garantia de que nenhuma pena passará da pessoa do condenado:",
+    "options": [
+      "impede qualquer efeito patrimonial da condenação",
+      "estabelece o princípio da pessoalidade ou intranscendência da pena, ressalvada a reparação do dano e o perdimento de bens nos termos constitucionais",
+      "permite transmitir pena criminal aos herdeiros",
+      "aplica-se somente a crimes dolosos",
+      "impede a execução de multa contra o condenado"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XLV, determina que a pena não passe da pessoa do condenado, ressalvadas consequências patrimoniais previstas no próprio dispositivo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A Constituição admite pena de morte:",
+    "options": [
+      "em qualquer crime hediondo",
+      "em caso de guerra declarada, nos termos do art. 84, XIX",
+      "por decisão de tribunal do júri em tempo de paz",
+      "em crimes contra a Administração Pública",
+      "por lei complementar federal"
+    ],
+    "answer": 1,
+    "explanation": "A pena de morte é vedada, salvo em caso de guerra declarada, conforme a exceção constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O habeas corpus é remédio constitucional destinado a proteger:",
+    "options": [
+      "direito líquido e certo não amparado por outro remédio",
+      "liberdade de locomoção diante de ilegalidade ou abuso de poder",
+      "acesso a informações pessoais em bancos públicos",
+      "patrimônio público contra ato lesivo",
+      "direito de petição exclusivamente"
+    ],
+    "answer": 1,
+    "explanation": "O habeas corpus protege a liberdade de locomoção contra violência ou coação ilegal ou abusiva.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O mandado de segurança protege:",
+    "options": [
+      "qualquer direito, ainda que amparado por habeas corpus",
+      "direito líquido e certo, não amparado por habeas corpus ou habeas data, diante de ilegalidade ou abuso de poder",
+      "exclusivamente a liberdade de locomoção",
+      "somente direitos coletivos de partidos políticos",
+      "apenas direitos patrimoniais contra particulares"
+    ],
+    "answer": 1,
+    "explanation": "O mandado de segurança tutela direito líquido e certo não protegido por habeas corpus ou habeas data.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-16",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O habeas data pode ser utilizado para:",
+    "options": [
+      "anular qualquer ato administrativo",
+      "assegurar conhecimento de informações relativas à pessoa do impetrante em registros ou bancos de dados governamentais ou de caráter público, bem como sua retificação",
+      "proteger liberdade de locomoção",
+      "questionar lei em tese",
+      "obter indenização por dano moral em qualquer hipótese"
+    ],
+    "answer": 1,
+    "explanation": "O habeas data tem finalidade informativa e retificadora quanto a dados pessoais em registros governamentais ou de caráter público.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-17",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A ação popular pode ser proposta por:",
+    "options": [
+      "qualquer pessoa, independentemente de cidadania",
+      "cidadão, visando anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural",
+      "somente pelo Ministério Público",
+      "qualquer pessoa jurídica",
+      "exclusivamente por partido político"
+    ],
+    "answer": 1,
+    "explanation": "A legitimidade ativa da ação popular é do cidadão, nos termos do art. 5º, LXXIII.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-18",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O direito de petição aos Poderes Públicos:",
+    "options": [
+      "depende do pagamento de taxa",
+      "é assegurado independentemente do pagamento de taxas, em defesa de direitos ou contra ilegalidade ou abuso de poder",
+      "somente pode ser exercido por advogado",
+      "é restrito a processos judiciais",
+      "exige demonstração de interesse econômico"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XXXIV, assegura o direito de petição sem pagamento de taxas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-19",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A assistência jurídica integral e gratuita será prestada:",
+    "options": [
+      "a todos, independentemente de insuficiência de recursos",
+      "aos que comprovarem insuficiência de recursos",
+      "somente a servidores públicos",
+      "apenas em processos criminais",
+      "exclusivamente por advogados particulares"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, LXXIV, assegura assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-20",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O princípio da presunção de inocência estabelece que:",
+    "options": [
+      "ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória",
+      "a prisão somente pode ocorrer após trânsito em julgado, sem exceções",
+      "a acusação deve provar a inocência do réu",
+      "a condenação em primeira instância é definitiva",
+      "o investigado não pode ser submetido a medidas cautelares"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, LVII, consagra a presunção de não culpabilidade até o trânsito em julgado da condenação.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-21",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A garantia constitucional do juiz natural impede:",
+    "options": [
+      "a existência de órgãos jurisdicionais especializados previstos em lei",
+      "a criação de tribunal de exceção e exige autoridade competente previamente estabelecida",
+      "a distribuição de processos por critérios objetivos",
+      "a existência de justiça militar",
+      "a competência constitucional dos tribunais"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XXXVII e LIII, veda tribunal de exceção e assegura julgamento pela autoridade competente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-22",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A lei penal não retroagirá, salvo:",
+    "options": [
+      "quando prejudicar o réu",
+      "para beneficiar o réu",
+      "quando houver autorização administrativa",
+      "em qualquer hipótese de mudança legislativa",
+      "quando a pena for de multa"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XL, estabelece a irretroatividade da lei penal, salvo para beneficiar o réu.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-23",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A Constituição reconhece como crimes inafiançáveis e insuscetíveis de graça ou anistia:",
+    "options": [
+      "crimes culposos em geral",
+      "tortura, tráfico ilícito de entorpecentes e drogas afins, terrorismo e crimes definidos como hediondos",
+      "todos os crimes contra o patrimônio",
+      "qualquer infração administrativa",
+      "crimes eleitorais em qualquer modalidade"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XLIII, confere tratamento constitucional específico a tortura, tráfico, terrorismo e crimes hediondos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-24",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O racismo constitui crime:",
+    "options": [
+      "afiançável e sujeito à prescrição",
+      "inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei",
+      "de menor potencial ofensivo",
+      "punível apenas com multa",
+      "sujeito a anistia obrigatória"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XLII, define o racismo como crime inafiançável e imprescritível, sujeito à reclusão.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-25",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A reunião pacífica, sem armas, em locais abertos ao público:",
+    "options": [
+      "depende de autorização estatal",
+      "independe de autorização, desde que não frustre outra reunião anteriormente convocada para o mesmo local, exigindo-se prévio aviso à autoridade competente",
+      "é proibida em bens públicos",
+      "somente pode ocorrer com decisão judicial",
+      "exige registro como associação"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XVI, exige reunião pacífica, sem armas, aviso prévio e respeito a reunião anteriormente convocada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-26",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A liberdade de consciência e de crença assegura:",
+    "options": [
+      "o direito de não sofrer privação de direitos por motivo de crença religiosa ou convicção filosófica ou política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar prestação alternativa",
+      "a dispensa automática de qualquer dever legal por motivo religioso",
+      "a imposição de crença oficial",
+      "a imunidade penal por objeção de consciência",
+      "a recusa de toda prestação alternativa prevista em lei"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, VIII, prevê escusa de consciência com a ressalva de cumprimento de prestação alternativa fixada em lei.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-27",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A garantia constitucional de acesso à Justiça determina que:",
+    "options": [
+      "a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito",
+      "somente lesões já consumadas podem ser levadas ao Judiciário",
+      "atos administrativos nunca podem ser questionados judicialmente",
+      "o acesso depende de esgotamento de todas as instâncias administrativas em qualquer matéria",
+      "apenas cidadãos podem buscar tutela jurisdicional"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, XXXV, consagra a inafastabilidade da jurisdição, abrangendo lesão e ameaça a direito.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-28",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A duração razoável do processo e os meios que garantam a celeridade de sua tramitação:",
+    "options": [
+      "são garantidos apenas em processos judiciais criminais",
+      "são assegurados no âmbito judicial e administrativo",
+      "dependem de lei estadual para produzir efeitos",
+      "afastam o contraditório quando houver demora",
+      "aplicam-se somente a processos iniciados após 2004"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, LXXVIII, assegura duração razoável e celeridade tanto nos processos judiciais quanto administrativos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-29",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A proteção constitucional dos dados pessoais:",
+    "options": [
+      "não possui previsão expressa no rol de direitos fundamentais",
+      "inclui o direito fundamental à proteção dos dados pessoais, inclusive nos meios digitais",
+      "alcança apenas dados mantidos pelo Estado",
+      "impede qualquer tratamento de dados por particulares",
+      "substitui a inviolabilidade da intimidade"
+    ],
+    "answer": 1,
+    "explanation": "A EC 115/2022 incluiu a proteção de dados pessoais, inclusive nos meios digitais, no art. 5º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-auditor-30",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O direito à intimidade, à vida privada, à honra e à imagem:",
+    "options": [
+      "não gera direito à indenização",
+      "é inviolável, assegurado o direito à indenização pelo dano material ou moral decorrente de sua violação",
+      "protege apenas agentes públicos",
+      "pode ser afastado por simples interesse jornalístico",
+      "não se aplica a comunicações digitais"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, X, protege esses direitos e assegura indenização em caso de violação.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O caput do art. 5º assegura a inviolabilidade do direito à:",
+    "options": [
+      "vida, liberdade, igualdade, segurança e propriedade",
+      "saúde, educação, moradia, trabalho e lazer, exclusivamente",
+      "nacionalidade, voto e filiação partidária",
+      "livre concorrência e defesa do consumidor",
+      "propriedade estatal e segurança nacional"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º inicia assegurando a brasileiros e estrangeiros residentes no País os direitos à vida, liberdade, igualdade, segurança e propriedade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A igualdade perante a lei, sem distinção de qualquer natureza, é garantia:",
+    "options": [
+      "apenas de brasileiros natos",
+      "de brasileiros e estrangeiros residentes no País, nos termos do caput do art. 5º",
+      "somente de servidores públicos",
+      "exclusiva de pessoas com direitos políticos",
+      "restrita às relações entre Estado e cidadão"
+    ],
+    "answer": 1,
+    "explanation": "O caput do art. 5º utiliza a expressão brasileiros e estrangeiros residentes no País, sem prejuízo da proteção reconhecida a outras pessoas conforme a jurisprudência.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A manifestação do pensamento é livre, sendo:",
+    "options": [
+      "permitido o anonimato para proteger o autor",
+      "vedado o anonimato",
+      "exigida autorização estatal prévia",
+      "restrita a manifestações políticas",
+      "proibida a crítica a agentes públicos"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, IV, assegura a livre manifestação do pensamento, vedado o anonimato.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A liberdade de expressão intelectual, artística, científica e de comunicação:",
+    "options": [
+      "depende de licença prévia do Estado",
+      "é livre, independentemente de censura ou licença",
+      "somente é assegurada a profissionais registrados",
+      "pode ser suspensa por decisão administrativa sem processo",
+      "não admite responsabilização posterior por abusos"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, IX, protege essas formas de expressão independentemente de censura ou licença.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A inviolabilidade do domicílio admite ingresso sem consentimento do morador:",
+    "options": [
+      "a qualquer hora, por ordem judicial",
+      "durante o dia, por determinação judicial; a qualquer hora, em flagrante delito, desastre ou para prestar socorro",
+      "somente com autorização do Ministério Público",
+      "apenas durante o dia, em qualquer hipótese",
+      "nunca, ainda que haja desastre"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XI, prevê exceções: flagrante delito, desastre, socorro a qualquer hora e, durante o dia, determinação judicial.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O sigilo das comunicações telefônicas pode ser afastado:",
+    "options": [
+      "por decisão administrativa fundamentada",
+      "por ordem judicial, nas hipóteses e na forma que a lei estabelecer, para investigação criminal ou instrução processual penal",
+      "por decisão de qualquer autoridade policial",
+      "para qualquer processo civil",
+      "por autorização de comissão parlamentar municipal"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XII, admite interceptação telefônica por ordem judicial, para investigação criminal ou instrução processual penal, nos termos legais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A liberdade de associação para fins lícitos:",
+    "options": [
+      "inclui associação de caráter paramilitar",
+      "é plena, vedada a de caráter paramilitar",
+      "depende de autorização estatal para sua criação",
+      "pode ser compulsória por decisão administrativa",
+      "exige registro prévio como condição de existência"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XVII, assegura a liberdade de associação para fins lícitos, vedada a de caráter paramilitar.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A criação de associações e, na forma da lei, de cooperativas:",
+    "options": [
+      "depende de autorização estatal",
+      "independe de autorização, sendo vedada a interferência estatal em seu funcionamento",
+      "exige aprovação judicial",
+      "depende de decreto presidencial",
+      "somente pode ocorrer por iniciativa de partido político"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XVIII, assegura a criação independente de autorização, vedada interferência estatal em seu funcionamento.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "As associações somente poderão ser compulsoriamente dissolvidas ou ter suas atividades suspensas:",
+    "options": [
+      "por decisão administrativa",
+      "por decisão judicial, exigindo-se trânsito em julgado no caso de dissolução compulsória",
+      "por deliberação do Ministério Público",
+      "por decisão policial",
+      "por decreto do chefe do Executivo"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XIX, exige decisão judicial e trânsito em julgado para dissolução compulsória; para suspensão, decisão judicial.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O direito de propriedade é garantido pela Constituição e:",
+    "options": [
+      "não se submete a qualquer condicionamento",
+      "deve atender à sua função social",
+      "impede desapropriação em qualquer hipótese",
+      "é absoluto em face de direitos coletivos",
+      "somente protege imóveis urbanos"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição garante a propriedade e determina que ela cumpra sua função social.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A desapropriação por necessidade ou utilidade pública, ou por interesse social, em regra, ocorre:",
+    "options": [
+      "sem indenização",
+      "mediante justa e prévia indenização em dinheiro, ressalvados os casos previstos na Constituição",
+      "somente após autorização do STF",
+      "mediante indenização posterior em títulos privados",
+      "por decisão exclusiva do Poder Legislativo"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XXIV, prevê justa e prévia indenização em dinheiro, ressalvadas hipóteses constitucionais específicas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A garantia de que nenhuma pena passará da pessoa do condenado:",
+    "options": [
+      "impede qualquer efeito patrimonial da condenação",
+      "estabelece o princípio da pessoalidade ou intranscendência da pena, ressalvada a reparação do dano e o perdimento de bens nos termos constitucionais",
+      "permite transmitir pena criminal aos herdeiros",
+      "aplica-se somente a crimes dolosos",
+      "impede a execução de multa contra o condenado"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XLV, determina que a pena não passe da pessoa do condenado, ressalvadas consequências patrimoniais previstas no próprio dispositivo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A Constituição admite pena de morte:",
+    "options": [
+      "em qualquer crime hediondo",
+      "em caso de guerra declarada, nos termos do art. 84, XIX",
+      "por decisão de tribunal do júri em tempo de paz",
+      "em crimes contra a Administração Pública",
+      "por lei complementar federal"
+    ],
+    "answer": 1,
+    "explanation": "A pena de morte é vedada, salvo em caso de guerra declarada, conforme a exceção constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O habeas corpus é remédio constitucional destinado a proteger:",
+    "options": [
+      "direito líquido e certo não amparado por outro remédio",
+      "liberdade de locomoção diante de ilegalidade ou abuso de poder",
+      "acesso a informações pessoais em bancos públicos",
+      "patrimônio público contra ato lesivo",
+      "direito de petição exclusivamente"
+    ],
+    "answer": 1,
+    "explanation": "O habeas corpus protege a liberdade de locomoção contra violência ou coação ilegal ou abusiva.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O mandado de segurança protege:",
+    "options": [
+      "qualquer direito, ainda que amparado por habeas corpus",
+      "direito líquido e certo, não amparado por habeas corpus ou habeas data, diante de ilegalidade ou abuso de poder",
+      "exclusivamente a liberdade de locomoção",
+      "somente direitos coletivos de partidos políticos",
+      "apenas direitos patrimoniais contra particulares"
+    ],
+    "answer": 1,
+    "explanation": "O mandado de segurança tutela direito líquido e certo não protegido por habeas corpus ou habeas data.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-16",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O habeas data pode ser utilizado para:",
+    "options": [
+      "anular qualquer ato administrativo",
+      "assegurar conhecimento de informações relativas à pessoa do impetrante em registros ou bancos de dados governamentais ou de caráter público, bem como sua retificação",
+      "proteger liberdade de locomoção",
+      "questionar lei em tese",
+      "obter indenização por dano moral em qualquer hipótese"
+    ],
+    "answer": 1,
+    "explanation": "O habeas data tem finalidade informativa e retificadora quanto a dados pessoais em registros governamentais ou de caráter público.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-17",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A ação popular pode ser proposta por:",
+    "options": [
+      "qualquer pessoa, independentemente de cidadania",
+      "cidadão, visando anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural",
+      "somente pelo Ministério Público",
+      "qualquer pessoa jurídica",
+      "exclusivamente por partido político"
+    ],
+    "answer": 1,
+    "explanation": "A legitimidade ativa da ação popular é do cidadão, nos termos do art. 5º, LXXIII.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-18",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O direito de petição aos Poderes Públicos:",
+    "options": [
+      "depende do pagamento de taxa",
+      "é assegurado independentemente do pagamento de taxas, em defesa de direitos ou contra ilegalidade ou abuso de poder",
+      "somente pode ser exercido por advogado",
+      "é restrito a processos judiciais",
+      "exige demonstração de interesse econômico"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XXXIV, assegura o direito de petição sem pagamento de taxas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-19",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A assistência jurídica integral e gratuita será prestada:",
+    "options": [
+      "a todos, independentemente de insuficiência de recursos",
+      "aos que comprovarem insuficiência de recursos",
+      "somente a servidores públicos",
+      "apenas em processos criminais",
+      "exclusivamente por advogados particulares"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, LXXIV, assegura assistência jurídica integral e gratuita aos que comprovarem insuficiência de recursos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-20",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O princípio da presunção de inocência estabelece que:",
+    "options": [
+      "ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória",
+      "a prisão somente pode ocorrer após trânsito em julgado, sem exceções",
+      "a acusação deve provar a inocência do réu",
+      "a condenação em primeira instância é definitiva",
+      "o investigado não pode ser submetido a medidas cautelares"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, LVII, consagra a presunção de não culpabilidade até o trânsito em julgado da condenação.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-21",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A garantia constitucional do juiz natural impede:",
+    "options": [
+      "a existência de órgãos jurisdicionais especializados previstos em lei",
+      "a criação de tribunal de exceção e exige autoridade competente previamente estabelecida",
+      "a distribuição de processos por critérios objetivos",
+      "a existência de justiça militar",
+      "a competência constitucional dos tribunais"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XXXVII e LIII, veda tribunal de exceção e assegura julgamento pela autoridade competente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-22",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A lei penal não retroagirá, salvo:",
+    "options": [
+      "quando prejudicar o réu",
+      "para beneficiar o réu",
+      "quando houver autorização administrativa",
+      "em qualquer hipótese de mudança legislativa",
+      "quando a pena for de multa"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XL, estabelece a irretroatividade da lei penal, salvo para beneficiar o réu.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-23",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A Constituição reconhece como crimes inafiançáveis e insuscetíveis de graça ou anistia:",
+    "options": [
+      "crimes culposos em geral",
+      "tortura, tráfico ilícito de entorpecentes e drogas afins, terrorismo e crimes definidos como hediondos",
+      "todos os crimes contra o patrimônio",
+      "qualquer infração administrativa",
+      "crimes eleitorais em qualquer modalidade"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XLIII, confere tratamento constitucional específico a tortura, tráfico, terrorismo e crimes hediondos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-24",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O racismo constitui crime:",
+    "options": [
+      "afiançável e sujeito à prescrição",
+      "inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei",
+      "de menor potencial ofensivo",
+      "punível apenas com multa",
+      "sujeito a anistia obrigatória"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XLII, define o racismo como crime inafiançável e imprescritível, sujeito à reclusão.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-25",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A reunião pacífica, sem armas, em locais abertos ao público:",
+    "options": [
+      "depende de autorização estatal",
+      "independe de autorização, desde que não frustre outra reunião anteriormente convocada para o mesmo local, exigindo-se prévio aviso à autoridade competente",
+      "é proibida em bens públicos",
+      "somente pode ocorrer com decisão judicial",
+      "exige registro como associação"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, XVI, exige reunião pacífica, sem armas, aviso prévio e respeito a reunião anteriormente convocada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-26",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A liberdade de consciência e de crença assegura:",
+    "options": [
+      "o direito de não sofrer privação de direitos por motivo de crença religiosa ou convicção filosófica ou política, salvo se as invocar para eximir-se de obrigação legal a todos imposta e recusar prestação alternativa",
+      "a dispensa automática de qualquer dever legal por motivo religioso",
+      "a imposição de crença oficial",
+      "a imunidade penal por objeção de consciência",
+      "a recusa de toda prestação alternativa prevista em lei"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, VIII, prevê escusa de consciência com a ressalva de cumprimento de prestação alternativa fixada em lei.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-27",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A garantia constitucional de acesso à Justiça determina que:",
+    "options": [
+      "a lei não excluirá da apreciação do Poder Judiciário lesão ou ameaça a direito",
+      "somente lesões já consumadas podem ser levadas ao Judiciário",
+      "atos administrativos nunca podem ser questionados judicialmente",
+      "o acesso depende de esgotamento de todas as instâncias administrativas em qualquer matéria",
+      "apenas cidadãos podem buscar tutela jurisdicional"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, XXXV, consagra a inafastabilidade da jurisdição, abrangendo lesão e ameaça a direito.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-28",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A duração razoável do processo e os meios que garantam a celeridade de sua tramitação:",
+    "options": [
+      "são garantidos apenas em processos judiciais criminais",
+      "são assegurados no âmbito judicial e administrativo",
+      "dependem de lei estadual para produzir efeitos",
+      "afastam o contraditório quando houver demora",
+      "aplicam-se somente a processos iniciados após 2004"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, LXXVIII, assegura duração razoável e celeridade tanto nos processos judiciais quanto administrativos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-29",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "A proteção constitucional dos dados pessoais:",
+    "options": [
+      "não possui previsão expressa no rol de direitos fundamentais",
+      "inclui o direito fundamental à proteção dos dados pessoais, inclusive nos meios digitais",
+      "alcança apenas dados mantidos pelo Estado",
+      "impede qualquer tratamento de dados por particulares",
+      "substitui a inviolabilidade da intimidade"
+    ],
+    "answer": 1,
+    "explanation": "A EC 115/2022 incluiu a proteção de dados pessoais, inclusive nos meios digitais, no art. 5º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-direitos-analista-30",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos direitos e garantias fundamentais",
+    "statement": "O direito à intimidade, à vida privada, à honra e à imagem:",
+    "options": [
+      "não gera direito à indenização",
+      "é inviolável, assegurado o direito à indenização pelo dano material ou moral decorrente de sua violação",
+      "protege apenas agentes públicos",
+      "pode ser afastado por simples interesse jornalístico",
+      "não se aplica a comunicações digitais"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, X, protege esses direitos e assegura indenização em caso de violação.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
   }
 ]
