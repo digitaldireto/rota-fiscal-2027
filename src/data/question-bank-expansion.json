@@ -14278,5 +14278,515 @@
     "answer": 1,
     "explanation": "O art. 19, I, veda estabelecer cultos, subvencioná-los ou manter aliança ou dependência, mas ressalva a colaboração de interesse público na forma da lei.",
     "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A separação dos Poderes prevista na Constituição Federal estabelece que:",
+    "options": [
+      "Os Poderes são absolutamente independentes e não mantêm mecanismos de controle recíproco",
+      "Legislativo, Executivo e Judiciário são independentes e harmônicos entre si",
+      "O Poder Judiciário exerce hierarquia sobre os demais Poderes",
+      "O Executivo pode dissolver o Congresso Nacional em situações de crise",
+      "A separação impede o exercício de funções atípicas"
+    ],
+    "answer": 1,
+    "explanation": "O art. 2º determina que Legislativo, Executivo e Judiciário são independentes e harmônicos. A Constituição admite funções típicas e atípicas e mecanismos de freios e contrapesos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "Constitui função típica do Poder Legislativo da União:",
+    "options": [
+      "Executar políticas públicas e administrar órgãos federais",
+      "Julgar definitivamente todos os crimes comuns",
+      "Legislar e fiscalizar os atos do Poder Executivo",
+      "Nomear magistrados de primeira instância",
+      "Exercer a representação diplomática do Estado"
+    ],
+    "answer": 2,
+    "explanation": "A função típica do Legislativo é elaborar normas e fiscalizar. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial é exercida com auxílio do Tribunal de Contas da União.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta é exercida:",
+    "options": [
+      "Exclusivamente pelo Tribunal de Contas da União",
+      "Pelo Congresso Nacional, mediante controle externo, e pelo sistema de controle interno de cada Poder",
+      "Exclusivamente pela Controladoria-Geral da União",
+      "Pelo Supremo Tribunal Federal, como órgão de controle administrativo",
+      "Pelo Senado Federal, sem participação da Câmara dos Deputados"
+    ],
+    "answer": 1,
+    "explanation": "O art. 70 atribui o controle externo ao Congresso Nacional e determina que cada Poder mantenha sistema de controle interno. O TCU auxilia o Congresso no controle externo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "Ao Tribunal de Contas da União compete, entre outras atribuições constitucionais:",
+    "options": [
+      "Julgar as contas anuais do Presidente da República",
+      "Apreciar as contas prestadas anualmente pelo Presidente da República, mediante parecer prévio",
+      "Substituir o Congresso Nacional na aprovação do orçamento",
+      "Declarar a inconstitucionalidade de lei com efeitos vinculantes gerais",
+      "Aplicar sanções penais aos responsáveis por dano ao erário"
+    ],
+    "answer": 1,
+    "explanation": "O TCU aprecia as contas anuais do Presidente e emite parecer prévio, que será elaborado em sessenta dias a contar do recebimento. O julgamento político das contas presidenciais cabe ao Congresso Nacional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "O controle externo da Administração Pública federal é exercido pelo Congresso Nacional com o auxílio do TCU. Nesse contexto, o TCU:",
+    "options": [
+      "É órgão subordinado hierarquicamente ao Congresso Nacional",
+      "Integra o Poder Judiciário",
+      "Possui competências constitucionais próprias e autonomia institucional, embora auxilie o Congresso no controle externo",
+      "Pode revogar leis aprovadas pelo Congresso",
+      "Exerce jurisdição judicial sobre os administradores"
+    ],
+    "answer": 2,
+    "explanation": "O TCU não integra o Poder Judiciário nem é subordinado hierarquicamente ao Congresso. É órgão constitucional autônomo, com competências próprias de controle externo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "No processo legislativo federal, a iniciativa de leis ordinárias e complementares:",
+    "options": [
+      "É sempre exclusiva do Presidente da República",
+      "Pode ser atribuída a diferentes legitimados, conforme a matéria e as hipóteses constitucionais",
+      "Pertence exclusivamente aos membros do Congresso Nacional",
+      "É sempre reservada ao Supremo Tribunal Federal",
+      "Pode ser exercida por qualquer cidadão mediante abaixo-assinado, sem requisitos"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição prevê iniciativa geral e iniciativas reservadas. Podem iniciar leis, conforme o caso, parlamentares, comissões, Presidente, STF, tribunais superiores, Procurador-Geral da República e cidadãos, nos termos constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A respeito das medidas provisórias, assinale a alternativa correta.",
+    "options": [
+      "Podem tratar de qualquer matéria, desde que aprovadas pelo Senado",
+      "São editadas pelo Presidente da República em caso de relevância e urgência e submetidas imediatamente ao Congresso Nacional",
+      "Possuem vigência indeterminada até revogação expressa",
+      "São aprovadas exclusivamente pelo Congresso em sessão conjunta, sem análise separada",
+      "Podem disciplinar livremente matéria penal e processual penal"
+    ],
+    "answer": 1,
+    "explanation": "O art. 62 autoriza o Presidente a adotar medidas provisórias em caso de relevância e urgência, com força de lei, submetendo-as imediatamente ao Congresso. Há matérias constitucionalmente vedadas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A sanção presidencial no processo legislativo:",
+    "options": [
+      "É requisito de validade de toda emenda constitucional",
+      "É etapa aplicável aos projetos de lei sujeitos à deliberação presidencial, não às emendas constitucionais",
+      "Pode ser substituída por decisão do TCU",
+      "É exigida para decretos legislativos e resoluções do Congresso",
+      "É sempre tácita, não podendo ocorrer expressamente"
+    ],
+    "answer": 1,
+    "explanation": "A sanção ou veto presidencial integra o processo de formação das leis ordinárias e complementares. Emendas constitucionais são promulgadas pelas Mesas da Câmara e do Senado, sem sanção presidencial.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "O veto presidencial a projeto de lei pode ser:",
+    "options": [
+      "Apenas total e por motivo político",
+      "Total ou parcial, por inconstitucionalidade ou contrariedade ao interesse público",
+      "Somente parcial e exclusivamente por inconstitucionalidade",
+      "Irrecorrível e insuscetível de apreciação pelo Congresso",
+      "Apenas jurídico, sendo vedado o veto por interesse público"
+    ],
+    "answer": 1,
+    "explanation": "O Presidente pode vetar total ou parcialmente por entender o projeto inconstitucional ou contrário ao interesse público. O veto é submetido à apreciação do Congresso Nacional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "Compete privativamente ao Presidente da República, entre outras atribuições:",
+    "options": [
+      "Julgar as contas do Presidente da República",
+      "Nomear e exonerar os Ministros de Estado",
+      "Processar e julgar ministros do STF por crimes de responsabilidade",
+      "Aprovar definitivamente tratados internacionais",
+      "Eleger os membros da Mesa do Congresso Nacional"
+    ],
+    "answer": 1,
+    "explanation": "O art. 84 prevê a competência do Presidente para nomear e exonerar os Ministros de Estado, além de outras atribuições de direção superior da Administração Federal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "Nos crimes comuns, o Presidente da República será processado e julgado:",
+    "options": [
+      "Pelo Senado Federal, após autorização do STF",
+      "Pelo Supremo Tribunal Federal, após autorização de dois terços da Câmara dos Deputados",
+      "Pelo Congresso Nacional, em sessão conjunta",
+      "Pelo Superior Tribunal de Justiça, após autorização do Senado",
+      "Pelo Tribunal de Contas da União"
+    ],
+    "answer": 1,
+    "explanation": "Nos crimes comuns, compete ao STF processar e julgar o Presidente, após autorização de dois terços da Câmara. Nos crimes de responsabilidade, o julgamento compete ao Senado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "Nos crimes de responsabilidade, o Presidente da República será processado e julgado:",
+    "options": [
+      "Pelo Supremo Tribunal Federal",
+      "Pelo Senado Federal, após autorização da Câmara dos Deputados por dois terços de seus membros",
+      "Pelo Superior Tribunal de Justiça",
+      "Pelo Congresso Nacional em votação unicameral",
+      "Pelo Tribunal de Contas da União"
+    ],
+    "answer": 1,
+    "explanation": "O art. 52, I, atribui ao Senado o julgamento do Presidente por crimes de responsabilidade, após autorização da Câmara dos Deputados por dois terços.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A respeito do Poder Judiciário, a Constituição estabelece que:",
+    "options": [
+      "O Supremo Tribunal Federal é órgão de cúpula do Poder Judiciário e guardião da Constituição",
+      "O Superior Tribunal de Justiça exerce controle concentrado de constitucionalidade de leis federais como competência exclusiva",
+      "O Tribunal de Contas da União integra o Poder Judiciário",
+      "O Conselho Nacional de Justiça exerce jurisdição recursal sobre decisões judiciais",
+      "Os juízes podem ser removidos livremente por ato do Executivo"
+    ],
+    "answer": 0,
+    "explanation": "O STF é o órgão de cúpula do Judiciário e tem como função precípua a guarda da Constituição. O STJ uniformiza a interpretação da legislação federal infraconstitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "O Conselho Nacional de Justiça:",
+    "options": [
+      "Exerce controle externo sobre o Congresso Nacional",
+      "Integra o Poder Judiciário e exerce controle administrativo e financeiro do Judiciário e do cumprimento dos deveres funcionais dos juízes",
+      "Revisa o mérito de todas as decisões judiciais",
+      "Substitui os tribunais na atividade jurisdicional",
+      "É órgão do Poder Executivo"
+    ],
+    "answer": 1,
+    "explanation": "O CNJ integra o Poder Judiciário e exerce controle administrativo e financeiro, além de fiscalizar deveres funcionais dos magistrados. Não funciona como instância recursal jurisdicional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A garantia da vitaliciedade dos magistrados, no primeiro grau, é adquirida:",
+    "options": [
+      "Na posse",
+      "Após dois anos de exercício",
+      "Após cinco anos de exercício",
+      "Após aprovação pelo Senado Federal",
+      "Somente após promoção ao segundo grau"
+    ],
+    "answer": 1,
+    "explanation": "A vitaliciedade é adquirida, em primeiro grau, após dois anos de exercício. Nesse período, a perda do cargo depende de deliberação do tribunal a que o juiz estiver vinculado; depois, somente por sentença judicial transitada em julgado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A independência e harmonia entre os Poderes da União significa que:",
+    "options": [
+      "Cada Poder pode interferir livremente nas competências dos demais",
+      "Os Poderes exercem suas funções constitucionais com autonomia e submetem-se a controles recíprocos previstos na Constituição",
+      "O Executivo ocupa posição hierarquicamente superior",
+      "O Judiciário pode editar leis ordinárias em qualquer matéria",
+      "O Legislativo não pode fiscalizar atos administrativos do Executivo"
+    ],
+    "answer": 1,
+    "explanation": "O art. 2º estabelece independência e harmonia, compatíveis com o sistema de freios e contrapesos. A Constituição prevê controles recíprocos sem estabelecer hierarquia entre os Poderes.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A função típica do Poder Executivo consiste em:",
+    "options": [
+      "Legislar e fiscalizar contas públicas",
+      "Administrar o Estado e executar políticas públicas, observadas as competências constitucionais",
+      "Julgar definitivamente conflitos entre particulares",
+      "Exercer exclusivamente o controle de constitucionalidade",
+      "Aprovar emendas constitucionais"
+    ],
+    "answer": 1,
+    "explanation": "A função típica do Executivo é administrar e executar as leis e políticas públicas. A Constituição também lhe atribui funções atípicas, como editar medidas provisórias e julgar processos administrativos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "O controle externo da União é exercido:",
+    "options": [
+      "Pelo Tribunal de Contas da União isoladamente",
+      "Pelo Congresso Nacional, com o auxílio do Tribunal de Contas da União",
+      "Pelo Supremo Tribunal Federal, com auxílio do Senado",
+      "Pela Controladoria-Geral da União, com auxílio da Câmara",
+      "Pelo Presidente da República, com auxílio do Ministério Público"
+    ],
+    "answer": 1,
+    "explanation": "O art. 71 estabelece que o controle externo, a cargo do Congresso Nacional, será exercido com o auxílio do TCU.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "O Tribunal de Contas da União, ao apreciar as contas anuais do Presidente da República:",
+    "options": [
+      "Profere julgamento definitivo e substitui o Congresso Nacional",
+      "Emite parecer prévio, cabendo ao Congresso Nacional julgar as contas",
+      "Aplica pena criminal ao Presidente",
+      "Aprova a lei orçamentária anual",
+      "Exerce controle jurisdicional sobre os atos presidenciais"
+    ],
+    "answer": 1,
+    "explanation": "O TCU emite parecer prévio sobre as contas anuais do Presidente. O julgamento compete ao Congresso Nacional, conforme o art. 49, IX.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "Se o TCU identificar ilegalidade em contrato administrativo, sua atuação constitucional envolve:",
+    "options": [
+      "Anular diretamente qualquer contrato, sem observar o procedimento constitucional",
+      "Assinar prazo para que o órgão adote as providências necessárias ao exato cumprimento da lei e, se não atendido, sustar a execução nos termos constitucionais",
+      "Condenar criminalmente o gestor",
+      "Substituir o órgão contratante na gestão do contrato",
+      "Revogar a lei que fundamentou a contratação"
+    ],
+    "answer": 1,
+    "explanation": "O art. 71, IX e X, prevê a fixação de prazo para correção da ilegalidade e, se não atendido, a sustação do ato impugnado. Para contratos, há disciplina específica no § 1º, com atuação inicial do Congresso.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A iniciativa popular de lei federal exige apresentação à Câmara dos Deputados de projeto subscrito por:",
+    "options": [
+      "No mínimo 1% do eleitorado nacional, distribuído por pelo menos cinco Estados, com não menos de 0,3% dos eleitores de cada um deles",
+      "5% do eleitorado de um único Estado",
+      "2% dos eleitores de qualquer Município",
+      "Um terço dos membros do Senado Federal",
+      "No mínimo dez mil cidadãos, independentemente da distribuição geográfica"
+    ],
+    "answer": 0,
+    "explanation": "O art. 61, § 2º, exige subscrição por pelo menos 1% do eleitorado nacional, distribuído por no mínimo cinco Estados, com pelo menos 0,3% dos eleitores de cada um.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "As emendas constitucionais, quanto ao procedimento de aprovação, exigem:",
+    "options": [
+      "Votação em turno único por maioria simples em cada Casa",
+      "Dois turnos em cada Casa do Congresso Nacional e aprovação por três quintos dos respectivos membros",
+      "Sanção presidencial após aprovação por maioria absoluta",
+      "Aprovação exclusiva do Senado Federal por dois terços",
+      "Referendo popular obrigatório em todos os casos"
+    ],
+    "answer": 1,
+    "explanation": "O art. 60, § 2º, exige dois turnos de votação em cada Casa e aprovação por três quintos dos respectivos membros. A emenda é promulgada pelas Mesas da Câmara e do Senado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "É vedada a edição de medida provisória sobre matéria relativa a:",
+    "options": [
+      "Abertura de crédito extraordinário em hipóteses constitucionais",
+      "Direito penal, processual penal e processual civil",
+      "Organização administrativa federal em qualquer situação",
+      "Assunto tributário em qualquer hipótese",
+      "Política econômica de caráter emergencial"
+    ],
+    "answer": 1,
+    "explanation": "O art. 62, § 1º, I, b, veda medida provisória sobre direito penal, processual penal e processual civil, entre outras matérias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "O veto presidencial será apreciado pelo Congresso Nacional em sessão conjunta e poderá ser rejeitado:",
+    "options": [
+      "Por maioria simples dos presentes",
+      "Pelo voto da maioria absoluta dos Deputados e Senadores",
+      "Por três quintos dos membros de cada Casa",
+      "Exclusivamente pelo Senado Federal",
+      "Por decisão do Presidente do Congresso"
+    ],
+    "answer": 1,
+    "explanation": "O art. 66, § 4º, determina que o veto seja apreciado em sessão conjunta e só pode ser rejeitado pelo voto da maioria absoluta dos Deputados e Senadores.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "Compete ao Presidente da República:",
+    "options": [
+      "Sancionar, promulgar e fazer publicar as leis, bem como expedir decretos e regulamentos para sua fiel execução",
+      "Julgar as contas anuais do Congresso Nacional",
+      "Nomear os Ministros do Supremo Tribunal Federal sem participação do Senado",
+      "Processar e julgar os governadores por crimes comuns",
+      "Aprovar tratados internacionais em caráter definitivo, sem participação do Congresso"
+    ],
+    "answer": 0,
+    "explanation": "O art. 84, IV, atribui ao Presidente a sanção, promulgação e publicação das leis, além da expedição de decretos e regulamentos para sua fiel execução.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "O Presidente da República ficará suspenso de suas funções:",
+    "options": [
+      "Após o recebimento de denúncia ou queixa-crime pelo STF, nos crimes comuns, ou após instauração do processo pelo Senado, nos crimes de responsabilidade",
+      "Com a mera apresentação de denúncia por qualquer cidadão",
+      "Após autorização da Câmara, independentemente de recebimento da acusação",
+      "Sempre que o TCU emitir parecer desfavorável às contas",
+      "Após decisão monocrática de Ministro do STF"
+    ],
+    "answer": 0,
+    "explanation": "O art. 86, § 1º, prevê a suspensão após o recebimento da denúncia ou queixa pelo STF nos crimes comuns, ou após a instauração do processo pelo Senado nos crimes de responsabilidade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A competência para processar e julgar, originariamente, nos crimes comuns, o Presidente da República é do:",
+    "options": [
+      "Superior Tribunal de Justiça",
+      "Supremo Tribunal Federal",
+      "Congresso Nacional",
+      "Tribunal de Contas da União",
+      "Conselho Nacional de Justiça"
+    ],
+    "answer": 1,
+    "explanation": "O art. 102, I, b, atribui ao STF o julgamento do Presidente da República nas infrações penais comuns, após a autorização constitucional da Câmara dos Deputados.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "A respeito das garantias dos magistrados, a inamovibilidade significa que:",
+    "options": [
+      "O magistrado não pode ser removido ou promovido contra sua vontade, salvo por motivo de interesse público, na forma constitucional",
+      "O magistrado não pode ser aposentado compulsoriamente em nenhuma hipótese",
+      "O magistrado possui imunidade penal absoluta",
+      "O magistrado pode escolher livremente qualquer comarca",
+      "O magistrado não se submete a controle administrativo"
+    ],
+    "answer": 0,
+    "explanation": "A inamovibilidade protege o exercício independente da magistratura, mas admite remoção por interesse público mediante decisão da maioria absoluta do tribunal ou do CNJ, assegurada ampla defesa.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "O Supremo Tribunal Federal compõe-se de:",
+    "options": [
+      "Onze Ministros, escolhidos dentre cidadãos com mais de 35 e menos de 70 anos, de notável saber jurídico e reputação ilibada",
+      "Nove Ministros, escolhidos pelo Congresso Nacional",
+      "Quinze Ministros, indicados pelo Conselho Nacional de Justiça",
+      "Onze Ministros, eleitos diretamente pelos magistrados",
+      "Dez Ministros, nomeados pelo Presidente sem aprovação do Senado"
+    ],
+    "answer": 0,
+    "explanation": "O art. 101 prevê onze Ministros, escolhidos dentre cidadãos com mais de 35 e menos de 70 anos, de notável saber jurídico e reputação ilibada, nomeados pelo Presidente após aprovação da maioria absoluta do Senado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-dos-poderes-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "A organização dos Poderes",
+    "statement": "O Conselho Nacional de Justiça tem como atribuição constitucional:",
+    "options": [
+      "Reexaminar o mérito de sentenças e acórdãos",
+      "Controlar a atuação administrativa e financeira do Poder Judiciário e o cumprimento dos deveres funcionais dos juízes",
+      "Exercer controle externo sobre o Ministério Público",
+      "Legislar sobre organização judiciária nacional",
+      "Substituir o STF no controle concentrado de constitucionalidade"
+    ],
+    "answer": 1,
+    "explanation": "O art. 103-B atribui ao CNJ o controle da atuação administrativa e financeira do Judiciário e dos deveres funcionais dos juízes. Não é órgão jurisdicional recursal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
   }
 ]
