@@ -86,6 +86,13 @@ describe("Regras de estudo", () => {
       expect(writing.every((p) => p.topic.includes("20–30 linhas"))).toBe(true);
     }
   });
+  it("adapta o treino discursivo a rotinas curtas sem ultrapassar o tempo diário", () => {
+    const plan = createPlan("analista", 0.5, 5, 4);
+    expect(plan.filter((p) => p.kind.startsWith("Treino discursivo"))).toHaveLength(2);
+    for (let day = 0; day < 20; day++) {
+      expect(plan.filter((p) => p.day === day).reduce((n, p) => n + p.minutes, 0)).toBe(30);
+    }
+  });
   it("recupera dados salvos e trata conteúdo inválido sem travar", () => {
     expect(parseSaved("invalid")).toEqual(initialState);
     expect(parseSaved(JSON.stringify({ ...initialState, role: "auditor" })).role).toBe("auditor");
