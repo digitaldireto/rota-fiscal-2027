@@ -2548,5 +2548,1025 @@
     "answer": 0,
     "explanation": "A forma “terminarem”, após “quando”, expressa evento futuro condicionado à conclusão.",
     "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “Os auditores examinaram os documentos”, o sujeito da oração é:",
+    "options": [
+      "Os auditores",
+      "examinaram",
+      "os documentos",
+      "os",
+      "documentos"
+    ],
+    "answer": 0,
+    "explanation": "“Os auditores” pratica a ação expressa pelo verbo e constitui o sujeito.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Na oração “A comissão aprovou o relatório”, o termo “o relatório” exerce função de:",
+    "options": [
+      "objeto direto",
+      "sujeito",
+      "adjunto adverbial",
+      "predicativo do sujeito",
+      "vocativo"
+    ],
+    "answer": 0,
+    "explanation": "O verbo “aprovar” é transitivo direto; “o relatório” completa seu sentido sem preposição.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “A equipe necessita de apoio técnico”, o termo “de apoio técnico” é:",
+    "options": [
+      "objeto indireto",
+      "objeto direto",
+      "sujeito composto",
+      "aposto",
+      "adjunto adnominal"
+    ],
+    "answer": 0,
+    "explanation": "“Necessitar” rege a preposição “de”, introduzindo complemento verbal indireto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "A oração “Embora estivesse cansado, continuou trabalhando” é subordinada adverbial:",
+    "options": [
+      "concessiva",
+      "causal",
+      "final",
+      "consecutiva",
+      "comparativa"
+    ],
+    "answer": 0,
+    "explanation": "“Embora” introduz uma circunstância que poderia impedir a ação, mas não a impede.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “O prazo terminou e o sistema foi bloqueado”, as orações são coordenadas:",
+    "options": [
+      "assindéticas e sindética aditiva",
+      "sindéticas adversativas",
+      "subordinadas causais",
+      "subordinadas finais",
+      "subordinadas concessivas"
+    ],
+    "answer": 0,
+    "explanation": "A conjunção “e” liga duas orações coordenadas com valor aditivo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Assinale a frase com concordância verbal adequada:",
+    "options": [
+      "Faltam dois documentos no processo.",
+      "Falta dois documentos no processo.",
+      "Houveram novas inscrições.",
+      "Existe muitas pendências.",
+      "Fazem três meses da publicação."
+    ],
+    "answer": 0,
+    "explanation": "O verbo “faltar” concorda com o sujeito plural “dois documentos”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Assinale a alternativa com concordância nominal correta:",
+    "options": [
+      "Seguem anexas as certidões solicitadas.",
+      "Segue anexo as certidões solicitadas.",
+      "Seguem anexo as certidões solicitadas.",
+      "Seguem anexos a certidão solicitada.",
+      "Segue anexas a certidão solicitada."
+    ],
+    "answer": 0,
+    "explanation": "“Anexas” concorda em gênero e número com “certidões”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “O parecer foi favorável ao contribuinte”, a regência de “favorável” exige:",
+    "options": [
+      "preposição a",
+      "preposição de",
+      "preposição por",
+      "preposição em",
+      "ausência de preposição"
+    ],
+    "answer": 0,
+    "explanation": "O adjetivo “favorável” rege a preposição “a”: favorável a alguém ou a algo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Assinale a construção correta segundo a regência verbal:",
+    "options": [
+      "O servidor assistiu à sessão.",
+      "O servidor assistiu a sessão, no sentido de presenciar, sem crase.",
+      "O servidor preferiu mais revisar do que protocolar.",
+      "O servidor obedeceu o regulamento.",
+      "O servidor visou o cargo, no sentido de almejar, sem preposição."
+    ],
+    "answer": 0,
+    "explanation": "No sentido de presenciar, “assistir” rege a preposição “a”; diante de “a sessão”, ocorre crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “Entregaram-me o documento”, a colocação pronominal é:",
+    "options": [
+      "ênclise",
+      "próclise",
+      "mesóclise",
+      "apóstrofe",
+      "elipse"
+    ],
+    "answer": 0,
+    "explanation": "O pronome oblíquo aparece depois do verbo, caracterizando ênclise.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Na frase “Nunca se divulgaram os dados sigilosos”, a próclise é favorecida por:",
+    "options": [
+      "palavra de sentido negativo",
+      "verbo no futuro",
+      "sujeito posposto",
+      "ausência de conectivo",
+      "substantivo plural"
+    ],
+    "answer": 0,
+    "explanation": "O advérbio negativo “nunca” atrai o pronome átono para antes do verbo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “A servidora permaneceu tranquila”, “tranquila” funciona como:",
+    "options": [
+      "predicativo do sujeito",
+      "objeto direto",
+      "adjunto adverbial",
+      "complemento nominal",
+      "vocativo"
+    ],
+    "answer": 0,
+    "explanation": "O verbo de ligação “permaneceu” relaciona o sujeito à característica expressa pelo predicativo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "A oração “É necessário que todos compareçam” contém uma oração subordinada substantiva:",
+    "options": [
+      "subjetiva",
+      "objetiva direta",
+      "objetiva indireta",
+      "completiva nominal",
+      "apositiva"
+    ],
+    "answer": 0,
+    "explanation": "A oração “que todos compareçam” exerce a função de sujeito de “é necessário”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “O processo, que estava suspenso, voltou a tramitar”, a oração entre vírgulas é:",
+    "options": [
+      "subordinada adjetiva explicativa",
+      "subordinada adjetiva restritiva",
+      "subordinada causal",
+      "coordenada conclusiva",
+      "subordinada final"
+    ],
+    "answer": 0,
+    "explanation": "A oração relativa isolada por vírgulas acrescenta explicação sobre o antecedente.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Assinale a frase em que a regência está adequada:",
+    "options": [
+      "O candidato aspira ao cargo público.",
+      "O candidato aspira o cargo público, no sentido de desejar.",
+      "O candidato chegou no órgão, segundo a norma formal preferida pela banca.",
+      "O candidato informou ao chefe o ocorrido e informou o chefe ao ocorrido.",
+      "O candidato implicou com a norma, no sentido de acarretar."
+    ],
+    "answer": 0,
+    "explanation": "No sentido de desejar ou almejar, “aspirar” rege a preposição “a”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “Os auditores examinaram os documentos”, o sujeito da oração é:",
+    "options": [
+      "Os auditores",
+      "examinaram",
+      "os documentos",
+      "os",
+      "documentos"
+    ],
+    "answer": 0,
+    "explanation": "“Os auditores” pratica a ação expressa pelo verbo e constitui o sujeito.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Na oração “A comissão aprovou o relatório”, o termo “o relatório” exerce função de:",
+    "options": [
+      "objeto direto",
+      "sujeito",
+      "adjunto adverbial",
+      "predicativo do sujeito",
+      "vocativo"
+    ],
+    "answer": 0,
+    "explanation": "O verbo “aprovar” é transitivo direto; “o relatório” completa seu sentido sem preposição.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “A equipe necessita de apoio técnico”, o termo “de apoio técnico” é:",
+    "options": [
+      "objeto indireto",
+      "objeto direto",
+      "sujeito composto",
+      "aposto",
+      "adjunto adnominal"
+    ],
+    "answer": 0,
+    "explanation": "“Necessitar” rege a preposição “de”, introduzindo complemento verbal indireto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "A oração “Embora estivesse cansado, continuou trabalhando” é subordinada adverbial:",
+    "options": [
+      "concessiva",
+      "causal",
+      "final",
+      "consecutiva",
+      "comparativa"
+    ],
+    "answer": 0,
+    "explanation": "“Embora” introduz uma circunstância que poderia impedir a ação, mas não a impede.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “O prazo terminou e o sistema foi bloqueado”, as orações são coordenadas:",
+    "options": [
+      "assindéticas e sindética aditiva",
+      "sindéticas adversativas",
+      "subordinadas causais",
+      "subordinadas finais",
+      "subordinadas concessivas"
+    ],
+    "answer": 0,
+    "explanation": "A conjunção “e” liga duas orações coordenadas com valor aditivo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Assinale a frase com concordância verbal adequada:",
+    "options": [
+      "Faltam dois documentos no processo.",
+      "Falta dois documentos no processo.",
+      "Houveram novas inscrições.",
+      "Existe muitas pendências.",
+      "Fazem três meses da publicação."
+    ],
+    "answer": 0,
+    "explanation": "O verbo “faltar” concorda com o sujeito plural “dois documentos”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Assinale a alternativa com concordância nominal correta:",
+    "options": [
+      "Seguem anexas as certidões solicitadas.",
+      "Segue anexo as certidões solicitadas.",
+      "Seguem anexo as certidões solicitadas.",
+      "Seguem anexos a certidão solicitada.",
+      "Segue anexas a certidão solicitada."
+    ],
+    "answer": 0,
+    "explanation": "“Anexas” concorda em gênero e número com “certidões”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “O parecer foi favorável ao contribuinte”, a regência de “favorável” exige:",
+    "options": [
+      "preposição a",
+      "preposição de",
+      "preposição por",
+      "preposição em",
+      "ausência de preposição"
+    ],
+    "answer": 0,
+    "explanation": "O adjetivo “favorável” rege a preposição “a”: favorável a alguém ou a algo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Assinale a construção correta segundo a regência verbal:",
+    "options": [
+      "O servidor assistiu à sessão.",
+      "O servidor assistiu a sessão, no sentido de presenciar, sem crase.",
+      "O servidor preferiu mais revisar do que protocolar.",
+      "O servidor obedeceu o regulamento.",
+      "O servidor visou o cargo, no sentido de almejar, sem preposição."
+    ],
+    "answer": 0,
+    "explanation": "No sentido de presenciar, “assistir” rege a preposição “a”; diante de “a sessão”, ocorre crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “Entregaram-me o documento”, a colocação pronominal é:",
+    "options": [
+      "ênclise",
+      "próclise",
+      "mesóclise",
+      "apóstrofe",
+      "elipse"
+    ],
+    "answer": 0,
+    "explanation": "O pronome oblíquo aparece depois do verbo, caracterizando ênclise.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Na frase “Nunca se divulgaram os dados sigilosos”, a próclise é favorecida por:",
+    "options": [
+      "palavra de sentido negativo",
+      "verbo no futuro",
+      "sujeito posposto",
+      "ausência de conectivo",
+      "substantivo plural"
+    ],
+    "answer": 0,
+    "explanation": "O advérbio negativo “nunca” atrai o pronome átono para antes do verbo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “A servidora permaneceu tranquila”, “tranquila” funciona como:",
+    "options": [
+      "predicativo do sujeito",
+      "objeto direto",
+      "adjunto adverbial",
+      "complemento nominal",
+      "vocativo"
+    ],
+    "answer": 0,
+    "explanation": "O verbo de ligação “permaneceu” relaciona o sujeito à característica expressa pelo predicativo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "A oração “É necessário que todos compareçam” contém uma oração subordinada substantiva:",
+    "options": [
+      "subjetiva",
+      "objetiva direta",
+      "objetiva indireta",
+      "completiva nominal",
+      "apositiva"
+    ],
+    "answer": 0,
+    "explanation": "A oração “que todos compareçam” exerce a função de sujeito de “é necessário”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Em “O processo, que estava suspenso, voltou a tramitar”, a oração entre vírgulas é:",
+    "options": [
+      "subordinada adjetiva explicativa",
+      "subordinada adjetiva restritiva",
+      "subordinada causal",
+      "coordenada conclusiva",
+      "subordinada final"
+    ],
+    "answer": 0,
+    "explanation": "A oração relativa isolada por vírgulas acrescenta explicação sobre o antecedente.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-sintaxe-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Sintaxe",
+    "statement": "Assinale a frase em que a regência está adequada:",
+    "options": [
+      "O candidato aspira ao cargo público.",
+      "O candidato aspira o cargo público, no sentido de desejar.",
+      "O candidato chegou no órgão, segundo a norma formal preferida pela banca.",
+      "O candidato informou ao chefe o ocorrido e informou o chefe ao ocorrido.",
+      "O candidato implicou com a norma, no sentido de acarretar."
+    ],
+    "answer": 0,
+    "explanation": "No sentido de desejar ou almejar, “aspirar” rege a preposição “a”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a palavra grafada corretamente:",
+    "options": [
+      "exceção",
+      "excessão",
+      "esceção",
+      "excesssão",
+      "ecessão"
+    ],
+    "answer": 0,
+    "explanation": "A grafia oficial é “exceção”, com xc e ç.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A palavra “órgão” recebe acento gráfico porque:",
+    "options": [
+      "é paroxítona terminada em ão",
+      "é oxítona terminada em a",
+      "é proparoxítona",
+      "apresenta hiato com i tônico",
+      "é monossílabo tônico"
+    ],
+    "answer": 0,
+    "explanation": "“Órgão” é paroxítona terminada em ditongo nasal, caso de acentuação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a alternativa em que todas as palavras estão corretamente acentuadas:",
+    "options": [
+      "público, possível, também",
+      "publico, possível, tambem",
+      "público, possivel, também",
+      "publico, possível, também",
+      "público, possivel, tambem"
+    ],
+    "answer": 0,
+    "explanation": "“Público” é proparoxítona; “possível” é paroxítona terminada em l; “também” é oxítona terminada em em.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A palavra “saúde” recebe acento para indicar:",
+    "options": [
+      "hiato, com u tônico formando sílaba própria",
+      "ditongo aberto em palavra oxítona",
+      "proparoxítona terminada em e",
+      "monossílabo tônico",
+      "paroxítona terminada em l"
+    ],
+    "answer": 0,
+    "explanation": "O “u” tônico forma hiato com a vogal anterior e fica sozinho na sílaba.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a frase com emprego ortográfico correto:",
+    "options": [
+      "A sessão foi adiada por decisão da comissão.",
+      "A seção foi adiada por decisão da comissão, no sentido de reunião.",
+      "A cessão foi adiada por decisão da comissão, no sentido de reunião.",
+      "A sessão foi adiada por decizão da comissão.",
+      "A seção foi adiada por decizão da comissão."
+    ],
+    "answer": 0,
+    "explanation": "“Sessão” designa reunião ou período de atividade; “decisão” escreve-se com s.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A forma “pôde” diferencia-se de “pode” porque:",
+    "options": [
+      "a primeira indica, em geral, passado; a segunda, presente",
+      "a primeira é plural e a segunda singular",
+      "a primeira é substantivo e a segunda verbo",
+      "a primeira indica futuro e a segunda passado",
+      "não há diferença de sentido ou pronúncia"
+    ],
+    "answer": 0,
+    "explanation": "O acento diferencial distingue a forma de pretérito perfeito “pôde” da forma presente “pode”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a palavra que deve ser escrita com “z”:",
+    "options": [
+      "civilização",
+      "análize",
+      "pesquiza",
+      "improviso?",
+      "paralização"
+    ],
+    "answer": 0,
+    "explanation": "“Civilização” é grafada com z; as demais formas apresentadas contêm grafias inadequadas ou não correspondem ao padrão pretendido.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A palavra “saída” é acentuada porque:",
+    "options": [
+      "o i tônico forma hiato e aparece sozinho na sílaba",
+      "é oxítona terminada em a",
+      "é proparoxítona",
+      "termina em ditongo aberto",
+      "é monossílabo tônico"
+    ],
+    "answer": 0,
+    "explanation": "O i tônico em hiato, sozinho na sílaba, recebe acento.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a forma correta segundo o Acordo Ortográfico:",
+    "options": [
+      "ideia",
+      "idéia",
+      "assembléia",
+      "heróico",
+      "jibóia"
+    ],
+    "answer": 0,
+    "explanation": "“Ideia” perdeu o acento por ser paroxítona com ditongo aberto ei.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Em qual alternativa todas as palavras estão corretamente grafadas?",
+    "options": [
+      "empecilho, privilégio, reivindicar",
+      "impecilho, previlégio, reinvindicar",
+      "empecilho, previlégio, reivindicar",
+      "impecilho, privilégio, reinvindicar",
+      "empecilho, privilégio, reinvindicar"
+    ],
+    "answer": 0,
+    "explanation": "As grafias corretas são “empecilho”, “privilégio” e “reivindicar”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A palavra “técnico” é acentuada por ser:",
+    "options": [
+      "proparoxítona",
+      "oxítona terminada em o",
+      "paroxítona terminada em o",
+      "monossílabo tônico",
+      "paroxítona terminada em ditongo"
+    ],
+    "answer": 0,
+    "explanation": "Todas as proparoxítonas são acentuadas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a frase em que o uso de “por que” está correto:",
+    "options": [
+      "Não explicou por que o prazo foi alterado.",
+      "O prazo foi alterado por quê razão.",
+      "A razão por que? não foi informada.",
+      "Não explicou porque o prazo foi alterado?",
+      "Porquê o prazo foi alterado não se sabe."
+    ],
+    "answer": 0,
+    "explanation": "“Por que” separado é usado em pergunta indireta, equivalendo a “por qual motivo”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A forma “mal” está corretamente empregada em:",
+    "options": [
+      "O procedimento foi mal executado.",
+      "O procedimento foi mau executado.",
+      "O servidor passou mau durante a sessão.",
+      "O relatório foi mau elaborado.",
+      "A equipe agiu mal-intencionada, sem hífen."
+    ],
+    "answer": 0,
+    "explanation": "“Mal” é advérbio e modifica “executado”; “mau” é adjetivo, antônimo de bom.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a alternativa com uso correto de “há” e “a”:",
+    "options": [
+      "O edital foi publicado há dois meses e a prova ocorrerá daqui a três semanas.",
+      "O edital foi publicado a dois meses e a prova ocorrerá daqui há três semanas.",
+      "O edital foi publicado há dois meses e a prova ocorrerá daqui há três semanas.",
+      "O edital foi publicado a dois meses e a prova ocorrerá daqui a três semanas.",
+      "O edital foi publicado há dois meses atrás e a prova ocorrerá daqui há três semanas."
+    ],
+    "answer": 0,
+    "explanation": "“Há” indica tempo decorrido; “daqui a” indica tempo futuro.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A grafia correta é:",
+    "options": [
+      "micro-ondas",
+      "microondas, obrigatoriamente sem hífen",
+      "micro ondas",
+      "micro-ondas, sem acento em qualquer elemento",
+      "micrô-ondas"
+    ],
+    "answer": 0,
+    "explanation": "A forma consagrada pelo Acordo Ortográfico é “micro-ondas”, com hífen.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a palavra grafada corretamente:",
+    "options": [
+      "exceção",
+      "excessão",
+      "esceção",
+      "excesssão",
+      "ecessão"
+    ],
+    "answer": 0,
+    "explanation": "A grafia oficial é “exceção”, com xc e ç.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A palavra “órgão” recebe acento gráfico porque:",
+    "options": [
+      "é paroxítona terminada em ão",
+      "é oxítona terminada em a",
+      "é proparoxítona",
+      "apresenta hiato com i tônico",
+      "é monossílabo tônico"
+    ],
+    "answer": 0,
+    "explanation": "“Órgão” é paroxítona terminada em ditongo nasal, caso de acentuação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a alternativa em que todas as palavras estão corretamente acentuadas:",
+    "options": [
+      "público, possível, também",
+      "publico, possível, tambem",
+      "público, possivel, também",
+      "publico, possível, também",
+      "público, possivel, tambem"
+    ],
+    "answer": 0,
+    "explanation": "“Público” é proparoxítona; “possível” é paroxítona terminada em l; “também” é oxítona terminada em em.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A palavra “saúde” recebe acento para indicar:",
+    "options": [
+      "hiato, com u tônico formando sílaba própria",
+      "ditongo aberto em palavra oxítona",
+      "proparoxítona terminada em e",
+      "monossílabo tônico",
+      "paroxítona terminada em l"
+    ],
+    "answer": 0,
+    "explanation": "O “u” tônico forma hiato com a vogal anterior e fica sozinho na sílaba.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a frase com emprego ortográfico correto:",
+    "options": [
+      "A sessão foi adiada por decisão da comissão.",
+      "A seção foi adiada por decisão da comissão, no sentido de reunião.",
+      "A cessão foi adiada por decisão da comissão, no sentido de reunião.",
+      "A sessão foi adiada por decizão da comissão.",
+      "A seção foi adiada por decizão da comissão."
+    ],
+    "answer": 0,
+    "explanation": "“Sessão” designa reunião ou período de atividade; “decisão” escreve-se com s.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A forma “pôde” diferencia-se de “pode” porque:",
+    "options": [
+      "a primeira indica, em geral, passado; a segunda, presente",
+      "a primeira é plural e a segunda singular",
+      "a primeira é substantivo e a segunda verbo",
+      "a primeira indica futuro e a segunda passado",
+      "não há diferença de sentido ou pronúncia"
+    ],
+    "answer": 0,
+    "explanation": "O acento diferencial distingue a forma de pretérito perfeito “pôde” da forma presente “pode”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a palavra que deve ser escrita com “z”:",
+    "options": [
+      "civilização",
+      "análize",
+      "pesquiza",
+      "improviso?",
+      "paralização"
+    ],
+    "answer": 0,
+    "explanation": "“Civilização” é grafada com z; as demais formas apresentadas contêm grafias inadequadas ou não correspondem ao padrão pretendido.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A palavra “saída” é acentuada porque:",
+    "options": [
+      "o i tônico forma hiato e aparece sozinho na sílaba",
+      "é oxítona terminada em a",
+      "é proparoxítona",
+      "termina em ditongo aberto",
+      "é monossílabo tônico"
+    ],
+    "answer": 0,
+    "explanation": "O i tônico em hiato, sozinho na sílaba, recebe acento.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a forma correta segundo o Acordo Ortográfico:",
+    "options": [
+      "ideia",
+      "idéia",
+      "assembléia",
+      "heróico",
+      "jibóia"
+    ],
+    "answer": 0,
+    "explanation": "“Ideia” perdeu o acento por ser paroxítona com ditongo aberto ei.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Em qual alternativa todas as palavras estão corretamente grafadas?",
+    "options": [
+      "empecilho, privilégio, reivindicar",
+      "impecilho, previlégio, reinvindicar",
+      "empecilho, previlégio, reivindicar",
+      "impecilho, privilégio, reinvindicar",
+      "empecilho, privilégio, reinvindicar"
+    ],
+    "answer": 0,
+    "explanation": "As grafias corretas são “empecilho”, “privilégio” e “reivindicar”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A palavra “técnico” é acentuada por ser:",
+    "options": [
+      "proparoxítona",
+      "oxítona terminada em o",
+      "paroxítona terminada em o",
+      "monossílabo tônico",
+      "paroxítona terminada em ditongo"
+    ],
+    "answer": 0,
+    "explanation": "Todas as proparoxítonas são acentuadas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a frase em que o uso de “por que” está correto:",
+    "options": [
+      "Não explicou por que o prazo foi alterado.",
+      "O prazo foi alterado por quê razão.",
+      "A razão por que? não foi informada.",
+      "Não explicou porque o prazo foi alterado?",
+      "Porquê o prazo foi alterado não se sabe."
+    ],
+    "answer": 0,
+    "explanation": "“Por que” separado é usado em pergunta indireta, equivalendo a “por qual motivo”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A forma “mal” está corretamente empregada em:",
+    "options": [
+      "O procedimento foi mal executado.",
+      "O procedimento foi mau executado.",
+      "O servidor passou mau durante a sessão.",
+      "O relatório foi mau elaborado.",
+      "A equipe agiu mal-intencionada, sem hífen."
+    ],
+    "answer": 0,
+    "explanation": "“Mal” é advérbio e modifica “executado”; “mau” é adjetivo, antônimo de bom.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "Assinale a alternativa com uso correto de “há” e “a”:",
+    "options": [
+      "O edital foi publicado há dois meses e a prova ocorrerá daqui a três semanas.",
+      "O edital foi publicado a dois meses e a prova ocorrerá daqui há três semanas.",
+      "O edital foi publicado há dois meses e a prova ocorrerá daqui há três semanas.",
+      "O edital foi publicado a dois meses e a prova ocorrerá daqui a três semanas.",
+      "O edital foi publicado há dois meses atrás e a prova ocorrerá daqui há três semanas."
+    ],
+    "answer": 0,
+    "explanation": "“Há” indica tempo decorrido; “daqui a” indica tempo futuro.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-ortografia-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Ortografia e acentuação gráfica",
+    "statement": "A grafia correta é:",
+    "options": [
+      "micro-ondas",
+      "microondas, obrigatoriamente sem hífen",
+      "micro ondas",
+      "micro-ondas, sem acento em qualquer elemento",
+      "micrô-ondas"
+    ],
+    "answer": 0,
+    "explanation": "A forma consagrada pelo Acordo Ortográfico é “micro-ondas”, com hífen.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
   }
 ]
