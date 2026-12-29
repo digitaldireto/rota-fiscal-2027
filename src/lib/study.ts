@@ -272,7 +272,7 @@ export const initialState: SavedState = {
   history: [],
   plan: [],
   planRole: "analista",
-  planSettings: { days: 5, weeks: 8, hours: 2 },
+  planSettings: { days: 5, weeks: 12, hours: 2 },
   read: [],
 };
 export function parseSaved(text: string | null): SavedState {
