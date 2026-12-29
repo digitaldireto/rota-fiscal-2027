@@ -92,6 +92,8 @@ function Plano() {
           A prova objetiva tem 60 questões básicas com peso 1 e 80 específicas com peso 2.
           Portanto, os conhecimentos específicos representam 160 dos 220 pontos. Para não ser
           eliminado, é preciso alcançar pelo menos 50% em cada módulo e não zerar nenhuma disciplina.
+          O edital não fixa quantidade de questões por subassunto; por isso, o plano percorre o conteúdo
+          programático e usa questões e revisões para reforçar os pontos de maior dificuldade.
         </div>
         <div className="plan-priority-grid">
           <div className="plan-priority-card">
@@ -195,7 +197,7 @@ function Plano() {
         <div className="callout">
           A distribuição considera a pontuação de cada disciplina no edital: os específicos recebem
           mais tempo porque cada questão vale o dobro. O ciclo alterna teoria, questões, revisão
-          espaçada e treino discursivo semanal.
+          espaçada e treino discursivo semanal (quinzenal nas rotinas de 30 minutos por dia).
         </div>
         <div className="action-row">
           <span className="helper">
