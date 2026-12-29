@@ -508,5 +508,1025 @@
     "answer": 0,
     "explanation": "“Pois” apresenta a razão pela qual o servidor consultou a base normativa.",
     "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um texto relata, em sequência temporal, a chegada de uma equipe, a vistoria realizada e as providências adotadas. Predomina o modo de organização:",
+    "options": [
+      "narrativo",
+      "descritivo",
+      "injuntivo",
+      "expositivo",
+      "argumentativo"
+    ],
+    "answer": 0,
+    "explanation": "A narração organiza acontecimentos em sequência temporal, com ações e mudanças de estado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Em um relatório, o autor apresenta dimensões, localização, estado de conservação e características físicas de um prédio, sem narrar acontecimentos. Predomina a:",
+    "options": [
+      "descrição",
+      "narração",
+      "argumentação",
+      "injunção",
+      "dialogação"
+    ],
+    "answer": 0,
+    "explanation": "A descrição caracteriza um objeto ou ambiente por seus atributos, sem que a progressão de ações seja central.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um artigo sustenta que a simplificação de procedimentos reduz custos e, para isso, apresenta razões e exemplos. O modo predominante é:",
+    "options": [
+      "argumentativo",
+      "narrativo",
+      "descritivo",
+      "instrucional",
+      "dialogal"
+    ],
+    "answer": 0,
+    "explanation": "A argumentação defende uma tese por meio de justificativas, evidências e exemplos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "A frase “Primeiro, acesse o sistema; em seguida, selecione o serviço e confirme os dados” apresenta predominância:",
+    "options": [
+      "injuntiva, pois orienta ações do leitor",
+      "narrativa, pois relata fatos passados",
+      "descritiva, pois caracteriza um objeto",
+      "argumentativa, pois defende uma tese",
+      "poética, pois explora rimas"
+    ],
+    "answer": 0,
+    "explanation": "A sequência de verbos no imperativo orienta o leitor a executar procedimentos, característica injuntiva.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um texto pode combinar narração e descrição quando:",
+    "options": [
+      "relata acontecimentos e, simultaneamente, caracteriza pessoas ou ambientes",
+      "apresenta apenas uma tese abstrata",
+      "enumera instruções sem contextualização",
+      "substitui fatos por conceitos jurídicos",
+      "utiliza exclusivamente dados numéricos"
+    ],
+    "answer": 0,
+    "explanation": "Os modos de organização não são necessariamente exclusivos; uma narrativa pode incorporar descrições.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Em uma notícia, o trecho que informa quem realizou determinada ação, quando e onde ela ocorreu cumpre função predominantemente:",
+    "options": [
+      "narrativa",
+      "descritiva",
+      "injuntiva",
+      "argumentativa",
+      "metalinguística"
+    ],
+    "answer": 0,
+    "explanation": "A notícia frequentemente relata acontecimentos situados no tempo e no espaço.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "A apresentação das características de um sistema — interface, recursos, limitações e requisitos — corresponde principalmente ao modo:",
+    "options": [
+      "descritivo",
+      "narrativo",
+      "argumentativo",
+      "injuntivo",
+      "dialogal"
+    ],
+    "answer": 0,
+    "explanation": "O foco está em caracterizar o sistema por propriedades e atributos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um editorial afirma que a transparência deve ser ampliada e apresenta dados para justificar essa posição. O trecho tem finalidade central de:",
+    "options": [
+      "convencer o leitor por meio de argumentos",
+      "ensinar uma sequência operacional",
+      "reconstituir cronologicamente um evento",
+      "retratar visualmente um ambiente",
+      "reproduzir uma conversa"
+    ],
+    "answer": 0,
+    "explanation": "A tese acompanhada de justificativas caracteriza o modo argumentativo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Em instruções de preenchimento, expressões como “informe”, “anexe” e “clique” são marcas frequentes do modo:",
+    "options": [
+      "injuntivo",
+      "narrativo",
+      "descritivo",
+      "argumentativo",
+      "expositivo neutro"
+    ],
+    "answer": 0,
+    "explanation": "Os verbos diretivos orientam comportamentos e procedimentos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um texto expositivo distingue conceitos, explica relações e apresenta informações sem buscar prioritariamente persuadir. Sua função predominante é:",
+    "options": [
+      "informar e explicar",
+      "ordenar uma conduta",
+      "relatar uma sequência ficcional",
+      "caracterizar sensorialmente um espaço",
+      "contestar uma tese adversária"
+    ],
+    "answer": 0,
+    "explanation": "A exposição organiza e esclarece informações, conceitos ou processos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "A presença de personagens, conflito e transformação de uma situação é mais compatível com:",
+    "options": [
+      "narração",
+      "descrição técnica",
+      "injunção",
+      "exposição conceitual",
+      "enumeração classificatória"
+    ],
+    "answer": 0,
+    "explanation": "Personagens e transformação de estados são elementos típicos de sequências narrativas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Ao identificar o modo predominante de um texto, deve-se observar principalmente:",
+    "options": [
+      "a finalidade comunicativa e a organização global das informações",
+      "somente o tamanho dos parágrafos",
+      "a quantidade de adjetivos isoladamente",
+      "a presença obrigatória de título",
+      "o tempo verbal mais frequente, sem considerar o contexto"
+    ],
+    "answer": 0,
+    "explanation": "A classificação depende da função e da organização predominantes, não de um único sinal linguístico.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um manual explica o que é autenticação em duas etapas e por que ela aumenta a segurança, sem dar ordens ao leitor. Predomina o modo:",
+    "options": [
+      "expositivo",
+      "injuntivo",
+      "narrativo",
+      "descritivo literário",
+      "argumentativo polêmico"
+    ],
+    "answer": 0,
+    "explanation": "O trecho explica um conceito e sua função, característica expositiva.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Em um mesmo parágrafo, o autor descreve a sala e depois relata a entrada dos servidores. Isso demonstra que:",
+    "options": [
+      "sequências de diferentes modos podem coexistir no mesmo texto",
+      "todo texto deve pertencer a uma única categoria rígida",
+      "a descrição impede a presença de ações",
+      "a narração elimina informações espaciais",
+      "o modo textual é definido apenas pelo gênero"
+    ],
+    "answer": 0,
+    "explanation": "Textos reais frequentemente articulam sequências descritivas, narrativas e outras.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um texto apresenta uma tese, considera uma objeção e responde a ela com justificativas. Essa estrutura é característica de:",
+    "options": [
+      "argumentação",
+      "descrição",
+      "narração",
+      "injunção",
+      "listagem"
+    ],
+    "answer": 0,
+    "explanation": "A consideração de objeção e sua refutação integram estratégias argumentativas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um texto relata, em sequência temporal, a chegada de uma equipe, a vistoria realizada e as providências adotadas. Predomina o modo de organização:",
+    "options": [
+      "narrativo",
+      "descritivo",
+      "injuntivo",
+      "expositivo",
+      "argumentativo"
+    ],
+    "answer": 0,
+    "explanation": "A narração organiza acontecimentos em sequência temporal, com ações e mudanças de estado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Em um relatório, o autor apresenta dimensões, localização, estado de conservação e características físicas de um prédio, sem narrar acontecimentos. Predomina a:",
+    "options": [
+      "descrição",
+      "narração",
+      "argumentação",
+      "injunção",
+      "dialogação"
+    ],
+    "answer": 0,
+    "explanation": "A descrição caracteriza um objeto ou ambiente por seus atributos, sem que a progressão de ações seja central.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um artigo sustenta que a simplificação de procedimentos reduz custos e, para isso, apresenta razões e exemplos. O modo predominante é:",
+    "options": [
+      "argumentativo",
+      "narrativo",
+      "descritivo",
+      "instrucional",
+      "dialogal"
+    ],
+    "answer": 0,
+    "explanation": "A argumentação defende uma tese por meio de justificativas, evidências e exemplos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "A frase “Primeiro, acesse o sistema; em seguida, selecione o serviço e confirme os dados” apresenta predominância:",
+    "options": [
+      "injuntiva, pois orienta ações do leitor",
+      "narrativa, pois relata fatos passados",
+      "descritiva, pois caracteriza um objeto",
+      "argumentativa, pois defende uma tese",
+      "poética, pois explora rimas"
+    ],
+    "answer": 0,
+    "explanation": "A sequência de verbos no imperativo orienta o leitor a executar procedimentos, característica injuntiva.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um texto pode combinar narração e descrição quando:",
+    "options": [
+      "relata acontecimentos e, simultaneamente, caracteriza pessoas ou ambientes",
+      "apresenta apenas uma tese abstrata",
+      "enumera instruções sem contextualização",
+      "substitui fatos por conceitos jurídicos",
+      "utiliza exclusivamente dados numéricos"
+    ],
+    "answer": 0,
+    "explanation": "Os modos de organização não são necessariamente exclusivos; uma narrativa pode incorporar descrições.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Em uma notícia, o trecho que informa quem realizou determinada ação, quando e onde ela ocorreu cumpre função predominantemente:",
+    "options": [
+      "narrativa",
+      "descritiva",
+      "injuntiva",
+      "argumentativa",
+      "metalinguística"
+    ],
+    "answer": 0,
+    "explanation": "A notícia frequentemente relata acontecimentos situados no tempo e no espaço.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "A apresentação das características de um sistema — interface, recursos, limitações e requisitos — corresponde principalmente ao modo:",
+    "options": [
+      "descritivo",
+      "narrativo",
+      "argumentativo",
+      "injuntivo",
+      "dialogal"
+    ],
+    "answer": 0,
+    "explanation": "O foco está em caracterizar o sistema por propriedades e atributos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um editorial afirma que a transparência deve ser ampliada e apresenta dados para justificar essa posição. O trecho tem finalidade central de:",
+    "options": [
+      "convencer o leitor por meio de argumentos",
+      "ensinar uma sequência operacional",
+      "reconstituir cronologicamente um evento",
+      "retratar visualmente um ambiente",
+      "reproduzir uma conversa"
+    ],
+    "answer": 0,
+    "explanation": "A tese acompanhada de justificativas caracteriza o modo argumentativo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Em instruções de preenchimento, expressões como “informe”, “anexe” e “clique” são marcas frequentes do modo:",
+    "options": [
+      "injuntivo",
+      "narrativo",
+      "descritivo",
+      "argumentativo",
+      "expositivo neutro"
+    ],
+    "answer": 0,
+    "explanation": "Os verbos diretivos orientam comportamentos e procedimentos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um texto expositivo distingue conceitos, explica relações e apresenta informações sem buscar prioritariamente persuadir. Sua função predominante é:",
+    "options": [
+      "informar e explicar",
+      "ordenar uma conduta",
+      "relatar uma sequência ficcional",
+      "caracterizar sensorialmente um espaço",
+      "contestar uma tese adversária"
+    ],
+    "answer": 0,
+    "explanation": "A exposição organiza e esclarece informações, conceitos ou processos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "A presença de personagens, conflito e transformação de uma situação é mais compatível com:",
+    "options": [
+      "narração",
+      "descrição técnica",
+      "injunção",
+      "exposição conceitual",
+      "enumeração classificatória"
+    ],
+    "answer": 0,
+    "explanation": "Personagens e transformação de estados são elementos típicos de sequências narrativas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Ao identificar o modo predominante de um texto, deve-se observar principalmente:",
+    "options": [
+      "a finalidade comunicativa e a organização global das informações",
+      "somente o tamanho dos parágrafos",
+      "a quantidade de adjetivos isoladamente",
+      "a presença obrigatória de título",
+      "o tempo verbal mais frequente, sem considerar o contexto"
+    ],
+    "answer": 0,
+    "explanation": "A classificação depende da função e da organização predominantes, não de um único sinal linguístico.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um manual explica o que é autenticação em duas etapas e por que ela aumenta a segurança, sem dar ordens ao leitor. Predomina o modo:",
+    "options": [
+      "expositivo",
+      "injuntivo",
+      "narrativo",
+      "descritivo literário",
+      "argumentativo polêmico"
+    ],
+    "answer": 0,
+    "explanation": "O trecho explica um conceito e sua função, característica expositiva.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Em um mesmo parágrafo, o autor descreve a sala e depois relata a entrada dos servidores. Isso demonstra que:",
+    "options": [
+      "sequências de diferentes modos podem coexistir no mesmo texto",
+      "todo texto deve pertencer a uma única categoria rígida",
+      "a descrição impede a presença de ações",
+      "a narração elimina informações espaciais",
+      "o modo textual é definido apenas pelo gênero"
+    ],
+    "answer": 0,
+    "explanation": "Textos reais frequentemente articulam sequências descritivas, narrativas e outras.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-modos-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Tipos ou modos de organização textual",
+    "statement": "Um texto apresenta uma tese, considera uma objeção e responde a ela com justificativas. Essa estrutura é característica de:",
+    "options": [
+      "argumentação",
+      "descrição",
+      "narração",
+      "injunção",
+      "listagem"
+    ],
+    "answer": 0,
+    "explanation": "A consideração de objeção e sua refutação integram estratégias argumentativas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “A equipe concluiu a análise. Esse resultado permitiu liberar o processo”, a expressão “esse resultado” promove:",
+    "options": [
+      "coesão referencial, retomando a conclusão da análise",
+      "progressão por introdução de assunto sem relação",
+      "ambiguidade obrigatória",
+      "ruptura da coerência",
+      "oposição entre orações"
+    ],
+    "answer": 0,
+    "explanation": "A expressão nominal resume e retoma uma informação anterior, conectando os períodos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A substituição de “os documentos” por “eles” em período posterior é um exemplo de:",
+    "options": [
+      "referenciação por pronome",
+      "elipse verbal",
+      "conector conclusivo",
+      " antonímia",
+      "paralelismo sintático"
+    ],
+    "answer": 0,
+    "explanation": "O pronome retoma um referente previamente introduzido, mecanismo de coesão referencial.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “O prazo terminou; portanto, o sistema bloqueou novos envios”, “portanto” estabelece relação de:",
+    "options": [
+      "conclusão ou consequência",
+      "concessão",
+      "alternância",
+      "comparação",
+      "finalidade"
+    ],
+    "answer": 0,
+    "explanation": "O conector apresenta o bloqueio como consequência do término do prazo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A repetição de uma palavra em um texto:",
+    "options": [
+      "pode ser recurso legítimo de coesão ou ênfase, conforme o contexto",
+      "é sempre erro gramatical",
+      "torna o texto necessariamente incoerente",
+      "deve ser eliminada em qualquer situação",
+      "substitui todos os conectores"
+    ],
+    "answer": 0,
+    "explanation": "A repetição pode assegurar clareza, continuidade temática ou ênfase; sua adequação depende do contexto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Há progressão temática quando:",
+    "options": [
+      "cada parte acrescenta informação relacionada ao tema, fazendo o texto avançar",
+      "todas as frases repetem exatamente a mesma ideia",
+      "o texto muda de assunto sem sinalização",
+      "os conectores são retirados",
+      "a conclusão contradiz necessariamente a introdução"
+    ],
+    "answer": 0,
+    "explanation": "A progressão temática articula informações já dadas com novos conteúdos relevantes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “A medida foi adotada porque os indicadores apontaram risco”, a conjunção “porque” introduz:",
+    "options": [
+      "causa ou justificativa",
+      "conclusão",
+      "concessão",
+      "condição",
+      "comparação"
+    ],
+    "answer": 0,
+    "explanation": "“Porque” apresenta a razão que explica a adoção da medida.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A coerência textual depende principalmente:",
+    "options": [
+      "da compatibilidade lógica e semântica entre as ideias no contexto",
+      "do uso obrigatório de conectores em todas as frases",
+      "da repetição literal do título",
+      "da extensão uniforme dos períodos",
+      "da ausência de informação implícita"
+    ],
+    "answer": 0,
+    "explanation": "A coerência resulta da construção de sentidos compatíveis, considerando contexto, conhecimento de mundo e relações entre ideias.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “O sistema foi atualizado. Apesar disso, alguns erros persistiram”, “apesar disso” indica:",
+    "options": [
+      "concessão, introduzindo fato contrário à expectativa",
+      "causa direta da atualização",
+      "conclusão inevitável",
+      "explicação equivalente",
+      "finalidade da atualização"
+    ],
+    "answer": 0,
+    "explanation": "O conector sinaliza que a persistência dos erros ocorreu apesar da atualização.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A expressão “por outro lado” é normalmente empregada para:",
+    "options": [
+      "introduzir perspectiva contrastante ou complementar em relação à anterior",
+      "indicar exclusivamente uma causa",
+      "retomar obrigatoriamente um substantivo masculino",
+      "marcar uma ordem cronológica fixa",
+      "encerrar uma citação"
+    ],
+    "answer": 0,
+    "explanation": "A expressão organiza a argumentação ao apresentar outro aspecto ou contraponto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “Foram analisadas as solicitações. As mais urgentes receberam prioridade”, o termo “as mais urgentes”:",
+    "options": [
+      "retoma o conjunto das solicitações, selecionando parte dele",
+      "introduz assunto sem antecedente",
+      "retoma o verbo analisar",
+      "indica causa",
+      "estabelece comparação temporal"
+    ],
+    "answer": 0,
+    "explanation": "O sintagma nominal retoma as solicitações e delimita um subconjunto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Um texto apresenta informações corretas isoladamente, mas suas conclusões não decorrem das premissas. O problema é sobretudo de:",
+    "options": [
+      "coerência argumentativa",
+      "ortografia",
+      "acentuação",
+      "concordância nominal",
+      "regência verbal"
+    ],
+    "answer": 0,
+    "explanation": "A coerência exige compatibilidade entre as ideias e encadeamento lógico das conclusões.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A omissão de um termo que pode ser recuperado com clareza pelo contexto é chamada de:",
+    "options": [
+      "elipse",
+      "hipérbole",
+      "pleonasmo",
+      "catacrese",
+      "metonímia"
+    ],
+    "answer": 0,
+    "explanation": "A elipse é a omissão de elemento recuperável pelo contexto, contribuindo para a concisão.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “O setor recebeu os pedidos e os encaminhou à unidade responsável”, o pronome “os” evita:",
+    "options": [
+      "a repetição desnecessária de “os pedidos”",
+      "a relação entre sujeito e predicado",
+      "a identificação do referente",
+      "a progressão temática",
+      "a concordância verbal"
+    ],
+    "answer": 0,
+    "explanation": "O pronome oblíquo retoma “os pedidos”, mantendo a coesão sem repetição lexical.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "O uso de “além disso” em um texto indica, em regra:",
+    "options": [
+      "adição de informação",
+      "oposição",
+      "causa",
+      "condição",
+      "conclusão adversativa"
+    ],
+    "answer": 0,
+    "explanation": "“Além disso” acrescenta argumento ou informação ao que já foi apresentado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A estruturação adequada de um parágrafo argumentativo tende a apresentar:",
+    "options": [
+      "ideia central desenvolvida por justificativas, dados ou exemplos pertinentes",
+      "frases sem relação temática",
+      "conclusão antes de qualquer assunto, sem encadeamento",
+      "apenas enumeração aleatória de palavras",
+      "mudanças abruptas de referente"
+    ],
+    "answer": 0,
+    "explanation": "O parágrafo argumentativo desenvolve uma ideia central com suporte pertinente e encadeamento lógico.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “A equipe concluiu a análise. Esse resultado permitiu liberar o processo”, a expressão “esse resultado” promove:",
+    "options": [
+      "coesão referencial, retomando a conclusão da análise",
+      "progressão por introdução de assunto sem relação",
+      "ambiguidade obrigatória",
+      "ruptura da coerência",
+      "oposição entre orações"
+    ],
+    "answer": 0,
+    "explanation": "A expressão nominal resume e retoma uma informação anterior, conectando os períodos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A substituição de “os documentos” por “eles” em período posterior é um exemplo de:",
+    "options": [
+      "referenciação por pronome",
+      "elipse verbal",
+      "conector conclusivo",
+      " antonímia",
+      "paralelismo sintático"
+    ],
+    "answer": 0,
+    "explanation": "O pronome retoma um referente previamente introduzido, mecanismo de coesão referencial.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “O prazo terminou; portanto, o sistema bloqueou novos envios”, “portanto” estabelece relação de:",
+    "options": [
+      "conclusão ou consequência",
+      "concessão",
+      "alternância",
+      "comparação",
+      "finalidade"
+    ],
+    "answer": 0,
+    "explanation": "O conector apresenta o bloqueio como consequência do término do prazo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A repetição de uma palavra em um texto:",
+    "options": [
+      "pode ser recurso legítimo de coesão ou ênfase, conforme o contexto",
+      "é sempre erro gramatical",
+      "torna o texto necessariamente incoerente",
+      "deve ser eliminada em qualquer situação",
+      "substitui todos os conectores"
+    ],
+    "answer": 0,
+    "explanation": "A repetição pode assegurar clareza, continuidade temática ou ênfase; sua adequação depende do contexto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Há progressão temática quando:",
+    "options": [
+      "cada parte acrescenta informação relacionada ao tema, fazendo o texto avançar",
+      "todas as frases repetem exatamente a mesma ideia",
+      "o texto muda de assunto sem sinalização",
+      "os conectores são retirados",
+      "a conclusão contradiz necessariamente a introdução"
+    ],
+    "answer": 0,
+    "explanation": "A progressão temática articula informações já dadas com novos conteúdos relevantes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “A medida foi adotada porque os indicadores apontaram risco”, a conjunção “porque” introduz:",
+    "options": [
+      "causa ou justificativa",
+      "conclusão",
+      "concessão",
+      "condição",
+      "comparação"
+    ],
+    "answer": 0,
+    "explanation": "“Porque” apresenta a razão que explica a adoção da medida.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A coerência textual depende principalmente:",
+    "options": [
+      "da compatibilidade lógica e semântica entre as ideias no contexto",
+      "do uso obrigatório de conectores em todas as frases",
+      "da repetição literal do título",
+      "da extensão uniforme dos períodos",
+      "da ausência de informação implícita"
+    ],
+    "answer": 0,
+    "explanation": "A coerência resulta da construção de sentidos compatíveis, considerando contexto, conhecimento de mundo e relações entre ideias.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “O sistema foi atualizado. Apesar disso, alguns erros persistiram”, “apesar disso” indica:",
+    "options": [
+      "concessão, introduzindo fato contrário à expectativa",
+      "causa direta da atualização",
+      "conclusão inevitável",
+      "explicação equivalente",
+      "finalidade da atualização"
+    ],
+    "answer": 0,
+    "explanation": "O conector sinaliza que a persistência dos erros ocorreu apesar da atualização.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A expressão “por outro lado” é normalmente empregada para:",
+    "options": [
+      "introduzir perspectiva contrastante ou complementar em relação à anterior",
+      "indicar exclusivamente uma causa",
+      "retomar obrigatoriamente um substantivo masculino",
+      "marcar uma ordem cronológica fixa",
+      "encerrar uma citação"
+    ],
+    "answer": 0,
+    "explanation": "A expressão organiza a argumentação ao apresentar outro aspecto ou contraponto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “Foram analisadas as solicitações. As mais urgentes receberam prioridade”, o termo “as mais urgentes”:",
+    "options": [
+      "retoma o conjunto das solicitações, selecionando parte dele",
+      "introduz assunto sem antecedente",
+      "retoma o verbo analisar",
+      "indica causa",
+      "estabelece comparação temporal"
+    ],
+    "answer": 0,
+    "explanation": "O sintagma nominal retoma as solicitações e delimita um subconjunto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Um texto apresenta informações corretas isoladamente, mas suas conclusões não decorrem das premissas. O problema é sobretudo de:",
+    "options": [
+      "coerência argumentativa",
+      "ortografia",
+      "acentuação",
+      "concordância nominal",
+      "regência verbal"
+    ],
+    "answer": 0,
+    "explanation": "A coerência exige compatibilidade entre as ideias e encadeamento lógico das conclusões.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A omissão de um termo que pode ser recuperado com clareza pelo contexto é chamada de:",
+    "options": [
+      "elipse",
+      "hipérbole",
+      "pleonasmo",
+      "catacrese",
+      "metonímia"
+    ],
+    "answer": 0,
+    "explanation": "A elipse é a omissão de elemento recuperável pelo contexto, contribuindo para a concisão.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "Em “O setor recebeu os pedidos e os encaminhou à unidade responsável”, o pronome “os” evita:",
+    "options": [
+      "a repetição desnecessária de “os pedidos”",
+      "a relação entre sujeito e predicado",
+      "a identificação do referente",
+      "a progressão temática",
+      "a concordância verbal"
+    ],
+    "answer": 0,
+    "explanation": "O pronome oblíquo retoma “os pedidos”, mantendo a coesão sem repetição lexical.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "O uso de “além disso” em um texto indica, em regra:",
+    "options": [
+      "adição de informação",
+      "oposição",
+      "causa",
+      "condição",
+      "conclusão adversativa"
+    ],
+    "answer": 0,
+    "explanation": "“Além disso” acrescenta argumento ou informação ao que já foi apresentado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-portugues-estrutura-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Organização e estruturação do texto",
+    "statement": "A estruturação adequada de um parágrafo argumentativo tende a apresentar:",
+    "options": [
+      "ideia central desenvolvida por justificativas, dados ou exemplos pertinentes",
+      "frases sem relação temática",
+      "conclusão antes de qualquer assunto, sem encadeamento",
+      "apenas enumeração aleatória de palavras",
+      "mudanças abruptas de referente"
+    ],
+    "answer": 0,
+    "explanation": "O parágrafo argumentativo desenvolve uma ideia central com suporte pertinente e encadeamento lógico.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
   }
 ]
