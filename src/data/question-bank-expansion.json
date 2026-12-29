@@ -14788,5 +14788,515 @@
     "answer": 1,
     "explanation": "O art. 103-B atribui ao CNJ o controle da atuação administrativa e financeira do Judiciário e dos deveres funcionais dos juízes. Não é órgão jurisdicional recursal.",
     "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-ir-auditor-01",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "Segundo o art. 43 do CTN, o fato gerador do imposto sobre a renda é:",
+    "options": [
+      "a mera expectativa de recebimento de qualquer vantagem patrimonial.",
+      "a transferência de qualquer bem, ainda que sem acréscimo patrimonial.",
+      "a emissão de documento fiscal, independentemente de renda ou proventos.",
+      "a aquisição da disponibilidade econômica ou jurídica de renda ou de proventos de qualquer natureza.",
+      "o pagamento de qualquer obrigação pelo contribuinte."
+    ],
+    "answer": 3,
+    "explanation": "O art. 43 do CTN vincula o fato gerador à aquisição da disponibilidade econômica ou jurídica de renda, entendida como produto do capital, do trabalho ou da combinação de ambos, e de proventos que representem acréscimos patrimoniais.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-02",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "Para fins do CTN, renda corresponde ao produto:",
+    "options": [
+      "do capital, do trabalho ou da combinação de ambos.",
+      "exclusivamente do trabalho assalariado.",
+      "exclusivamente da alienação de bens imóveis.",
+      "de qualquer entrada financeira, ainda que não represente acréscimo patrimonial.",
+      "somente de aplicações financeiras."
+    ],
+    "answer": 0,
+    "explanation": "O parágrafo 1º do art. 43 define renda como produto do capital, do trabalho ou da combinação de ambos. A definição não se limita a salários nem a rendimentos financeiros.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-03",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A expressão “proventos de qualquer natureza”, no art. 43 do CTN, alcança:",
+    "options": [
+      "somente heranças e doações, sem exceção.",
+      "toda entrada de dinheiro, ainda que corresponda a mera restituição de patrimônio.",
+      "os acréscimos patrimoniais não compreendidos no conceito estrito de renda, observada a legislação aplicável.",
+      "apenas valores pagos por empregadores.",
+      "somente rendimentos decorrentes de atividade empresarial."
+    ],
+    "answer": 2,
+    "explanation": "O CTN inclui como proventos os acréscimos patrimoniais que não se enquadram como produto do capital, do trabalho ou de sua combinação. Nem toda entrada financeira é acréscimo patrimonial.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-04",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A competência para instituir imposto sobre a renda e proventos de qualquer natureza pertence:",
+    "options": [
+      "aos Estados e ao Distrito Federal, concorrentemente.",
+      "aos Municípios, em razão do domicílio do contribuinte.",
+      "à União e aos Estados, por competência comum.",
+      "ao Distrito Federal, com exclusividade.",
+      "à União."
+    ],
+    "answer": 4,
+    "explanation": "O art. 153, III, da Constituição atribui à União a competência para instituir imposto sobre renda e proventos de qualquer natureza.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-05",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A Constituição determina que o imposto sobre a renda seja informado pelos critérios de:",
+    "options": [
+      "seletividade, essencialidade e não cumulatividade.",
+      "generalidade, universalidade e progressividade, na forma da lei.",
+      "uniformidade geográfica, anterioridade nonagesimal e neutralidade.",
+      "capacidade contributiva, exclusividade e cumulatividade obrigatória.",
+      "seletividade, progressividade e não cumulatividade, sem previsão legal."
+    ],
+    "answer": 1,
+    "explanation": "O art. 153, § 2º, I, da Constituição prevê que o imposto sobre a renda será informado pelos critérios da generalidade, universalidade e progressividade, na forma da lei.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-06",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "De acordo com o art. 44 do CTN, a base de cálculo do imposto sobre a renda é:",
+    "options": [
+      "o valor bruto de todas as entradas financeiras do período.",
+      "o patrimônio total existente no primeiro dia do exercício.",
+      "o valor das despesas pessoais do contribuinte.",
+      "o montante, real, arbitrado ou presumido, da renda ou dos proventos tributáveis.",
+      "o montante de tributos pagos no exercício anterior."
+    ],
+    "answer": 3,
+    "explanation": "O art. 44 do CTN estabelece como base de cálculo o montante real, arbitrado ou presumido da renda ou dos proventos tributáveis.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-07",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "No imposto sobre a renda, a disponibilidade jurídica ocorre quando:",
+    "options": [
+      "o contribuinte adquire o direito ao rendimento, ainda que o valor não tenha sido efetivamente recebido.",
+      "o rendimento é apenas cogitado, sem direito constituído.",
+      "há simples expectativa de contratação futura.",
+      "o contribuinte decide voluntariamente não receber valor que ainda não lhe é devido.",
+      "o patrimônio sofre redução sem relação com rendimento."
+    ],
+    "answer": 0,
+    "explanation": "A disponibilidade jurídica está relacionada à aquisição do direito ao rendimento. Ela não se confunde com mera expectativa, e pode existir antes do recebimento material.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-08",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A retenção do imposto sobre a renda na fonte, quando legalmente prevista como antecipação, significa que:",
+    "options": [
+      "a retenção sempre extingue definitivamente qualquer obrigação tributária do beneficiário.",
+      "o responsável pela retenção passa a ser o titular da renda.",
+      "o valor retido será considerado na apuração ou no ajuste do imposto devido, conforme as regras aplicáveis.",
+      "o rendimento deixa automaticamente de integrar a base tributável.",
+      "a retenção transforma o imposto federal em tributo estadual."
+    ],
+    "answer": 2,
+    "explanation": "Em diversas hipóteses, a retenção na fonte funciona como antecipação do imposto, a ser considerada na apuração ou no ajuste. Seus efeitos dependem da disciplina legal específica.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-09",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A adoção de bases real, presumida ou arbitrada no IRPJ representa:",
+    "options": [
+      "modalidades de competência tributária atribuídas a entes distintos.",
+      "espécies autônomas de impostos sobre o patrimônio.",
+      "regimes aplicáveis exclusivamente às pessoas físicas.",
+      "opções que dispensam o cumprimento das obrigações acessórias.",
+      "formas legalmente previstas de determinação da base tributável da pessoa jurídica."
+    ],
+    "answer": 4,
+    "explanation": "As bases real, presumida e arbitrada são formas de determinação da base de cálculo do IRPJ, conforme os requisitos e hipóteses estabelecidos na legislação.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-10",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A aplicação do critério da universalidade ao imposto sobre a renda relaciona-se:",
+    "options": [
+      "à tributação exclusiva de rendimentos produzidos no território nacional, em qualquer situação.",
+      "à consideração dos rendimentos do contribuinte segundo o conjunto e as regras legais aplicáveis, sem discriminação arbitrária de sua origem.",
+      "à incidência apenas sobre rendimentos do trabalho.",
+      "à exclusão de rendimentos financeiros da tributação.",
+      "à cobrança de alíquota idêntica e fixa para todos os contribuintes."
+    ],
+    "answer": 1,
+    "explanation": "A universalidade orienta a consideração ampla dos rendimentos tributáveis, observados os critérios legais. Não significa alíquota única nem se limita a uma fonte específica de renda.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-11",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A generalidade, como critério constitucional do imposto sobre a renda, indica:",
+    "options": [
+      "a aplicação de uma única alíquota para todos os rendimentos.",
+      "a tributação exclusiva de pessoas jurídicas.",
+      "a incidência somente sobre rendimentos de capital.",
+      "a abrangência subjetiva ampla da tributação, observadas as hipóteses legais de incidência e isenção.",
+      "a vedação absoluta de tratamentos diferenciados previstos em lei."
+    ],
+    "answer": 3,
+    "explanation": "A generalidade está ligada à abrangência dos contribuintes e rendimentos alcançados pela tributação, respeitadas as regras legais e constitucionais.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-12",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A progressividade do imposto sobre a renda está associada:",
+    "options": [
+      "à elevação das alíquotas conforme aumenta a base tributável, segundo a tabela e os critérios legais.",
+      "à redução das alíquotas à medida que cresce a renda tributável.",
+      "à aplicação obrigatória de uma alíquota fixa para todas as faixas.",
+      "à tributação apenas de rendimentos extraordinários.",
+      "à variação das alíquotas conforme o Estado de domicílio."
+    ],
+    "answer": 0,
+    "explanation": "A progressividade concretiza a graduação da tributação conforme a capacidade econômica, com alíquotas crescentes segundo faixas e critérios definidos em lei.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-13",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "O contribuinte do imposto sobre a renda, conforme o art. 45 do CTN, é:",
+    "options": [
+      "sempre a fonte pagadora, ainda que não seja titular da renda.",
+      "exclusivamente o empregador do beneficiário.",
+      "o titular da disponibilidade a que se refere o art. 43, sem prejuízo das hipóteses legais de atribuição da responsabilidade.",
+      "o ente federativo em que ocorreu o pagamento.",
+      "qualquer pessoa que tenha contato com o dinheiro."
+    ],
+    "answer": 2,
+    "explanation": "O art. 45 do CTN identifica como contribuinte o titular da disponibilidade econômica ou jurídica. A lei pode atribuir à fonte pagadora responsabilidade pela retenção e recolhimento.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-14",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A incidência do imposto sobre a renda pressupõe, em regra, que o ingresso represente:",
+    "options": [
+      "qualquer movimentação bancária, independentemente de sua natureza.",
+      "qualquer transferência entre contas do mesmo titular.",
+      "somente recebimento em moeda corrente.",
+      "aumento do patrimônio líquido em qualquer circunstância, mesmo se expressamente não tributável.",
+      "renda ou acréscimo patrimonial tributável, e não simples trânsito ou recomposição de valores."
+    ],
+    "answer": 4,
+    "explanation": "O conceito constitucional e legal de renda exige conteúdo econômico tributável. Movimentações que apenas transferem ou recompõem valores não se tornam renda automaticamente.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-auditor-15",
+    "role": "auditor",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "Uma pessoa recebe valor que apenas restitui quantia anteriormente desembolsada, sem acréscimo patrimonial. A análise correta é:",
+    "options": [
+      "considerar o valor sempre tributável porque houve crédito em conta.",
+      "verificar a natureza jurídica do recebimento, pois a mera entrada financeira não caracteriza automaticamente renda tributável.",
+      "tributar necessariamente como rendimento do trabalho.",
+      "presumir acréscimo patrimonial em toda restituição.",
+      "desconsiderar a origem do valor e aplicar alíquota máxima."
+    ],
+    "answer": 1,
+    "explanation": "O fato gerador não é qualquer entrada financeira. É necessário examinar se houve disponibilidade de renda ou provento que represente acréscimo patrimonial, conforme a legislação aplicável.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-01",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "O art. 43 do CTN vincula o fato gerador do imposto sobre a renda à aquisição:",
+    "options": [
+      "da mera expectativa de ganho futuro.",
+      "de qualquer movimentação financeira, mesmo sem acréscimo patrimonial.",
+      "da transferência de patrimônio entre contas do mesmo titular.",
+      "da disponibilidade econômica ou jurídica de renda ou de proventos de qualquer natureza.",
+      "do simples registro contábil de uma estimativa sem direito adquirido."
+    ],
+    "answer": 3,
+    "explanation": "O art. 43 do CTN exige aquisição da disponibilidade econômica ou jurídica. A mera expectativa ou movimentação financeira sem acréscimo patrimonial não basta.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-02",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "Na definição do CTN, renda é o produto:",
+    "options": [
+      "do capital, do trabalho ou da combinação de ambos.",
+      "somente do trabalho com vínculo empregatício.",
+      "exclusivamente do capital aplicado no mercado financeiro.",
+      "de qualquer ingresso de caixa, mesmo sem acréscimo patrimonial.",
+      "apenas da atividade empresarial."
+    ],
+    "answer": 0,
+    "explanation": "O art. 43, I, do CTN define renda como produto do capital, do trabalho ou da combinação de ambos.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-03",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "Os proventos de qualquer natureza são compreendidos pelo CTN como:",
+    "options": [
+      "qualquer valor que transite pela conta bancária do contribuinte.",
+      "somente valores recebidos por aposentados.",
+      "acréscimos patrimoniais que não se enquadram no conceito de renda como produto do capital ou do trabalho.",
+      "exclusivamente ganhos decorrentes de aplicações financeiras.",
+      "valores que não alteram a situação patrimonial."
+    ],
+    "answer": 2,
+    "explanation": "O art. 43, II, do CTN abrange os acréscimos patrimoniais não compreendidos no conceito de renda do inciso I.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-04",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A Constituição Federal atribui a competência para instituir o imposto sobre a renda:",
+    "options": [
+      "aos Estados, conforme competência residual.",
+      "aos Municípios, conforme o domicílio fiscal.",
+      "à União e aos Municípios, em competência compartilhada.",
+      "ao Distrito Federal, em competência exclusiva.",
+      "à União, conforme o art. 153, III."
+    ],
+    "answer": 4,
+    "explanation": "O art. 153, III, da Constituição Federal estabelece a competência da União para instituir o imposto sobre renda e proventos de qualquer natureza.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-05",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "Segundo a Constituição, o imposto sobre a renda deve observar os critérios de:",
+    "options": [
+      "seletividade, não cumulatividade e essencialidade.",
+      "generalidade, universalidade e progressividade, na forma da lei.",
+      "uniformidade, cumulatividade e proporcionalidade fixa.",
+      "anterioridade nonagesimal, seletividade e neutralidade.",
+      "progressividade, territorialidade e não cumulatividade."
+    ],
+    "answer": 1,
+    "explanation": "O art. 153, § 2º, I, prevê expressamente generalidade, universalidade e progressividade como critérios informadores do imposto sobre a renda.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-06",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A base de cálculo do imposto sobre a renda, nos termos do CTN, corresponde:",
+    "options": [
+      "ao total de depósitos bancários do contribuinte, sem análise de origem.",
+      "ao patrimônio bruto apurado no início do exercício.",
+      "ao total de despesas dedutíveis declaradas.",
+      "ao montante real, arbitrado ou presumido da renda ou dos proventos tributáveis.",
+      "ao valor de todos os bens adquiridos no período."
+    ],
+    "answer": 3,
+    "explanation": "O art. 44 do CTN prevê o montante real, arbitrado ou presumido da renda ou dos proventos tributáveis como base de cálculo.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-07",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A disponibilidade econômica de renda se relaciona, em linhas gerais:",
+    "options": [
+      "à efetiva disponibilidade do rendimento em termos econômicos pelo titular.",
+      "à mera expectativa de obter um rendimento no futuro.",
+      "à existência de uma proposta de pagamento ainda não aceita.",
+      "à simples previsão orçamentária de receita.",
+      "à emissão de documento sem qualquer conteúdo econômico."
+    ],
+    "answer": 0,
+    "explanation": "A disponibilidade econômica envolve a possibilidade efetiva de fruição econômica do rendimento. A expectativa ou previsão, isoladamente, não configura aquisição da disponibilidade.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-08",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "Quando a legislação prevê retenção do imposto sobre a renda na fonte como antecipação, o valor retido:",
+    "options": [
+      "é sempre definitivo e impede qualquer ajuste posterior.",
+      "converte o rendimento em receita não tributável.",
+      "deve ser considerado na apuração ou ajuste do imposto, de acordo com as regras legais.",
+      "passa a ser tributo devido ao Estado onde está a fonte pagadora.",
+      "dispensa o beneficiário de todas as obrigações fiscais."
+    ],
+    "answer": 2,
+    "explanation": "A retenção pode funcionar como antecipação e ser compensada na apuração ou ajuste, conforme a hipótese legal. Não é correto tratá-la sempre como tributação definitiva.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-09",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "No IRPJ, lucro real, lucro presumido e lucro arbitrado são:",
+    "options": [
+      "três impostos diferentes, instituídos por entes federativos distintos.",
+      "regimes de apuração exclusivos das pessoas físicas.",
+      "modalidades de contribuição social sobre o faturamento.",
+      "formas de recolhimento que dispensam escrituração.",
+      "métodos legalmente previstos para determinar a base de cálculo do imposto."
+    ],
+    "answer": 4,
+    "explanation": "Os três métodos são formas de determinação da base de cálculo do IRPJ, com pressupostos e regras próprios na legislação tributária.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-10",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "A progressividade do imposto sobre a renda busca:",
+    "options": [
+      "estabelecer alíquota única para todos os contribuintes.",
+      "graduar a tributação por faixas, com alíquotas crescentes conforme a base tributável, segundo a lei.",
+      "reduzir a alíquota à medida que aumenta a renda tributável.",
+      "variar a alíquota conforme o município de residência.",
+      "tributar apenas rendimentos recebidos no exterior."
+    ],
+    "answer": 1,
+    "explanation": "A progressividade se expressa na aplicação de alíquotas crescentes sobre faixas da base tributável, conforme a tabela e os critérios legais.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-11",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "O critério da generalidade no imposto sobre a renda está ligado:",
+    "options": [
+      "à obrigatoriedade de uma única alíquota para todas as faixas.",
+      "à incidência apenas sobre pessoas jurídicas.",
+      "à exclusão de rendimentos do trabalho da base tributável.",
+      "à abrangência ampla dos sujeitos e rendimentos alcançados, respeitadas as previsões legais.",
+      "à tributação diferenciada conforme o município."
+    ],
+    "answer": 3,
+    "explanation": "A generalidade relaciona-se à abrangência da tributação, sem impedir isenções ou tratamentos específicos previstos no ordenamento.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-12",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "O critério da universalidade está associado:",
+    "options": [
+      "à consideração ampla dos rendimentos tributáveis do contribuinte, observadas as regras legais.",
+      "à incidência exclusiva sobre rendimentos pagos no Brasil, em qualquer hipótese.",
+      "à tributação apenas de rendimentos do capital.",
+      "à adoção de alíquota idêntica para todas as categorias de renda.",
+      "à exclusão de rendimentos sujeitos à retenção na fonte."
+    ],
+    "answer": 0,
+    "explanation": "A universalidade orienta a consideração ampla dos rendimentos tributáveis, sem se confundir com alíquota única ou com uma regra territorial absoluta.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-13",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "Conforme o art. 45 do CTN, é contribuinte do imposto sobre a renda:",
+    "options": [
+      "sempre a pessoa responsável por efetuar o pagamento.",
+      "o banco em que o rendimento foi depositado.",
+      "o titular da disponibilidade econômica ou jurídica da renda ou dos proventos.",
+      "o ente público que fiscaliza o tributo.",
+      "qualquer terceiro que tenha intermediado a operação."
+    ],
+    "answer": 2,
+    "explanation": "O art. 45 do CTN aponta como contribuinte o titular da disponibilidade. A fonte pagadora pode ser responsável tributária nas hipóteses previstas em lei.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-14",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "Um crédito bancário decorre apenas da transferência entre duas contas da mesma titularidade. Para caracterizar renda tributável:",
+    "options": [
+      "basta a existência do crédito na conta para ocorrer o fato gerador.",
+      "presume-se sempre renda, independentemente da origem.",
+      "a tributação é determinada pelo banco depositário.",
+      "o valor deve ser tributado como rendimento do trabalho.",
+      "é necessário examinar a natureza do ingresso e verificar se houve acréscimo patrimonial tributável."
+    ],
+    "answer": 4,
+    "explanation": "O simples trânsito de recursos não equivale automaticamente à aquisição de renda. É necessário identificar disponibilidade de renda ou provento tributável.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
+  },
+  {
+    "id": "exp-ir-analista-15",
+    "role": "analista",
+    "subject": "legislacao-tributaria",
+    "topic": "Imposto sobre a Renda e Proventos de Qualquer Natureza",
+    "statement": "O recebimento de uma quantia que apenas recompõe gasto anterior, sem acréscimo patrimonial, deve ser analisado considerando:",
+    "options": [
+      "somente a data em que o valor entrou na conta.",
+      "a natureza e a causa jurídica do pagamento, pois nem toda entrada financeira constitui renda.",
+      "a aplicação automática da alíquota máxima do imposto.",
+      "a presunção absoluta de renda tributável.",
+      "exclusivamente o valor nominal, sem investigar sua origem."
+    ],
+    "answer": 1,
+    "explanation": "O conceito de renda exige análise da natureza do ingresso e de eventual acréscimo patrimonial. A entrada de dinheiro, isoladamente, não resolve a incidência.",
+    "origin": "Questão autoral · Legislação Tributária · Imposto sobre a Renda"
   }
 ]
