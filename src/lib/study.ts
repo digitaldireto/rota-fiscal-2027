@@ -146,12 +146,12 @@ export function createPlan(role: Role, hours: number, days: number, weeks: numbe
   }));
   const totalWeight = weighted.reduce((sum, item) => sum + item.weight, 0);
   function nextWeightedSubject() {
-    let selected = weighted[0];
+    if (weighted.length === 0) throw new Error("Nenhuma disciplina encontrada para o cargo.");
+    let selected = weighted[0]!;
     for (const item of weighted) {
       item.current += item.weight;
-      if (!selected || item.current > selected.current) selected = item;
+      if (item.current > selected.current) selected = item;
     }
-    if (!selected) return list[0];
     selected.current -= totalWeight;
     return selected.subject;
   }
