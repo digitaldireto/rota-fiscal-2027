@@ -1528,5 +1528,1025 @@
     "answer": 0,
     "explanation": "O parágrafo argumentativo desenvolve uma ideia central com suporte pertinente e encadeamento lógico.",
     "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "No contexto “A decisão foi fundamental para o desfecho”, a palavra “fundamental” pode ser substituída, sem alteração relevante de sentido, por:",
+    "options": [
+      "essencial",
+      "eventual",
+      "superficial",
+      "dispensável",
+      "contraditória"
+    ],
+    "answer": 0,
+    "explanation": "“Essencial” preserva a ideia de algo indispensável ou de grande importância.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “O relatório é claro, mas não é simples”, o conectivo “mas” contribui para:",
+    "options": [
+      "contrapor duas características atribuídas ao relatório",
+      "apresentar uma causa",
+      "indicar finalidade",
+      "marcar uma conclusão",
+      "estabelecer condição"
+    ],
+    "answer": 0,
+    "explanation": "A conjunção adversativa contrapõe clareza e simplicidade, que não são tratadas como equivalentes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "A palavra “banco”, em “instituição financeira” e “assento”, exemplifica:",
+    "options": [
+      "polissemia",
+      "sinonímia perfeita",
+      "antonímia",
+      "hiperonímia obrigatória",
+      "paronímia"
+    ],
+    "answer": 0,
+    "explanation": "Uma mesma forma lexical pode apresentar sentidos diferentes conforme o contexto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “A proposta foi recebida com frieza”, a palavra “frieza” foi empregada em sentido:",
+    "options": [
+      "figurado, indicando falta de entusiasmo ou acolhimento",
+      "literal, indicando baixa temperatura",
+      "técnico, indicando estado físico da matéria",
+      "numérico, indicando medida",
+      "jurídico, indicando nulidade"
+    ],
+    "answer": 0,
+    "explanation": "O contexto indica uma reação pouco entusiasmada, não temperatura.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “O servidor apresentou uma solução viável”, “viável” significa:",
+    "options": [
+      "possível de executar",
+      "impossível de compreender",
+      "contrária à lei em qualquer hipótese",
+      "provisória por definição",
+      "sem qualquer utilidade"
+    ],
+    "answer": 0,
+    "explanation": "Viável é aquilo que pode ser realizado ou implementado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Assinale o par de palavras que estabelece relação de antonímia no contexto:",
+    "options": [
+      "provisório / permanente",
+      "rápido / veloz",
+      "claro / nítido",
+      "iniciar / começar",
+      "amplo / abrangente"
+    ],
+    "answer": 0,
+    "explanation": "“Provisório” e “permanente” expressam sentidos opostos quanto à duração.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “A fiscalização identificou uma irregularidade”, o termo “identificou” pode ser substituído por:",
+    "options": [
+      "detectou",
+      "ocultou",
+      "provocou",
+      "ignorou",
+      "eliminou"
+    ],
+    "answer": 0,
+    "explanation": "No contexto, identificar equivale a reconhecer ou detectar algo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "A expressão “ainda que” introduz, em regra, ideia de:",
+    "options": [
+      "concessão",
+      "causa",
+      "conclusão",
+      "finalidade",
+      "explicação"
+    ],
+    "answer": 0,
+    "explanation": "“Ainda que” equivale a “embora”, introduzindo uma circunstância concessiva.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “O argumento é consistente”, “consistente” significa:",
+    "options": [
+      "bem fundamentado ou sólido",
+      "incoerente",
+      "irrelevante",
+      "temporário",
+      "incompleto por definição"
+    ],
+    "answer": 0,
+    "explanation": "No contexto argumentativo, consistente qualifica aquilo que tem fundamento e solidez.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "A frase “O prazo foi enxugado” emprega “enxugado” com sentido de:",
+    "options": [
+      "reduzido",
+      "molhado",
+      "anulado integralmente",
+      "transferido",
+      "duplicado"
+    ],
+    "answer": 0,
+    "explanation": "No uso figurado, “enxugar” pode significar reduzir ou tornar mais conciso.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “O resultado foi expressivo”, o adjetivo “expressivo” indica:",
+    "options": [
+      "relevante ou significativo",
+      "silencioso",
+      "inexistente",
+      "aleatório",
+      "incompreensível"
+    ],
+    "answer": 0,
+    "explanation": "O adjetivo destaca a importância ou magnitude do resultado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "O sentido de uma palavra em um texto deve ser determinado:",
+    "options": [
+      "pelo contexto em que ela ocorre",
+      "exclusivamente pela primeira acepção do dicionário",
+      "pela quantidade de sílabas",
+      "pela classe gramatical isoladamente",
+      "pela posição do título"
+    ],
+    "answer": 0,
+    "explanation": "A interpretação lexical considera relações sintáticas, semânticas e situacionais do enunciado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “A equipe agiu com prudência”, “prudência” se opõe mais diretamente a:",
+    "options": [
+      "imprudência",
+      "cautela",
+      "precaução",
+      "ponderação",
+      "moderação"
+    ],
+    "answer": 0,
+    "explanation": "Imprudência expressa ausência de cautela, sendo antônimo contextual de prudência.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "A expressão “em caráter excepcional” indica que a medida ocorre:",
+    "options": [
+      "fora da regra comum, em situação especial",
+      "de modo permanente e ordinário",
+      "sem qualquer justificativa possível",
+      "por repetição diária obrigatória",
+      "com efeito retroativo necessário"
+    ],
+    "answer": 0,
+    "explanation": "Excepcional qualifica aquilo que foge ao padrão ou à regra geral.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “A medida mitigou os efeitos da falha”, o verbo “mitigar” significa:",
+    "options": [
+      "atenuar ou reduzir",
+      "ampliar",
+      "ocultar definitivamente",
+      "reproduzir",
+      "causar"
+    ],
+    "answer": 0,
+    "explanation": "Mitigar é tornar menos intenso ou grave.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "No contexto “A decisão foi fundamental para o desfecho”, a palavra “fundamental” pode ser substituída, sem alteração relevante de sentido, por:",
+    "options": [
+      "essencial",
+      "eventual",
+      "superficial",
+      "dispensável",
+      "contraditória"
+    ],
+    "answer": 0,
+    "explanation": "“Essencial” preserva a ideia de algo indispensável ou de grande importância.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “O relatório é claro, mas não é simples”, o conectivo “mas” contribui para:",
+    "options": [
+      "contrapor duas características atribuídas ao relatório",
+      "apresentar uma causa",
+      "indicar finalidade",
+      "marcar uma conclusão",
+      "estabelecer condição"
+    ],
+    "answer": 0,
+    "explanation": "A conjunção adversativa contrapõe clareza e simplicidade, que não são tratadas como equivalentes.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "A palavra “banco”, em “instituição financeira” e “assento”, exemplifica:",
+    "options": [
+      "polissemia",
+      "sinonímia perfeita",
+      "antonímia",
+      "hiperonímia obrigatória",
+      "paronímia"
+    ],
+    "answer": 0,
+    "explanation": "Uma mesma forma lexical pode apresentar sentidos diferentes conforme o contexto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “A proposta foi recebida com frieza”, a palavra “frieza” foi empregada em sentido:",
+    "options": [
+      "figurado, indicando falta de entusiasmo ou acolhimento",
+      "literal, indicando baixa temperatura",
+      "técnico, indicando estado físico da matéria",
+      "numérico, indicando medida",
+      "jurídico, indicando nulidade"
+    ],
+    "answer": 0,
+    "explanation": "O contexto indica uma reação pouco entusiasmada, não temperatura.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “O servidor apresentou uma solução viável”, “viável” significa:",
+    "options": [
+      "possível de executar",
+      "impossível de compreender",
+      "contrária à lei em qualquer hipótese",
+      "provisória por definição",
+      "sem qualquer utilidade"
+    ],
+    "answer": 0,
+    "explanation": "Viável é aquilo que pode ser realizado ou implementado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Assinale o par de palavras que estabelece relação de antonímia no contexto:",
+    "options": [
+      "provisório / permanente",
+      "rápido / veloz",
+      "claro / nítido",
+      "iniciar / começar",
+      "amplo / abrangente"
+    ],
+    "answer": 0,
+    "explanation": "“Provisório” e “permanente” expressam sentidos opostos quanto à duração.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “A fiscalização identificou uma irregularidade”, o termo “identificou” pode ser substituído por:",
+    "options": [
+      "detectou",
+      "ocultou",
+      "provocou",
+      "ignorou",
+      "eliminou"
+    ],
+    "answer": 0,
+    "explanation": "No contexto, identificar equivale a reconhecer ou detectar algo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "A expressão “ainda que” introduz, em regra, ideia de:",
+    "options": [
+      "concessão",
+      "causa",
+      "conclusão",
+      "finalidade",
+      "explicação"
+    ],
+    "answer": 0,
+    "explanation": "“Ainda que” equivale a “embora”, introduzindo uma circunstância concessiva.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “O argumento é consistente”, “consistente” significa:",
+    "options": [
+      "bem fundamentado ou sólido",
+      "incoerente",
+      "irrelevante",
+      "temporário",
+      "incompleto por definição"
+    ],
+    "answer": 0,
+    "explanation": "No contexto argumentativo, consistente qualifica aquilo que tem fundamento e solidez.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "A frase “O prazo foi enxugado” emprega “enxugado” com sentido de:",
+    "options": [
+      "reduzido",
+      "molhado",
+      "anulado integralmente",
+      "transferido",
+      "duplicado"
+    ],
+    "answer": 0,
+    "explanation": "No uso figurado, “enxugar” pode significar reduzir ou tornar mais conciso.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “O resultado foi expressivo”, o adjetivo “expressivo” indica:",
+    "options": [
+      "relevante ou significativo",
+      "silencioso",
+      "inexistente",
+      "aleatório",
+      "incompreensível"
+    ],
+    "answer": 0,
+    "explanation": "O adjetivo destaca a importância ou magnitude do resultado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "O sentido de uma palavra em um texto deve ser determinado:",
+    "options": [
+      "pelo contexto em que ela ocorre",
+      "exclusivamente pela primeira acepção do dicionário",
+      "pela quantidade de sílabas",
+      "pela classe gramatical isoladamente",
+      "pela posição do título"
+    ],
+    "answer": 0,
+    "explanation": "A interpretação lexical considera relações sintáticas, semânticas e situacionais do enunciado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “A equipe agiu com prudência”, “prudência” se opõe mais diretamente a:",
+    "options": [
+      "imprudência",
+      "cautela",
+      "precaução",
+      "ponderação",
+      "moderação"
+    ],
+    "answer": 0,
+    "explanation": "Imprudência expressa ausência de cautela, sendo antônimo contextual de prudência.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "A expressão “em caráter excepcional” indica que a medida ocorre:",
+    "options": [
+      "fora da regra comum, em situação especial",
+      "de modo permanente e ordinário",
+      "sem qualquer justificativa possível",
+      "por repetição diária obrigatória",
+      "com efeito retroativo necessário"
+    ],
+    "answer": 0,
+    "explanation": "Excepcional qualifica aquilo que foge ao padrão ou à regra geral.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-semantica-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Semântica",
+    "statement": "Em “A medida mitigou os efeitos da falha”, o verbo “mitigar” significa:",
+    "options": [
+      "atenuar ou reduzir",
+      "ampliar",
+      "ocultar definitivamente",
+      "reproduzir",
+      "causar"
+    ],
+    "answer": 0,
+    "explanation": "Mitigar é tornar menos intenso ou grave.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na frase “Os relatórios chegaram ontem”, a palavra “relatórios” é:",
+    "options": [
+      "substantivo",
+      "adjetivo",
+      "advérbio",
+      "preposição",
+      "conjunção"
+    ],
+    "answer": 0,
+    "explanation": "“Relatórios” nomeia seres ou documentos, funcionando como substantivo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “A análise cuidadosa evitou erros”, a palavra “cuidadosa” caracteriza o substantivo “análise” e é:",
+    "options": [
+      "adjetivo",
+      "verbo",
+      "pronome",
+      "artigo",
+      "interjeição"
+    ],
+    "answer": 0,
+    "explanation": "O adjetivo atribui característica ao substantivo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na frase “Eles revisaram o processo”, “eles” é classificado como:",
+    "options": [
+      "pronome pessoal",
+      "artigo definido",
+      "preposição",
+      "advérbio",
+      "conjunção"
+    ],
+    "answer": 0,
+    "explanation": "“Eles” é pronome pessoal do caso reto, usado como sujeito.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “O servidor respondeu rapidamente”, “rapidamente” modifica o verbo e é:",
+    "options": [
+      "advérbio",
+      "substantivo",
+      "artigo",
+      "pronome demonstrativo",
+      "numeral"
+    ],
+    "answer": 0,
+    "explanation": "O advérbio modifica o verbo, indicando o modo da resposta.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na frase “A equipe analisará os dados”, a forma verbal “analisará” está no:",
+    "options": [
+      "futuro do presente do indicativo",
+      "pretérito perfeito",
+      "pretérito imperfeito",
+      "presente do subjuntivo",
+      "futuro do pretérito"
+    ],
+    "answer": 0,
+    "explanation": "A terminação e o valor temporal indicam ação projetada para o futuro.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “Se houvesse recursos, o projeto avançaria”, a forma “houvesse” expressa:",
+    "options": [
+      "hipótese no pretérito imperfeito do subjuntivo",
+      "certeza no presente do indicativo",
+      "ordem no imperativo",
+      "ação futura certa",
+      "fato concluído no pretérito perfeito"
+    ],
+    "answer": 0,
+    "explanation": "A conjunção “se” introduz hipótese, marcada pelo imperfeito do subjuntivo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "A palavra “desleal” foi formada por:",
+    "options": [
+      "prefixação",
+      "sufixação",
+      "composição por justaposição",
+      "abreviação",
+      "derivação regressiva"
+    ],
+    "answer": 0,
+    "explanation": "O prefixo “des-” acrescenta sentido de oposição ou negação à base “leal”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “infelizmente”, identificam-se:",
+    "options": [
+      "prefixo e sufixo",
+      "apenas composição",
+      "dois radicais independentes",
+      "flexão de gênero",
+      "somente desinência verbal"
+    ],
+    "answer": 0,
+    "explanation": "A palavra reúne o prefixo “in-” e o sufixo “-mente” na formação de “infelizmente”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na frase “As servidoras estavam atentas”, a palavra “atentas” apresenta flexão de:",
+    "options": [
+      "gênero e número",
+      "somente tempo",
+      "somente pessoa",
+      "modo verbal",
+      "grau verbal"
+    ],
+    "answer": 0,
+    "explanation": "O adjetivo concorda com o substantivo feminino plural.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “Muito trabalho foi realizado”, “muito” acompanha o substantivo “trabalho” e funciona como:",
+    "options": [
+      "pronome indefinido adjetivo",
+      "advérbio de modo",
+      "preposição essencial",
+      "conjunção subordinativa",
+      "interjeição"
+    ],
+    "answer": 0,
+    "explanation": "“Muito” determina a quantidade de um substantivo, funcionando como pronome indefinido.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "A forma verbal “haviam concluído”, em “Os técnicos haviam concluído a análise”, está no:",
+    "options": [
+      "pretérito mais-que-perfeito composto do indicativo",
+      "futuro do presente",
+      "presente do subjuntivo",
+      "pretérito imperfeito do subjuntivo",
+      "imperativo afirmativo"
+    ],
+    "answer": 0,
+    "explanation": "A locução com “haviam” mais particípio indica ação anterior a outra referência passada.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “Não se admite atraso”, o termo “não” é:",
+    "options": [
+      "advérbio de negação",
+      "substantivo abstrato",
+      "pronome relativo",
+      "artigo indefinido",
+      "conjunção alternativa"
+    ],
+    "answer": 0,
+    "explanation": "“Não” modifica o sentido da forma verbal, expressando negação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na expressão “este procedimento”, “este” é:",
+    "options": [
+      "pronome demonstrativo",
+      "pronome pessoal",
+      "artigo indefinido",
+      "advérbio de intensidade",
+      "conjunção integrante"
+    ],
+    "answer": 0,
+    "explanation": "O demonstrativo situa e identifica o referente no contexto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "A palavra “guarda-chuva” é formada por:",
+    "options": [
+      "composição por justaposição",
+      "derivação prefixal",
+      "derivação sufixal",
+      "derivação regressiva",
+      "abreviação"
+    ],
+    "answer": 0,
+    "explanation": "A palavra resulta da união de dois vocábulos sem perda significativa de sons.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “Quando terminarem, encaminhem o processo”, “terminarem” está no:",
+    "options": [
+      "futuro do subjuntivo",
+      "presente do indicativo",
+      "pretérito perfeito",
+      "imperativo negativo",
+      "infinitivo pessoal"
+    ],
+    "answer": 0,
+    "explanation": "A forma “terminarem”, após “quando”, expressa evento futuro condicionado à conclusão.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na frase “Os relatórios chegaram ontem”, a palavra “relatórios” é:",
+    "options": [
+      "substantivo",
+      "adjetivo",
+      "advérbio",
+      "preposição",
+      "conjunção"
+    ],
+    "answer": 0,
+    "explanation": "“Relatórios” nomeia seres ou documentos, funcionando como substantivo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “A análise cuidadosa evitou erros”, a palavra “cuidadosa” caracteriza o substantivo “análise” e é:",
+    "options": [
+      "adjetivo",
+      "verbo",
+      "pronome",
+      "artigo",
+      "interjeição"
+    ],
+    "answer": 0,
+    "explanation": "O adjetivo atribui característica ao substantivo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na frase “Eles revisaram o processo”, “eles” é classificado como:",
+    "options": [
+      "pronome pessoal",
+      "artigo definido",
+      "preposição",
+      "advérbio",
+      "conjunção"
+    ],
+    "answer": 0,
+    "explanation": "“Eles” é pronome pessoal do caso reto, usado como sujeito.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “O servidor respondeu rapidamente”, “rapidamente” modifica o verbo e é:",
+    "options": [
+      "advérbio",
+      "substantivo",
+      "artigo",
+      "pronome demonstrativo",
+      "numeral"
+    ],
+    "answer": 0,
+    "explanation": "O advérbio modifica o verbo, indicando o modo da resposta.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na frase “A equipe analisará os dados”, a forma verbal “analisará” está no:",
+    "options": [
+      "futuro do presente do indicativo",
+      "pretérito perfeito",
+      "pretérito imperfeito",
+      "presente do subjuntivo",
+      "futuro do pretérito"
+    ],
+    "answer": 0,
+    "explanation": "A terminação e o valor temporal indicam ação projetada para o futuro.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “Se houvesse recursos, o projeto avançaria”, a forma “houvesse” expressa:",
+    "options": [
+      "hipótese no pretérito imperfeito do subjuntivo",
+      "certeza no presente do indicativo",
+      "ordem no imperativo",
+      "ação futura certa",
+      "fato concluído no pretérito perfeito"
+    ],
+    "answer": 0,
+    "explanation": "A conjunção “se” introduz hipótese, marcada pelo imperfeito do subjuntivo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "A palavra “desleal” foi formada por:",
+    "options": [
+      "prefixação",
+      "sufixação",
+      "composição por justaposição",
+      "abreviação",
+      "derivação regressiva"
+    ],
+    "answer": 0,
+    "explanation": "O prefixo “des-” acrescenta sentido de oposição ou negação à base “leal”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “infelizmente”, identificam-se:",
+    "options": [
+      "prefixo e sufixo",
+      "apenas composição",
+      "dois radicais independentes",
+      "flexão de gênero",
+      "somente desinência verbal"
+    ],
+    "answer": 0,
+    "explanation": "A palavra reúne o prefixo “in-” e o sufixo “-mente” na formação de “infelizmente”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na frase “As servidoras estavam atentas”, a palavra “atentas” apresenta flexão de:",
+    "options": [
+      "gênero e número",
+      "somente tempo",
+      "somente pessoa",
+      "modo verbal",
+      "grau verbal"
+    ],
+    "answer": 0,
+    "explanation": "O adjetivo concorda com o substantivo feminino plural.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “Muito trabalho foi realizado”, “muito” acompanha o substantivo “trabalho” e funciona como:",
+    "options": [
+      "pronome indefinido adjetivo",
+      "advérbio de modo",
+      "preposição essencial",
+      "conjunção subordinativa",
+      "interjeição"
+    ],
+    "answer": 0,
+    "explanation": "“Muito” determina a quantidade de um substantivo, funcionando como pronome indefinido.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "A forma verbal “haviam concluído”, em “Os técnicos haviam concluído a análise”, está no:",
+    "options": [
+      "pretérito mais-que-perfeito composto do indicativo",
+      "futuro do presente",
+      "presente do subjuntivo",
+      "pretérito imperfeito do subjuntivo",
+      "imperativo afirmativo"
+    ],
+    "answer": 0,
+    "explanation": "A locução com “haviam” mais particípio indica ação anterior a outra referência passada.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “Não se admite atraso”, o termo “não” é:",
+    "options": [
+      "advérbio de negação",
+      "substantivo abstrato",
+      "pronome relativo",
+      "artigo indefinido",
+      "conjunção alternativa"
+    ],
+    "answer": 0,
+    "explanation": "“Não” modifica o sentido da forma verbal, expressando negação.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Na expressão “este procedimento”, “este” é:",
+    "options": [
+      "pronome demonstrativo",
+      "pronome pessoal",
+      "artigo indefinido",
+      "advérbio de intensidade",
+      "conjunção integrante"
+    ],
+    "answer": 0,
+    "explanation": "O demonstrativo situa e identifica o referente no contexto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "A palavra “guarda-chuva” é formada por:",
+    "options": [
+      "composição por justaposição",
+      "derivação prefixal",
+      "derivação sufixal",
+      "derivação regressiva",
+      "abreviação"
+    ],
+    "answer": 0,
+    "explanation": "A palavra resulta da união de dois vocábulos sem perda significativa de sons.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-morfologia-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Morfologia",
+    "statement": "Em “Quando terminarem, encaminhem o processo”, “terminarem” está no:",
+    "options": [
+      "futuro do subjuntivo",
+      "presente do indicativo",
+      "pretérito perfeito",
+      "imperativo negativo",
+      "infinitivo pessoal"
+    ],
+    "answer": 0,
+    "explanation": "A forma “terminarem”, após “quando”, expressa evento futuro condicionado à conclusão.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
   }
 ]
