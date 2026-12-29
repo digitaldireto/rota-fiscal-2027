@@ -13768,5 +13768,515 @@
     "answer": 1,
     "explanation": "O art. 5º, X, protege esses direitos e assegura indenização em caso de violação.",
     "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A organização político-administrativa da República Federativa do Brasil compreende: ",
+    "options": [
+      "União, Estados, Territórios e Municípios, todos soberanos",
+      "União, Estados, Distrito Federal e Municípios, todos autônomos, nos termos da Constituição",
+      "União e Estados, sendo os Municípios subordinados aos governos estaduais",
+      "União, Estados e Municípios, sem participação do Distrito Federal",
+      "União, Distrito Federal e Municípios, cabendo aos Estados autonomia condicionada"
+    ],
+    "answer": 1,
+    "explanation": "O art. 18 da Constituição enumera União, Estados, Distrito Federal e Municípios como entes autônomos. A soberania pertence à República Federativa do Brasil, não a cada ente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A respeito da soberania e da autonomia dos entes federativos, assinale a alternativa correta.",
+    "options": [
+      "Todos os entes federativos possuem soberania externa e interna",
+      "A União é soberana e os demais entes não possuem autonomia",
+      "A República Federativa do Brasil é soberana; os entes federativos possuem autonomia",
+      "Os Municípios possuem autonomia apenas administrativa",
+      "Os Estados podem afastar normas constitucionais federais por decisão própria"
+    ],
+    "answer": 2,
+    "explanation": "A soberania é atributo da República Federativa do Brasil. União, Estados, Distrito Federal e Municípios têm autonomia política, administrativa e financeira, dentro dos limites constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A criação, incorporação, fusão e desmembramento de Estados dependem, entre outros requisitos, de:",
+    "options": [
+      "Aprovação exclusiva das assembleias legislativas interessadas",
+      "Consulta prévia, mediante plebiscito, à população diretamente interessada e aprovação do Congresso Nacional por lei complementar",
+      "Decreto do Presidente da República, após consulta aos governadores",
+      "Referendo nacional e aprovação por lei ordinária estadual",
+      "Decisão do Supremo Tribunal Federal em controle concentrado"
+    ],
+    "answer": 1,
+    "explanation": "O art. 18, § 3º, exige consulta prévia por plebiscito à população diretamente interessada e aprovação do Congresso Nacional, por lei complementar.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A formação de novos Municípios, nos termos constitucionais, exige:",
+    "options": [
+      "Apenas lei ordinária municipal",
+      "Lei estadual, dentro do período determinado por lei complementar federal, além de estudos de viabilidade e plebiscito prévio",
+      "Autorização do Senado Federal e referendo estadual",
+      "Decreto do governador e aprovação da Câmara dos Deputados",
+      "Consulta facultativa aos moradores da sede municipal"
+    ],
+    "answer": 1,
+    "explanation": "O art. 18, § 4º, prevê lei estadual, observância do período definido por lei complementar federal, estudos de viabilidade municipal e plebiscito prévio às populações dos Municípios envolvidos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Sobre o Distrito Federal, é correto afirmar que:",
+    "options": [
+      "Pode ser dividido em Municípios por lei distrital",
+      "Reúne competências legislativas reservadas aos Estados e aos Municípios, mas não pode ser dividido em Municípios",
+      "É considerado território federal e não possui autonomia",
+      "Sua organização depende exclusivamente de lei municipal",
+      "Possui apenas competências administrativas delegadas pela União"
+    ],
+    "answer": 1,
+    "explanation": "O Distrito Federal não pode ser dividido em Municípios e acumula competências legislativas atribuídas aos Estados e aos Municípios, conforme o art. 32.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A respeito dos Territórios Federais, assinale a alternativa correta.",
+    "options": [
+      "São entes federativos autônomos, com representação no Senado",
+      "Integram os Estados em que se situam",
+      "Integram a União e sua criação, transformação em Estado ou reintegração ao Estado de origem depende de lei complementar",
+      "Possuem soberania e Constituição própria",
+      "São equivalentes aos Municípios para todos os efeitos constitucionais"
+    ],
+    "answer": 2,
+    "explanation": "Territórios Federais integram a União, não constituem entes federativos autônomos. O art. 18, § 2º, disciplina sua criação, transformação em Estado ou reintegração por lei complementar.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Compete privativamente à União, entre outras matérias:",
+    "options": [
+      "Legislar sobre assuntos de interesse local",
+      "Legislar sobre direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho",
+      "Organizar e prestar diretamente todo serviço público municipal",
+      "Instituir regiões metropolitanas",
+      "Legislar sobre suplementação de normas estaduais"
+    ],
+    "answer": 1,
+    "explanation": "O art. 22 atribui à União competência legislativa privativa sobre diversos ramos do direito, incluindo civil, penal, processual, eleitoral e do trabalho.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Nas matérias de competência legislativa concorrente, a competência da União limita-se, em regra, a:",
+    "options": [
+      "Editar normas gerais",
+      "Executar integralmente os serviços estaduais",
+      "Revogar automaticamente toda lei estadual anterior",
+      "Legislar apenas sobre assuntos de interesse local",
+      "Substituir a competência municipal em qualquer hipótese"
+    ],
+    "answer": 0,
+    "explanation": "No art. 24, a União estabelece normas gerais. Os Estados e o Distrito Federal exercem competência suplementar; na ausência de norma geral federal, podem exercer competência legislativa plena para atender a suas peculiaridades.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Inexistindo lei federal sobre normas gerais em matéria de competência concorrente, os Estados:",
+    "options": [
+      "Ficam impedidos de legislar até manifestação do Congresso",
+      "Exercem competência legislativa plena para atender a suas peculiaridades",
+      "Perdem a competência em favor dos Municípios",
+      "Podem editar apenas decretos regulamentares",
+      "Devem solicitar autorização do Supremo Tribunal Federal"
+    ],
+    "answer": 1,
+    "explanation": "O art. 24, § 3º, permite aos Estados exercer competência legislativa plena na ausência de lei federal sobre normas gerais, para atender a suas peculiaridades.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual, no que lhe for contrário. Essa regra significa que:",
+    "options": [
+      "A lei estadual é integralmente revogada",
+      "A lei estadual permanece eficaz mesmo em conflito",
+      "A suspensão limita-se às disposições incompatíveis com a norma geral federal",
+      "A lei federal depende de ratificação estadual",
+      "A competência concorrente deixa de existir"
+    ],
+    "answer": 2,
+    "explanation": "Nos termos do art. 24, § 4º, a superveniência da lei federal não revoga a lei estadual: suspende sua eficácia apenas naquilo que contrariar as normas gerais federais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A competência dos Municípios para legislar sobre assuntos de interesse local:",
+    "options": [
+      "É inexistente, pois toda competência legislativa pertence à União",
+      "É expressamente prevista na Constituição e convive com a possibilidade de suplementar a legislação federal e estadual no que couber",
+      "Permite contrariar normas gerais federais",
+      "É limitada à organização de seus servidores",
+      "Depende de delegação dos Estados"
+    ],
+    "answer": 1,
+    "explanation": "O art. 30, I e II, confere aos Municípios competência para legislar sobre interesse local e suplementar a legislação federal e estadual no que couber.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A intervenção da União nos Estados é medida:",
+    "options": [
+      "Ordinária, cabível por conveniência administrativa",
+      "Excepcional, admitida somente nas hipóteses taxativamente previstas na Constituição",
+      "Livremente determinada pelo Congresso Nacional",
+      "Aplicável sempre que houver divergência política entre governador e Presidente",
+      "Que pode ser decretada por qualquer Município"
+    ],
+    "answer": 1,
+    "explanation": "A intervenção federal restringe a autonomia estadual e, por isso, é excepcional. Suas hipóteses estão previstas no art. 34 da Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A respeito da intervenção estadual nos Municípios, é correto afirmar que:",
+    "options": [
+      "É livre e independe de previsão constitucional",
+      "Somente pode ocorrer nas hipóteses previstas na Constituição Federal e na Constituição estadual, observados os limites constitucionais",
+      "Pode ser decretada por qualquer cidadão",
+      "É determinada pelo Presidente da República",
+      "É obrigatória sempre que houver queda de arrecadação"
+    ],
+    "answer": 1,
+    "explanation": "O art. 35 estabelece hipóteses excepcionais de intervenção dos Estados em seus Municípios, como não pagamento de dívida fundada por dois anos consecutivos, salvo força maior, e não prestação de contas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A vedação constitucional de recusa de fé aos documentos públicos significa que:",
+    "options": [
+      "Apenas documentos federais devem ser reconhecidos pelos Estados",
+      "Os entes federativos não podem recusar fé aos documentos públicos, conforme o art. 19, II",
+      "Municípios podem invalidar documentos estaduais por lei local",
+      "A regra se aplica somente a documentos judiciais",
+      "Documentos públicos estrangeiros são automaticamente equiparados aos nacionais"
+    ],
+    "answer": 1,
+    "explanation": "O art. 19, II, proíbe à União, aos Estados, ao Distrito Federal e aos Municípios recusar fé aos documentos públicos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A Constituição veda aos entes federativos estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles relações de dependência ou aliança, ressalvada:",
+    "options": [
+      "Qualquer preferência religiosa definida em lei estadual",
+      "A colaboração de interesse público, na forma da lei",
+      "A subvenção irrestrita a entidades confessionais",
+      "A adoção de religião oficial municipal",
+      "A imposição de práticas religiosas em repartições públicas"
+    ],
+    "answer": 1,
+    "explanation": "O art. 19, I, consagra a laicidade estatal e admite, na forma da lei, colaboração de interesse público com entidades religiosas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Segundo o modelo federativo brasileiro, integram a organização político-administrativa:",
+    "options": [
+      "União, Estados, Distrito Federal e Municípios, dotados de autonomia",
+      "União, Estados e Territórios, todos soberanos",
+      "União e Estados, sendo os Municípios órgãos estaduais",
+      "União, Municípios e regiões metropolitanas, como entes autônomos",
+      "Estados, Distrito Federal e Municípios, subordinados à União"
+    ],
+    "answer": 0,
+    "explanation": "O art. 18 inclui União, Estados, Distrito Federal e Municípios como entes autônomos. Regiões metropolitanas e Territórios não são entes federativos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A autonomia dos Estados-membros manifesta-se, entre outros aspectos, pela capacidade de:",
+    "options": [
+      "Editar sua própria Constituição, respeitados os princípios da Constituição Federal",
+      "Declarar independência e retirar-se da Federação",
+      "Desconsiderar normas gerais federais em competência concorrente",
+      "Criar moeda própria",
+      "Celebrar tratados internacionais em nome próprio com soberania"
+    ],
+    "answer": 0,
+    "explanation": "Os Estados organizam-se e regem-se pelas Constituições e leis que adotarem, observados os princípios da Constituição Federal (art. 25). A autonomia não equivale à soberania.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A incorporação, subdivisão ou desmembramento de Estados para se anexarem a outros ou formarem novos Estados ou Territórios Federais:",
+    "options": [
+      "Pode ocorrer por decreto presidencial",
+      "Depende de consulta prévia, mediante plebiscito, à população diretamente interessada e aprovação do Congresso Nacional por lei complementar",
+      "Exige apenas aprovação das assembleias legislativas",
+      "É matéria exclusiva do Supremo Tribunal Federal",
+      "Depende de referendo após a edição da lei complementar"
+    ],
+    "answer": 1,
+    "explanation": "O art. 18, § 3º, estabelece plebiscito prévio da população diretamente interessada e aprovação do Congresso Nacional por lei complementar.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A criação, incorporação, fusão e desmembramento de Municípios devem observar:",
+    "options": [
+      "Apenas a vontade da Câmara Municipal",
+      "Lei estadual, período fixado por lei complementar federal, estudos de viabilidade municipal e plebiscito prévio",
+      "Autorização por emenda à Constituição Federal",
+      "Plebiscito nacional e lei complementar estadual",
+      "Decisão judicial e consulta facultativa"
+    ],
+    "answer": 1,
+    "explanation": "Esses requisitos estão no art. 18, § 4º. A consulta deve ser prévia e envolver as populações dos Municípios envolvidos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "O Distrito Federal distingue-se dos Estados e Municípios porque:",
+    "options": [
+      "É ente federativo sem autonomia",
+      "Não pode ser dividido em Municípios e acumula competências legislativas estaduais e municipais",
+      "Possui apenas competências municipais",
+      "É subordinado administrativamente ao Estado de Goiás",
+      "Não possui Poder Legislativo próprio"
+    ],
+    "answer": 1,
+    "explanation": "O art. 32 veda a divisão do Distrito Federal em Municípios e prevê a acumulação de competências legislativas reservadas aos Estados e aos Municípios.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Os Territórios Federais, na estrutura constitucional brasileira:",
+    "options": [
+      "São entes federativos autônomos",
+      "Integram a União e não possuem autonomia federativa própria",
+      "Integram necessariamente o Distrito Federal",
+      "São criados por lei municipal",
+      "Possuem governadores eleitos e representação igual à dos Estados no Senado"
+    ],
+    "answer": 1,
+    "explanation": "Nos termos do art. 18, § 2º, os Territórios Federais integram a União. Não são entes federativos autônomos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "É exemplo de matéria de competência legislativa privativa da União:",
+    "options": [
+      "Direito do trabalho",
+      "Assuntos de interesse local",
+      "Organização dos serviços públicos municipais",
+      "Ordenamento territorial municipal",
+      "Instituição de tributos de competência municipal"
+    ],
+    "answer": 0,
+    "explanation": "O art. 22, I, atribui privativamente à União a competência para legislar sobre direito do trabalho, entre outros ramos jurídicos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Na competência concorrente prevista no art. 24 da Constituição, cabe aos Estados:",
+    "options": [
+      "Legislar exclusivamente sobre normas gerais nacionais",
+      "Suplementar as normas gerais federais e, na ausência destas, exercer competência legislativa plena",
+      "Revogar leis federais que contrariem interesses regionais",
+      "Legislar apenas mediante delegação do Presidente da República",
+      "Editar normas gerais que prevaleçam automaticamente sobre as federais"
+    ],
+    "answer": 1,
+    "explanation": "Os Estados exercem competência suplementar. Se inexistir lei federal sobre normas gerais, podem exercer competência plena para atender às suas peculiaridades (art. 24, §§ 2º e 3º).",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Quando sobrevém norma geral federal em matéria de competência concorrente, a lei estadual anterior:",
+    "options": [
+      "É automaticamente anulada em sua totalidade",
+      "Tem sua eficácia suspensa apenas na parte em que contrariar a norma federal",
+      "É convertida em lei federal",
+      "Permanece integralmente aplicável, ainda que incompatível",
+      "Depende de revogação expressa pela assembleia legislativa"
+    ],
+    "answer": 1,
+    "explanation": "O art. 24, § 4º, prevê suspensão de eficácia da lei estadual no que contrariar a lei federal superveniente, e não revogação integral.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Compete aos Municípios:",
+    "options": [
+      "Legislar sobre direito penal e processual",
+      "Legislar sobre assuntos de interesse local e suplementar a legislação federal e estadual no que couber",
+      "Editar normas gerais nacionais de direito tributário",
+      "Organizar o Poder Judiciário estadual",
+      "Dispor sobre serviço postal"
+    ],
+    "answer": 1,
+    "explanation": "A competência municipal está no art. 30, I e II: interesse local e suplementação da legislação federal e estadual no que couber.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A Constituição Federal caracteriza a intervenção federal como instrumento que:",
+    "options": [
+      "Permite à União substituir rotineiramente os governos estaduais",
+      "Restringe excepcionalmente a autonomia dos entes federativos nas hipóteses constitucionais",
+      "Pode ser utilizado para resolver qualquer conflito partidário",
+      "É decretado pelo Senado sem pressuposto constitucional",
+      "Alcança indistintamente todos os Municípios"
+    ],
+    "answer": 1,
+    "explanation": "A intervenção é medida excepcional e somente pode ocorrer nas hipóteses constitucionais, especialmente as previstas no art. 34.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "Entre as hipóteses constitucionais de intervenção do Estado em Município encontra-se:",
+    "options": [
+      "Divergência entre prefeito e governador sobre política pública",
+      "Não prestação de contas da administração municipal, na forma da Constituição",
+      "Discordância do prefeito com lei federal",
+      "Mudança de partido do prefeito",
+      "Redução temporária do número de vereadores"
+    ],
+    "answer": 1,
+    "explanation": "O art. 35, II, prevê intervenção quando não forem prestadas contas devidas, na forma da lei. As hipóteses são excepcionais e taxativas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A respeito da organização dos Municípios, a Constituição determina que eles:",
+    "options": [
+      "Regem-se por Constituição municipal",
+      "Regem-se por lei orgânica, votada em dois turnos, com interstício mínimo de dez dias, aprovada por dois terços dos membros da Câmara Municipal",
+      "Dependem de autorização da assembleia legislativa para aprovar lei orgânica",
+      "Não possuem competência para instituir tributos",
+      "São órgãos administrativos dos Estados"
+    ],
+    "answer": 1,
+    "explanation": "O art. 29 estabelece que o Município se rege por lei orgânica, votada em dois turnos, com intervalo mínimo de dez dias e aprovada por dois terços dos membros da Câmara Municipal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A vedação de criar distinções entre brasileiros ou preferências entre si, prevista no art. 19, III, dirige-se:",
+    "options": [
+      "Somente à União",
+      "A todos os entes federativos",
+      "Apenas aos Estados e ao Distrito Federal",
+      "Somente aos Municípios",
+      "Aos Poderes Judiciário e Legislativo, excluído o Executivo"
+    ],
+    "answer": 1,
+    "explanation": "O art. 19, III, proíbe à União, aos Estados, ao Distrito Federal e aos Municípios criar distinções entre brasileiros ou preferências entre si.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-organizacao-politico-administrativa-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios",
+    "statement": "A respeito da colaboração entre o Estado e entidades religiosas, a Constituição:",
+    "options": [
+      "Adota religião oficial e permite subvenção irrestrita",
+      "Veda relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público",
+      "Proíbe qualquer contato institucional com organizações religiosas",
+      "Permite que Municípios imponham religião oficial",
+      "Autoriza privilégios tributários sem previsão constitucional"
+    ],
+    "answer": 1,
+    "explanation": "O art. 19, I, veda estabelecer cultos, subvencioná-los ou manter aliança ou dependência, mas ressalva a colaboração de interesse público na forma da lei.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
   }
 ]
