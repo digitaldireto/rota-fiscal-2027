@@ -170,21 +170,28 @@ export function createPlan(role: Role, hours: number, days: number, weeks: numbe
       const day = week * safeDays + dayOfWeek;
       const blocks = minutes >= 90 ? 3 : 2;
       const isLastStudyDay = dayOfWeek === safeDays - 1;
-      const percentages =
-        blocks === 3
-          ? isLastStudyDay ? [30, 30, 40] : [40, 40, 20]
-          : isLastStudyDay ? [60, 40] : [65, 35];
+      // Reserve 30–60 minutes for a full handwritten answer; with only 30 min/day,
+      // alternate the writing practice every other week so it does not consume every final day.
+      const isDiscursiveDay = isLastStudyDay && (minutes >= 60 || week % 2 === 1);
+      const writingMinutes = isDiscursiveDay
+        ? Math.min(60, Math.max(30, Math.round(minutes * 0.4)))
+        : 0;
+      const studyMinutes = minutes - writingMinutes;
+      const percentages = blocks === 3 ? [40, 40, 20] : [65, 35];
       let allocated = 0;
       const todays: { subject: (typeof list)[number]; topic: string }[] = [];
 
       for (let block = 0; block < blocks; block++) {
-        const blockMinutes =
-          block === blocks - 1
+        const blockMinutes = isDiscursiveDay
+          ? block === blocks - 1
+            ? writingMinutes
+            : Math.round(studyMinutes / (blocks - 1))
+          : block === blocks - 1
             ? minutes - allocated
             : Math.round((minutes * percentages[block]!) / 100);
         allocated += blockMinutes;
 
-        if (block === blocks - 1 && isLastStudyDay) {
+        if (block === blocks - 1 && isDiscursiveDay) {
           const writingSubjectId =
             role === "auditor"
               ? week % 2 === 0 ? "tributario" : "aduaneira"
