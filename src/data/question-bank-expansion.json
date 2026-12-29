@@ -5608,5 +5608,1535 @@
     "answer": 0,
     "explanation": "A escolha pode ser compreensível, mas não corresponde ao registro esperado em uma resposta formal.",
     "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-01",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The agency postponed the inspection because essential records were missing.” Why was the inspection postponed?",
+    "options": [
+      "Because essential records were missing.",
+      "Because the inspection had already ended.",
+      "Because all records were approved.",
+      "Because the agency closed permanently.",
+      "Because no inspection was planned."
+    ],
+    "answer": 0,
+    "explanation": "The conjunction “because” introduces the reason: essential records were missing.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-02",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Although the software was expensive, the department adopted it.” The word “although” expresses:",
+    "options": [
+      "concession",
+      "purpose",
+      "addition",
+      "time sequence",
+      "result"
+    ],
+    "answer": 0,
+    "explanation": "“Although” means “embora” and introduces a concessive contrast.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-03",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Applicants must submit the form by Friday.” The modal verb “must” indicates:",
+    "options": [
+      "obligation",
+      "possibility",
+      "permission",
+      "past habit",
+      "preference"
+    ],
+    "answer": 0,
+    "explanation": "“Must” expresses a strong obligation or requirement.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-04",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The new policy reduced costs; however, it increased processing time.” What contrast is presented?",
+    "options": [
+      "Costs fell, but processing time rose.",
+      "Both costs and processing time fell.",
+      "Both costs and processing time rose.",
+      "Processing time was unchanged.",
+      "The policy was never implemented."
+    ],
+    "answer": 0,
+    "explanation": "“However” marks contrast between reduced costs and increased processing time.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-05",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The report was reviewed before it was released.” The sentence is in the:",
+    "options": [
+      "passive voice",
+      "active voice with an explicit agent",
+      "future perfect",
+      "imperative mood",
+      "present continuous"
+    ],
+    "answer": 0,
+    "explanation": "The subject receives the action: “was reviewed” is passive voice.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-06",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The figures are reliable provided that the source is verified.” “Provided that” means:",
+    "options": [
+      "on the condition that",
+      "despite the fact that",
+      "as a result of",
+      "in addition to",
+      "at the same time as"
+    ],
+    "answer": 0,
+    "explanation": "“Provided that” introduces a condition.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-07",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The committee has been examining the proposal since March.” The verb phrase indicates:",
+    "options": [
+      "an action that began in the past and continues to the present",
+      "a completed action before another past action",
+      "a future scheduled action",
+      "a general fact with no time reference",
+      "an instruction"
+    ],
+    "answer": 0,
+    "explanation": "The present perfect continuous with “since” emphasizes an activity continuing from a past starting point.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-08",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Few employees attended the meeting, so the decision was postponed.” What can be inferred?",
+    "options": [
+      "The low attendance contributed to postponing the decision.",
+      "The meeting was attended by everyone.",
+      "The decision had already been implemented.",
+      "The employees rejected the meeting invitation unanimously.",
+      "Attendance had no relation to the postponement."
+    ],
+    "answer": 0,
+    "explanation": "The connector “so” links low attendance to the postponement.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-09",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The data were collected from several independent sources.” The word “several” indicates:",
+    "options": [
+      "more than a few; an unspecified number greater than two",
+      "exactly one",
+      "none",
+      "a fixed total of one hundred",
+      "only two"
+    ],
+    "answer": 0,
+    "explanation": "“Several” refers to an unspecified number greater than two.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-10",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The measure is unlikely to solve the problem on its own.” The expression “unlikely” means:",
+    "options": [
+      "not expected or not probable",
+      "certain",
+      "mandatory",
+      "already completed",
+      "impossible to discuss"
+    ],
+    "answer": 0,
+    "explanation": "“Unlikely” indicates low probability.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-11",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The agency aims to improve transparency.” The verb “aims” is closest in meaning to:",
+    "options": [
+      "intends",
+      "refuses",
+      "forgets",
+      "prevents",
+      "proves"
+    ],
+    "answer": 0,
+    "explanation": "“Aim” means to intend or seek to achieve an objective.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-12",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Despite the delay, the project remained within budget.” What does “despite” introduce?",
+    "options": [
+      "a contrast or concession",
+      "a cause",
+      "a purpose",
+      "a comparison of equality",
+      "a chronological sequence"
+    ],
+    "answer": 0,
+    "explanation": "“Despite” means “apesar de” and introduces a concessive circumstance.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-13",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The manager asked whether the figures had been checked.” This is:",
+    "options": [
+      "an indirect question",
+      "a direct command",
+      "a conditional clause",
+      "a direct quotation",
+      "a relative clause"
+    ],
+    "answer": 0,
+    "explanation": "“Whether” introduces an indirect yes/no question.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-14",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “This approach is more efficient than the previous one.” The sentence expresses:",
+    "options": [
+      "comparative superiority",
+      "equality",
+      "inferiority",
+      "condition",
+      "concession"
+    ],
+    "answer": 0,
+    "explanation": "The structure “more... than” forms a comparative of superiority.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-analista-15",
+    "role": "analista",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Unless the application is complete, it will not be considered.” “Unless” can be understood as:",
+    "options": [
+      "if not",
+      "because",
+      "even though",
+      "as soon as",
+      "in order that"
+    ],
+    "answer": 0,
+    "explanation": "“Unless” introduces a negative condition, equivalent to “if not”.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-01",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The agency postponed the inspection because essential records were missing.” Why was the inspection postponed?",
+    "options": [
+      "Because essential records were missing.",
+      "Because the inspection had already ended.",
+      "Because all records were approved.",
+      "Because the agency closed permanently.",
+      "Because no inspection was planned."
+    ],
+    "answer": 0,
+    "explanation": "The conjunction “because” introduces the reason: essential records were missing.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-02",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Although the software was expensive, the department adopted it.” The word “although” expresses:",
+    "options": [
+      "concession",
+      "purpose",
+      "addition",
+      "time sequence",
+      "result"
+    ],
+    "answer": 0,
+    "explanation": "“Although” means “embora” and introduces a concessive contrast.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-03",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Applicants must submit the form by Friday.” The modal verb “must” indicates:",
+    "options": [
+      "obligation",
+      "possibility",
+      "permission",
+      "past habit",
+      "preference"
+    ],
+    "answer": 0,
+    "explanation": "“Must” expresses a strong obligation or requirement.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-04",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The new policy reduced costs; however, it increased processing time.” What contrast is presented?",
+    "options": [
+      "Costs fell, but processing time rose.",
+      "Both costs and processing time fell.",
+      "Both costs and processing time rose.",
+      "Processing time was unchanged.",
+      "The policy was never implemented."
+    ],
+    "answer": 0,
+    "explanation": "“However” marks contrast between reduced costs and increased processing time.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-05",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The report was reviewed before it was released.” The sentence is in the:",
+    "options": [
+      "passive voice",
+      "active voice with an explicit agent",
+      "future perfect",
+      "imperative mood",
+      "present continuous"
+    ],
+    "answer": 0,
+    "explanation": "The subject receives the action: “was reviewed” is passive voice.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-06",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The figures are reliable provided that the source is verified.” “Provided that” means:",
+    "options": [
+      "on the condition that",
+      "despite the fact that",
+      "as a result of",
+      "in addition to",
+      "at the same time as"
+    ],
+    "answer": 0,
+    "explanation": "“Provided that” introduces a condition.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-07",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The committee has been examining the proposal since March.” The verb phrase indicates:",
+    "options": [
+      "an action that began in the past and continues to the present",
+      "a completed action before another past action",
+      "a future scheduled action",
+      "a general fact with no time reference",
+      "an instruction"
+    ],
+    "answer": 0,
+    "explanation": "The present perfect continuous with “since” emphasizes an activity continuing from a past starting point.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-08",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Few employees attended the meeting, so the decision was postponed.” What can be inferred?",
+    "options": [
+      "The low attendance contributed to postponing the decision.",
+      "The meeting was attended by everyone.",
+      "The decision had already been implemented.",
+      "The employees rejected the meeting invitation unanimously.",
+      "Attendance had no relation to the postponement."
+    ],
+    "answer": 0,
+    "explanation": "The connector “so” links low attendance to the postponement.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-09",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The data were collected from several independent sources.” The word “several” indicates:",
+    "options": [
+      "more than a few; an unspecified number greater than two",
+      "exactly one",
+      "none",
+      "a fixed total of one hundred",
+      "only two"
+    ],
+    "answer": 0,
+    "explanation": "“Several” refers to an unspecified number greater than two.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-10",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The measure is unlikely to solve the problem on its own.” The expression “unlikely” means:",
+    "options": [
+      "not expected or not probable",
+      "certain",
+      "mandatory",
+      "already completed",
+      "impossible to discuss"
+    ],
+    "answer": 0,
+    "explanation": "“Unlikely” indicates low probability.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-11",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The agency aims to improve transparency.” The verb “aims” is closest in meaning to:",
+    "options": [
+      "intends",
+      "refuses",
+      "forgets",
+      "prevents",
+      "proves"
+    ],
+    "answer": 0,
+    "explanation": "“Aim” means to intend or seek to achieve an objective.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-12",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Despite the delay, the project remained within budget.” What does “despite” introduce?",
+    "options": [
+      "a contrast or concession",
+      "a cause",
+      "a purpose",
+      "a comparison of equality",
+      "a chronological sequence"
+    ],
+    "answer": 0,
+    "explanation": "“Despite” means “apesar de” and introduces a concessive circumstance.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-13",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “The manager asked whether the figures had been checked.” This is:",
+    "options": [
+      "an indirect question",
+      "a direct command",
+      "a conditional clause",
+      "a direct quotation",
+      "a relative clause"
+    ],
+    "answer": 0,
+    "explanation": "“Whether” introduces an indirect yes/no question.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-14",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “This approach is more efficient than the previous one.” The sentence expresses:",
+    "options": [
+      "comparative superiority",
+      "equality",
+      "inferiority",
+      "condition",
+      "concession"
+    ],
+    "answer": 0,
+    "explanation": "The structure “more... than” forms a comparative of superiority.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-ingles-auditor-15",
+    "role": "auditor",
+    "subject": "ingles",
+    "topic": "Compreensão e interpretação de textos em língua inglesa",
+    "statement": "Read: “Unless the application is complete, it will not be considered.” “Unless” can be understood as:",
+    "options": [
+      "if not",
+      "because",
+      "even though",
+      "as soon as",
+      "in order that"
+    ],
+    "answer": 0,
+    "explanation": "“Unless” introduces a negative condition, equivalent to “if not”.",
+    "origin": "Questão autoral · Língua Inglesa · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-01",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A proposição “Se o relatório foi aprovado, então será publicado” é falsa somente quando:",
+    "options": [
+      "o relatório foi aprovado e não será publicado",
+      "o relatório não foi aprovado e será publicado",
+      "o relatório não foi aprovado e não será publicado",
+      "o relatório foi aprovado e será publicado",
+      "não há informação sobre a aprovação"
+    ],
+    "answer": 0,
+    "explanation": "Uma condicional p → q só é falsa quando p é verdadeira e q é falsa.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-02",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A negação de “Todos os processos foram revisados” é:",
+    "options": [
+      "Pelo menos um processo não foi revisado.",
+      "Nenhum processo foi revisado.",
+      "Todos os processos foram aprovados.",
+      "Pelo menos um processo foi revisado.",
+      "Alguns processos foram revisados e todos foram aprovados."
+    ],
+    "answer": 0,
+    "explanation": "A negação de uma afirmação universal é existencial: existe ao menos um caso que não satisfaz a propriedade.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-03",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A proposição “p e q” será verdadeira quando:",
+    "options": [
+      "p e q forem ambas verdadeiras",
+      "p for verdadeira e q falsa",
+      "p for falsa e q verdadeira",
+      "p e q forem ambas falsas",
+      "p for verdadeira, independentemente de q"
+    ],
+    "answer": 0,
+    "explanation": "A conjunção só é verdadeira quando os dois componentes são verdadeiros.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-04",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A negação de “João é auditor ou Maria é analista”, pela lei de De Morgan, é:",
+    "options": [
+      "João não é auditor e Maria não é analista.",
+      "João não é auditor ou Maria não é analista.",
+      "João é auditor e Maria é analista.",
+      "João é auditor ou Maria é analista.",
+      "Se João é auditor, Maria é analista."
+    ],
+    "answer": 0,
+    "explanation": "A negação da disjunção equivale à conjunção das negações.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-05",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Se 40% de um valor correspondem a R$ 120, o valor total é:",
+    "options": [
+      "R$ 300",
+      "R$ 240",
+      "R$ 360",
+      "R$ 480",
+      "R$ 600"
+    ],
+    "answer": 0,
+    "explanation": "Se 0,4x = 120, então x = 120/0,4 = 300.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-06",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Um produto de R$ 800 recebe desconto de 15%. O preço após o desconto é:",
+    "options": [
+      "R$ 680",
+      "R$ 700",
+      "R$ 720",
+      "R$ 740",
+      "R$ 760"
+    ],
+    "answer": 0,
+    "explanation": "15% de 800 é 120; o preço final é 800 − 120 = 680.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-07",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Se 6 servidores concluem uma tarefa em 10 dias, mantendo produtividade constante, 12 servidores concluem a mesma tarefa em:",
+    "options": [
+      "5 dias",
+      "10 dias",
+      "15 dias",
+      "20 dias",
+      "2 dias"
+    ],
+    "answer": 0,
+    "explanation": "O trabalho total é 6 × 10 = 60 servidor-dias; com 12 servidores, 60/12 = 5 dias.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-08",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A sequência 3, 7, 11, 15, ... tem como próximo termo:",
+    "options": [
+      "19",
+      "18",
+      "20",
+      "21",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "A sequência é uma progressão aritmética de razão 4.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-09",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Em uma turma, 18 pessoas estudam Direito, 12 estudam Contabilidade e 5 estudam ambos. Quantas estudam ao menos uma dessas matérias?",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "20",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "Pela inclusão-exclusão: 18 + 12 − 5 = 25.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-10",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Se todos os fiscais são servidores e alguns servidores são contadores, pode-se concluir necessariamente que:",
+    "options": [
+      "todos os fiscais são servidores",
+      "todos os fiscais são contadores",
+      "nenhum servidor é fiscal",
+      "todos os contadores são fiscais",
+      "alguns fiscais são contadores"
+    ],
+    "answer": 0,
+    "explanation": "A primeira premissa afirma diretamente que o conjunto dos fiscais está contido no dos servidores; a segunda não permite concluir relação necessária com contadores.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-11",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Um capital de R$ 2.000 é aplicado a juros simples de 2% ao mês por 5 meses. Os juros são:",
+    "options": [
+      "R$ 200",
+      "R$ 100",
+      "R$ 250",
+      "R$ 400",
+      "R$ 500"
+    ],
+    "answer": 0,
+    "explanation": "J = C × i × t = 2.000 × 0,02 × 5 = R$ 200.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-12",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Em um mapa na escala 1:50.000, uma distância de 4 cm representa no terreno:",
+    "options": [
+      "2 km",
+      "200 m",
+      "20 km",
+      "500 m",
+      "5 km"
+    ],
+    "answer": 0,
+    "explanation": "4 cm × 50.000 = 200.000 cm, equivalentes a 2.000 m ou 2 km.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-13",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A probabilidade de obter número par no lançamento de um dado honesto de seis faces é:",
+    "options": [
+      "1/2",
+      "1/6",
+      "1/3",
+      "2/3",
+      "5/6"
+    ],
+    "answer": 0,
+    "explanation": "Há três resultados pares entre seis possíveis: 3/6 = 1/2.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-14",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Uma senha é formada por duas letras distintas escolhidas entre A, B, C e D, nessa ordem. Quantas senhas são possíveis?",
+    "options": [
+      "12",
+      "8",
+      "16",
+      "6",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Há 4 opções para a primeira letra e 3 para a segunda: 4 × 3 = 12.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-analista-15",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Se hoje é terça-feira, daqui a 100 dias será:",
+    "options": [
+      "quinta-feira",
+      "terça-feira",
+      "quarta-feira",
+      "sexta-feira",
+      "domingo"
+    ],
+    "answer": 0,
+    "explanation": "100 dividido por 7 deixa resto 2; dois dias após terça-feira é quinta-feira.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-01",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A proposição “Se o relatório foi aprovado, então será publicado” é falsa somente quando:",
+    "options": [
+      "o relatório foi aprovado e não será publicado",
+      "o relatório não foi aprovado e será publicado",
+      "o relatório não foi aprovado e não será publicado",
+      "o relatório foi aprovado e será publicado",
+      "não há informação sobre a aprovação"
+    ],
+    "answer": 0,
+    "explanation": "Uma condicional p → q só é falsa quando p é verdadeira e q é falsa.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-02",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A negação de “Todos os processos foram revisados” é:",
+    "options": [
+      "Pelo menos um processo não foi revisado.",
+      "Nenhum processo foi revisado.",
+      "Todos os processos foram aprovados.",
+      "Pelo menos um processo foi revisado.",
+      "Alguns processos foram revisados e todos foram aprovados."
+    ],
+    "answer": 0,
+    "explanation": "A negação de uma afirmação universal é existencial: existe ao menos um caso que não satisfaz a propriedade.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-03",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A proposição “p e q” será verdadeira quando:",
+    "options": [
+      "p e q forem ambas verdadeiras",
+      "p for verdadeira e q falsa",
+      "p for falsa e q verdadeira",
+      "p e q forem ambas falsas",
+      "p for verdadeira, independentemente de q"
+    ],
+    "answer": 0,
+    "explanation": "A conjunção só é verdadeira quando os dois componentes são verdadeiros.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-04",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A negação de “João é auditor ou Maria é analista”, pela lei de De Morgan, é:",
+    "options": [
+      "João não é auditor e Maria não é analista.",
+      "João não é auditor ou Maria não é analista.",
+      "João é auditor e Maria é analista.",
+      "João é auditor ou Maria é analista.",
+      "Se João é auditor, Maria é analista."
+    ],
+    "answer": 0,
+    "explanation": "A negação da disjunção equivale à conjunção das negações.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-05",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Se 40% de um valor correspondem a R$ 120, o valor total é:",
+    "options": [
+      "R$ 300",
+      "R$ 240",
+      "R$ 360",
+      "R$ 480",
+      "R$ 600"
+    ],
+    "answer": 0,
+    "explanation": "Se 0,4x = 120, então x = 120/0,4 = 300.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-06",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Um produto de R$ 800 recebe desconto de 15%. O preço após o desconto é:",
+    "options": [
+      "R$ 680",
+      "R$ 700",
+      "R$ 720",
+      "R$ 740",
+      "R$ 760"
+    ],
+    "answer": 0,
+    "explanation": "15% de 800 é 120; o preço final é 800 − 120 = 680.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-07",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Se 6 servidores concluem uma tarefa em 10 dias, mantendo produtividade constante, 12 servidores concluem a mesma tarefa em:",
+    "options": [
+      "5 dias",
+      "10 dias",
+      "15 dias",
+      "20 dias",
+      "2 dias"
+    ],
+    "answer": 0,
+    "explanation": "O trabalho total é 6 × 10 = 60 servidor-dias; com 12 servidores, 60/12 = 5 dias.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-08",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A sequência 3, 7, 11, 15, ... tem como próximo termo:",
+    "options": [
+      "19",
+      "18",
+      "20",
+      "21",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "A sequência é uma progressão aritmética de razão 4.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-09",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Em uma turma, 18 pessoas estudam Direito, 12 estudam Contabilidade e 5 estudam ambos. Quantas estudam ao menos uma dessas matérias?",
+    "options": [
+      "25",
+      "30",
+      "35",
+      "20",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "Pela inclusão-exclusão: 18 + 12 − 5 = 25.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-10",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Se todos os fiscais são servidores e alguns servidores são contadores, pode-se concluir necessariamente que:",
+    "options": [
+      "todos os fiscais são servidores",
+      "todos os fiscais são contadores",
+      "nenhum servidor é fiscal",
+      "todos os contadores são fiscais",
+      "alguns fiscais são contadores"
+    ],
+    "answer": 0,
+    "explanation": "A primeira premissa afirma diretamente que o conjunto dos fiscais está contido no dos servidores; a segunda não permite concluir relação necessária com contadores.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-11",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Um capital de R$ 2.000 é aplicado a juros simples de 2% ao mês por 5 meses. Os juros são:",
+    "options": [
+      "R$ 200",
+      "R$ 100",
+      "R$ 250",
+      "R$ 400",
+      "R$ 500"
+    ],
+    "answer": 0,
+    "explanation": "J = C × i × t = 2.000 × 0,02 × 5 = R$ 200.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-12",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Em um mapa na escala 1:50.000, uma distância de 4 cm representa no terreno:",
+    "options": [
+      "2 km",
+      "200 m",
+      "20 km",
+      "500 m",
+      "5 km"
+    ],
+    "answer": 0,
+    "explanation": "4 cm × 50.000 = 200.000 cm, equivalentes a 2.000 m ou 2 km.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-13",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "A probabilidade de obter número par no lançamento de um dado honesto de seis faces é:",
+    "options": [
+      "1/2",
+      "1/6",
+      "1/3",
+      "2/3",
+      "5/6"
+    ],
+    "answer": 0,
+    "explanation": "Há três resultados pares entre seis possíveis: 3/6 = 1/2.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-14",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Uma senha é formada por duas letras distintas escolhidas entre A, B, C e D, nessa ordem. Quantas senhas são possíveis?",
+    "options": [
+      "12",
+      "8",
+      "16",
+      "6",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Há 4 opções para a primeira letra e 3 para a segunda: 4 × 3 = 12.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-logica-auditor-15",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Raciocínio Lógico-Matemático",
+    "statement": "Se hoje é terça-feira, daqui a 100 dias será:",
+    "options": [
+      "quinta-feira",
+      "terça-feira",
+      "quarta-feira",
+      "sexta-feira",
+      "domingo"
+    ],
+    "answer": 0,
+    "explanation": "100 dividido por 7 deixa resto 2; dois dias após terça-feira é quinta-feira.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-01",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Os valores 2, 4, 4, 6 e 9 têm média aritmética igual a:",
+    "options": [
+      "5",
+      "4",
+      "4,5",
+      "6",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "A soma é 25 e há cinco observações; a média é 25/5 = 5.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-02",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "No conjunto 3, 5, 5, 8, 10, a mediana é:",
+    "options": [
+      "5",
+      "3",
+      "8",
+      "6,2",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Com cinco valores ordenados, a mediana é o elemento central, o terceiro valor: 5.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-03",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "A moda do conjunto 1, 2, 2, 3, 4, 4, 4, 5 é:",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5",
+      "não existe"
+    ],
+    "answer": 0,
+    "explanation": "Moda é o valor de maior frequência; 4 aparece três vezes.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-04",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Se todos os valores de uma variável forem acrescidos de 10, a média:",
+    "options": [
+      "aumentará em 10",
+      "permanecerá igual",
+      "será multiplicada por 10",
+      "diminuirá em 10",
+      "será necessariamente zero"
+    ],
+    "answer": 0,
+    "explanation": "Somar uma constante a todas as observações aumenta a média pela mesma constante.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-05",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "O desvio-padrão mede:",
+    "options": [
+      "a dispersão dos valores em torno da média",
+      "a posição central dos dados ordenados",
+      "a frequência do valor mais comum",
+      "o número total de observações",
+      "a diferença entre máximo e mínimo exclusivamente"
+    ],
+    "answer": 0,
+    "explanation": "O desvio-padrão quantifica a dispersão em torno da média, na unidade da variável.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-06",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Em uma distribuição normal, aproximadamente 68% das observações ficam:",
+    "options": [
+      "a até um desvio-padrão da média, em ambos os lados",
+      "a até três desvios-padrão da média",
+      "acima da média",
+      "abaixo da mediana",
+      "exatamente na média"
+    ],
+    "answer": 0,
+    "explanation": "Pela regra empírica, cerca de 68% dos valores estão entre μ − σ e μ + σ.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-07",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Se dois eventos A e B são independentes, então:",
+    "options": [
+      "P(A ∩ B) = P(A) × P(B)",
+      "P(A ∩ B) = P(A) + P(B)",
+      "P(A|B) = 0",
+      "P(A) = P(B), necessariamente",
+      "P(A ∪ B) = 1, sempre"
+    ],
+    "answer": 0,
+    "explanation": "A independência implica que a probabilidade conjunta é o produto das probabilidades.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-08",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "A probabilidade condicional P(A|B) representa:",
+    "options": [
+      "a probabilidade de A ocorrer, dado que B ocorreu",
+      "a probabilidade de A ou B ocorrer",
+      "a probabilidade de nenhum evento ocorrer",
+      "a soma das probabilidades de A e B",
+      "a frequência absoluta de B"
+    ],
+    "answer": 0,
+    "explanation": "A probabilidade condicional restringe o espaço amostral à ocorrência de B.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-09",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Em um teste de hipóteses, o erro tipo I consiste em:",
+    "options": [
+      "rejeitar uma hipótese nula verdadeira",
+      "não rejeitar uma hipótese nula falsa",
+      "aceitar sempre a hipótese alternativa",
+      "usar uma amostra aleatória",
+      "calcular incorretamente a média"
+    ],
+    "answer": 0,
+    "explanation": "Erro tipo I é a rejeição indevida de H0 quando H0 é verdadeira.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-10",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "O valor-p corresponde:",
+    "options": [
+      "à probabilidade, supondo H0 verdadeira, de observar resultado tão ou mais extremo que o obtido",
+      "à probabilidade de H0 ser verdadeira",
+      "à probabilidade de a hipótese alternativa ser falsa",
+      "ao nível de confiança da amostra, necessariamente",
+      "à proporção de erros de digitação"
+    ],
+    "answer": 0,
+    "explanation": "O valor-p é calculado sob a hipótese nula e mede a extremidade dos dados observados.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-11",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Uma amostra aleatória simples é aquela em que:",
+    "options": [
+      "cada elemento da população tem igual chance de ser selecionado",
+      "são escolhidos apenas os elementos mais acessíveis",
+      "a seleção depende da opinião do pesquisador",
+      "todos os elementos são obrigatoriamente selecionados",
+      "a população não precisa ser definida"
+    ],
+    "answer": 0,
+    "explanation": "Na amostragem aleatória simples, cada unidade tem probabilidade conhecida e igual de seleção.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-12",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "O coeficiente de correlação linear de Pearson varia entre:",
+    "options": [
+      "−1 e +1",
+      "0 e 100",
+      "−∞ e +∞",
+      "0 e 1, exclusivamente",
+      "−100 e +100"
+    ],
+    "answer": 0,
+    "explanation": "O coeficiente r assume valores de −1 a +1, indicando direção e intensidade da associação linear.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-13",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Uma correlação positiva indica que:",
+    "options": [
+      "valores maiores de uma variável tendem a estar associados a valores maiores da outra",
+      "uma variável necessariamente causa a outra",
+      "as variáveis não possuem relação",
+      "uma variável aumenta enquanto a outra sempre diminui",
+      "a relação é necessariamente perfeita"
+    ],
+    "answer": 0,
+    "explanation": "Correlação positiva indica associação linear no mesmo sentido, sem provar causalidade.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-14",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Em uma regressão linear simples, o coeficiente angular representa:",
+    "options": [
+      "a variação esperada na variável resposta para o aumento de uma unidade na variável explicativa",
+      "o valor máximo da variável resposta",
+      "o número de observações",
+      "a variância residual, necessariamente",
+      "a probabilidade de erro tipo I"
+    ],
+    "answer": 0,
+    "explanation": "A inclinação da reta indica a mudança estimada em Y para uma unidade adicional de X.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-analista-15",
+    "role": "analista",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Em uma distribuição binomial, os ensaios são caracterizados por:",
+    "options": [
+      "número fixo de tentativas independentes, com duas categorias de resultado e probabilidade constante de sucesso",
+      "tempo contínuo entre eventos",
+      "valores necessariamente negativos",
+      "ausência de probabilidade definida",
+      "amostras sem reposição em qualquer situação"
+    ],
+    "answer": 0,
+    "explanation": "A binomial modela sucessos em n ensaios independentes de Bernoulli com probabilidade constante.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-01",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Os valores 2, 4, 4, 6 e 9 têm média aritmética igual a:",
+    "options": [
+      "5",
+      "4",
+      "4,5",
+      "6",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "A soma é 25 e há cinco observações; a média é 25/5 = 5.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-02",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "No conjunto 3, 5, 5, 8, 10, a mediana é:",
+    "options": [
+      "5",
+      "3",
+      "8",
+      "6,2",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Com cinco valores ordenados, a mediana é o elemento central, o terceiro valor: 5.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-03",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "A moda do conjunto 1, 2, 2, 3, 4, 4, 4, 5 é:",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5",
+      "não existe"
+    ],
+    "answer": 0,
+    "explanation": "Moda é o valor de maior frequência; 4 aparece três vezes.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-04",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Se todos os valores de uma variável forem acrescidos de 10, a média:",
+    "options": [
+      "aumentará em 10",
+      "permanecerá igual",
+      "será multiplicada por 10",
+      "diminuirá em 10",
+      "será necessariamente zero"
+    ],
+    "answer": 0,
+    "explanation": "Somar uma constante a todas as observações aumenta a média pela mesma constante.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-05",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "O desvio-padrão mede:",
+    "options": [
+      "a dispersão dos valores em torno da média",
+      "a posição central dos dados ordenados",
+      "a frequência do valor mais comum",
+      "o número total de observações",
+      "a diferença entre máximo e mínimo exclusivamente"
+    ],
+    "answer": 0,
+    "explanation": "O desvio-padrão quantifica a dispersão em torno da média, na unidade da variável.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-06",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Em uma distribuição normal, aproximadamente 68% das observações ficam:",
+    "options": [
+      "a até um desvio-padrão da média, em ambos os lados",
+      "a até três desvios-padrão da média",
+      "acima da média",
+      "abaixo da mediana",
+      "exatamente na média"
+    ],
+    "answer": 0,
+    "explanation": "Pela regra empírica, cerca de 68% dos valores estão entre μ − σ e μ + σ.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-07",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Se dois eventos A e B são independentes, então:",
+    "options": [
+      "P(A ∩ B) = P(A) × P(B)",
+      "P(A ∩ B) = P(A) + P(B)",
+      "P(A|B) = 0",
+      "P(A) = P(B), necessariamente",
+      "P(A ∪ B) = 1, sempre"
+    ],
+    "answer": 0,
+    "explanation": "A independência implica que a probabilidade conjunta é o produto das probabilidades.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-08",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "A probabilidade condicional P(A|B) representa:",
+    "options": [
+      "a probabilidade de A ocorrer, dado que B ocorreu",
+      "a probabilidade de A ou B ocorrer",
+      "a probabilidade de nenhum evento ocorrer",
+      "a soma das probabilidades de A e B",
+      "a frequência absoluta de B"
+    ],
+    "answer": 0,
+    "explanation": "A probabilidade condicional restringe o espaço amostral à ocorrência de B.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-09",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Em um teste de hipóteses, o erro tipo I consiste em:",
+    "options": [
+      "rejeitar uma hipótese nula verdadeira",
+      "não rejeitar uma hipótese nula falsa",
+      "aceitar sempre a hipótese alternativa",
+      "usar uma amostra aleatória",
+      "calcular incorretamente a média"
+    ],
+    "answer": 0,
+    "explanation": "Erro tipo I é a rejeição indevida de H0 quando H0 é verdadeira.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-10",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "O valor-p corresponde:",
+    "options": [
+      "à probabilidade, supondo H0 verdadeira, de observar resultado tão ou mais extremo que o obtido",
+      "à probabilidade de H0 ser verdadeira",
+      "à probabilidade de a hipótese alternativa ser falsa",
+      "ao nível de confiança da amostra, necessariamente",
+      "à proporção de erros de digitação"
+    ],
+    "answer": 0,
+    "explanation": "O valor-p é calculado sob a hipótese nula e mede a extremidade dos dados observados.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-11",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Uma amostra aleatória simples é aquela em que:",
+    "options": [
+      "cada elemento da população tem igual chance de ser selecionado",
+      "são escolhidos apenas os elementos mais acessíveis",
+      "a seleção depende da opinião do pesquisador",
+      "todos os elementos são obrigatoriamente selecionados",
+      "a população não precisa ser definida"
+    ],
+    "answer": 0,
+    "explanation": "Na amostragem aleatória simples, cada unidade tem probabilidade conhecida e igual de seleção.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-12",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "O coeficiente de correlação linear de Pearson varia entre:",
+    "options": [
+      "−1 e +1",
+      "0 e 100",
+      "−∞ e +∞",
+      "0 e 1, exclusivamente",
+      "−100 e +100"
+    ],
+    "answer": 0,
+    "explanation": "O coeficiente r assume valores de −1 a +1, indicando direção e intensidade da associação linear.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-13",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Uma correlação positiva indica que:",
+    "options": [
+      "valores maiores de uma variável tendem a estar associados a valores maiores da outra",
+      "uma variável necessariamente causa a outra",
+      "as variáveis não possuem relação",
+      "uma variável aumenta enquanto a outra sempre diminui",
+      "a relação é necessariamente perfeita"
+    ],
+    "answer": 0,
+    "explanation": "Correlação positiva indica associação linear no mesmo sentido, sem provar causalidade.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-14",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Em uma regressão linear simples, o coeficiente angular representa:",
+    "options": [
+      "a variação esperada na variável resposta para o aumento de uma unidade na variável explicativa",
+      "o valor máximo da variável resposta",
+      "o número de observações",
+      "a variância residual, necessariamente",
+      "a probabilidade de erro tipo I"
+    ],
+    "answer": 0,
+    "explanation": "A inclinação da reta indica a mudança estimada em Y para uma unidade adicional de X.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-estatistica-auditor-15",
+    "role": "auditor",
+    "subject": "logica",
+    "topic": "Estatística",
+    "statement": "Em uma distribuição binomial, os ensaios são caracterizados por:",
+    "options": [
+      "número fixo de tentativas independentes, com duas categorias de resultado e probabilidade constante de sucesso",
+      "tempo contínuo entre eventos",
+      "valores necessariamente negativos",
+      "ausência de probabilidade definida",
+      "amostras sem reposição em qualquer situação"
+    ],
+    "answer": 0,
+    "explanation": "A binomial modela sucessos em n ensaios independentes de Bernoulli com probabilidade constante.",
+    "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
   }
 ]
