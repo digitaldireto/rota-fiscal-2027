@@ -3568,5 +3568,1025 @@
     "answer": 0,
     "explanation": "A forma consagrada pelo Acordo Ortográfico é “micro-ondas”, com hífen.",
     "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a frase em que o acento indicativo de crase está corretamente empregado:",
+    "options": [
+      "A servidora dirigiu-se à unidade regional.",
+      "O candidato começou à estudar cedo.",
+      "O documento foi entregue à ele.",
+      "A reunião ocorrerá à partir das oito.",
+      "O servidor voltou à pé."
+    ],
+    "answer": 0,
+    "explanation": "O verbo “dirigir-se” exige preposição a, e “unidade” admite artigo feminino a.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “O atendimento funciona de segunda ___ sexta”, a lacuna deve ser preenchida por:",
+    "options": [
+      "a",
+      "à",
+      "há",
+      "as",
+      "às"
+    ],
+    "answer": 0,
+    "explanation": "Na correlação “de... a...”, sem artigo antes de “sexta” no uso indicado, não ocorre crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a opção correta:",
+    "options": [
+      "O relatório foi encaminhado àquela comissão.",
+      "O relatório foi encaminhado aquela comissão.",
+      "O relatório foi encaminhado à esta comissão.",
+      "O relatório foi encaminhado à qualquer comissão.",
+      "O relatório foi encaminhado à ela."
+    ],
+    "answer": 0,
+    "explanation": "A preposição a exigida por “encaminhar a” funde-se com o a inicial do demonstrativo “aquela”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “A reunião começará ___ 14 horas”, emprega-se:",
+    "options": [
+      "às",
+      "as",
+      "à",
+      "a",
+      "há"
+    ],
+    "answer": 0,
+    "explanation": "A indicação de horário determinado exige a preposição a e o artigo as: às 14 horas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a frase em que não ocorre crase:",
+    "options": [
+      "O servidor entregou o formulário a uma atendente.",
+      "A equipe retornou à repartição.",
+      "A decisão foi comunicada à diretora.",
+      "O candidato referiu-se à prova.",
+      "A chefia deu atenção à solicitação."
+    ],
+    "answer": 0,
+    "explanation": "Antes de artigo indefinido “uma”, não ocorre a fusão que caracteriza a crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "A crase é facultativa, em regra, antes de:",
+    "options": [
+      "pronome possessivo feminino singular, quando o artigo é facultativo",
+      "verbo no infinitivo",
+      "pronome pessoal reto",
+      "palavra masculina",
+      "artigo indefinido masculino"
+    ],
+    "answer": 0,
+    "explanation": "Diante de possessivo feminino singular, o artigo pode ser facultativo, tornando facultativo o acento indicativo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a construção correta:",
+    "options": [
+      "A servidora ficou frente a frente com a comissão.",
+      "A servidora ficou frente à frente com a comissão.",
+      "A servidora ficou à frente à frente com a comissão.",
+      "A servidora ficou a frente à comissão.",
+      "A servidora ficou à frente com a comissão, sem contexto."
+    ],
+    "answer": 0,
+    "explanation": "Em expressões com palavras repetidas, como “frente a frente”, não se usa crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “O candidato chegou ___ Bahia na véspera”, a forma adequada é:",
+    "options": [
+      "à",
+      "a",
+      "há",
+      "as",
+      "às"
+    ],
+    "answer": 0,
+    "explanation": "O nome “Bahia” admite artigo feminino; com a preposição exigida por “chegar a”, ocorre crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a alternativa em que o uso de crase está incorreto:",
+    "options": [
+      "A norma aplica-se à todos os servidores.",
+      "A norma aplica-se à categoria inteira.",
+      "A unidade funciona às segundas-feiras.",
+      "A servidora fez referência à decisão.",
+      "O setor encaminhou o caso à autoridade."
+    ],
+    "answer": 0,
+    "explanation": "Não ocorre crase antes de “todos”, pronome masculino plural.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “A equipe permaneceu ___ disposição dos usuários”, a lacuna deve ser preenchida por:",
+    "options": [
+      "à",
+      "a",
+      "há",
+      "as",
+      "às"
+    ],
+    "answer": 0,
+    "explanation": "A locução feminina “à disposição” recebe crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a frase correta:",
+    "options": [
+      "O servidor compareceu à audiência.",
+      "O servidor compareceu à uma audiência.",
+      "O servidor compareceu à esta audiência.",
+      "O servidor compareceu à qualquer audiência.",
+      "O servidor compareceu à ele."
+    ],
+    "answer": 0,
+    "explanation": "“Comparecer a” exige preposição; “audiência” admite artigo feminino, ocorrendo crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "A expressão “à medida que” indica relação de:",
+    "options": [
+      "proporção",
+      "causa",
+      "oposição",
+      "conclusão",
+      "finalidade"
+    ],
+    "answer": 0,
+    "explanation": "“À medida que” é locução conjuntiva proporcional.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “O documento foi enviado ___ Vossa Senhoria”, não se usa crase porque:",
+    "options": [
+      "não se emprega artigo definido antes desse pronome de tratamento",
+      "a expressão exige sempre artigo masculino",
+      "o verbo não exige preposição",
+      "todo pronome recebe crase",
+      "a palavra seguinte é feminina"
+    ],
+    "answer": 0,
+    "explanation": "Pronomes de tratamento como “Vossa Senhoria” não são precedidos de artigo definido nessa construção.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a alternativa em que a crase está corretamente empregada:",
+    "options": [
+      "A fiscalização ocorreu das 8h às 17h.",
+      "A fiscalização ocorreu de 8h à 17h.",
+      "A fiscalização ocorreu das 8h a 17h.",
+      "A fiscalização ocorreu à partir das 8h.",
+      "A fiscalização ocorreu à prazo."
+    ],
+    "answer": 0,
+    "explanation": "Na correlação “das... às...”, há artigo e preposição na indicação de horário.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “A decisão foi submetida ___ análise técnica”, a lacuna deve ser preenchida por:",
+    "options": [
+      "à",
+      "a",
+      "há",
+      "as",
+      "às"
+    ],
+    "answer": 0,
+    "explanation": "“Submeter a” exige preposição, e “análise” admite artigo feminino: à análise.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a frase em que o acento indicativo de crase está corretamente empregado:",
+    "options": [
+      "A servidora dirigiu-se à unidade regional.",
+      "O candidato começou à estudar cedo.",
+      "O documento foi entregue à ele.",
+      "A reunião ocorrerá à partir das oito.",
+      "O servidor voltou à pé."
+    ],
+    "answer": 0,
+    "explanation": "O verbo “dirigir-se” exige preposição a, e “unidade” admite artigo feminino a.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “O atendimento funciona de segunda ___ sexta”, a lacuna deve ser preenchida por:",
+    "options": [
+      "a",
+      "à",
+      "há",
+      "as",
+      "às"
+    ],
+    "answer": 0,
+    "explanation": "Na correlação “de... a...”, sem artigo antes de “sexta” no uso indicado, não ocorre crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a opção correta:",
+    "options": [
+      "O relatório foi encaminhado àquela comissão.",
+      "O relatório foi encaminhado aquela comissão.",
+      "O relatório foi encaminhado à esta comissão.",
+      "O relatório foi encaminhado à qualquer comissão.",
+      "O relatório foi encaminhado à ela."
+    ],
+    "answer": 0,
+    "explanation": "A preposição a exigida por “encaminhar a” funde-se com o a inicial do demonstrativo “aquela”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “A reunião começará ___ 14 horas”, emprega-se:",
+    "options": [
+      "às",
+      "as",
+      "à",
+      "a",
+      "há"
+    ],
+    "answer": 0,
+    "explanation": "A indicação de horário determinado exige a preposição a e o artigo as: às 14 horas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a frase em que não ocorre crase:",
+    "options": [
+      "O servidor entregou o formulário a uma atendente.",
+      "A equipe retornou à repartição.",
+      "A decisão foi comunicada à diretora.",
+      "O candidato referiu-se à prova.",
+      "A chefia deu atenção à solicitação."
+    ],
+    "answer": 0,
+    "explanation": "Antes de artigo indefinido “uma”, não ocorre a fusão que caracteriza a crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "A crase é facultativa, em regra, antes de:",
+    "options": [
+      "pronome possessivo feminino singular, quando o artigo é facultativo",
+      "verbo no infinitivo",
+      "pronome pessoal reto",
+      "palavra masculina",
+      "artigo indefinido masculino"
+    ],
+    "answer": 0,
+    "explanation": "Diante de possessivo feminino singular, o artigo pode ser facultativo, tornando facultativo o acento indicativo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a construção correta:",
+    "options": [
+      "A servidora ficou frente a frente com a comissão.",
+      "A servidora ficou frente à frente com a comissão.",
+      "A servidora ficou à frente à frente com a comissão.",
+      "A servidora ficou a frente à comissão.",
+      "A servidora ficou à frente com a comissão, sem contexto."
+    ],
+    "answer": 0,
+    "explanation": "Em expressões com palavras repetidas, como “frente a frente”, não se usa crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “O candidato chegou ___ Bahia na véspera”, a forma adequada é:",
+    "options": [
+      "à",
+      "a",
+      "há",
+      "as",
+      "às"
+    ],
+    "answer": 0,
+    "explanation": "O nome “Bahia” admite artigo feminino; com a preposição exigida por “chegar a”, ocorre crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a alternativa em que o uso de crase está incorreto:",
+    "options": [
+      "A norma aplica-se à todos os servidores.",
+      "A norma aplica-se à categoria inteira.",
+      "A unidade funciona às segundas-feiras.",
+      "A servidora fez referência à decisão.",
+      "O setor encaminhou o caso à autoridade."
+    ],
+    "answer": 0,
+    "explanation": "Não ocorre crase antes de “todos”, pronome masculino plural.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “A equipe permaneceu ___ disposição dos usuários”, a lacuna deve ser preenchida por:",
+    "options": [
+      "à",
+      "a",
+      "há",
+      "as",
+      "às"
+    ],
+    "answer": 0,
+    "explanation": "A locução feminina “à disposição” recebe crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a frase correta:",
+    "options": [
+      "O servidor compareceu à audiência.",
+      "O servidor compareceu à uma audiência.",
+      "O servidor compareceu à esta audiência.",
+      "O servidor compareceu à qualquer audiência.",
+      "O servidor compareceu à ele."
+    ],
+    "answer": 0,
+    "explanation": "“Comparecer a” exige preposição; “audiência” admite artigo feminino, ocorrendo crase.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "A expressão “à medida que” indica relação de:",
+    "options": [
+      "proporção",
+      "causa",
+      "oposição",
+      "conclusão",
+      "finalidade"
+    ],
+    "answer": 0,
+    "explanation": "“À medida que” é locução conjuntiva proporcional.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “O documento foi enviado ___ Vossa Senhoria”, não se usa crase porque:",
+    "options": [
+      "não se emprega artigo definido antes desse pronome de tratamento",
+      "a expressão exige sempre artigo masculino",
+      "o verbo não exige preposição",
+      "todo pronome recebe crase",
+      "a palavra seguinte é feminina"
+    ],
+    "answer": 0,
+    "explanation": "Pronomes de tratamento como “Vossa Senhoria” não são precedidos de artigo definido nessa construção.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Assinale a alternativa em que a crase está corretamente empregada:",
+    "options": [
+      "A fiscalização ocorreu das 8h às 17h.",
+      "A fiscalização ocorreu de 8h à 17h.",
+      "A fiscalização ocorreu das 8h a 17h.",
+      "A fiscalização ocorreu à partir das 8h.",
+      "A fiscalização ocorreu à prazo."
+    ],
+    "answer": 0,
+    "explanation": "Na correlação “das... às...”, há artigo e preposição na indicação de horário.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-crase-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Emprego do sinal indicativo de crase",
+    "statement": "Em “A decisão foi submetida ___ análise técnica”, a lacuna deve ser preenchida por:",
+    "options": [
+      "à",
+      "a",
+      "há",
+      "as",
+      "às"
+    ],
+    "answer": 0,
+    "explanation": "“Submeter a” exige preposição, e “análise” admite artigo feminino: à análise.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a frase em que a vírgula está corretamente empregada:",
+    "options": [
+      "Após a análise, a comissão publicou o resultado.",
+      "A comissão, publicou o resultado.",
+      "Os candidatos entregaram, os documentos.",
+      "O relatório apresenta, dados relevantes.",
+      "A equipe revisou o processo, e protocolou-o, ontem, sem necessidade."
+    ],
+    "answer": 0,
+    "explanation": "A vírgula separa adjunto adverbial deslocado no início da oração.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “O auditor, responsável pela equipe, apresentou o relatório”, as vírgulas isolam:",
+    "options": [
+      "aposto explicativo",
+      "sujeito e predicado",
+      "objeto direto",
+      "oração subordinada restritiva",
+      "vocativo"
+    ],
+    "answer": 0,
+    "explanation": "A expressão intercalada explica quem é o auditor e funciona como aposto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a alternativa em que a vírgula separa corretamente elementos de uma enumeração:",
+    "options": [
+      "Foram conferidos prazos, documentos, assinaturas e comprovantes.",
+      "Foram conferidos, prazos documentos assinaturas e comprovantes.",
+      "Foram conferidos prazos documentos, assinaturas e comprovantes.",
+      "Foram conferidos prazos, documentos assinaturas e, comprovantes.",
+      "Foram conferidos prazos documentos assinaturas, e comprovantes."
+    ],
+    "answer": 0,
+    "explanation": "A vírgula separa os termos coordenados da enumeração, antes do último elemento ligado por “e”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "A vírgula não deve separar:",
+    "options": [
+      "o sujeito do verbo, quando não há intercalação",
+      "orações coordenadas assindéticas",
+      "termos de uma enumeração",
+      "vocativo do restante da oração",
+      "oração adverbial deslocada"
+    ],
+    "answer": 0,
+    "explanation": "Não se separa por vírgula o sujeito de seu verbo em ordem direta, sem elemento intercalado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “Senhores candidatos, aguardem a chamada”, a vírgula marca:",
+    "options": [
+      "vocativo",
+      "aposto restritivo",
+      "objeto indireto",
+      "predicativo",
+      "oração causal"
+    ],
+    "answer": 0,
+    "explanation": "“Senhores candidatos” é o interlocutor chamado, portanto vocativo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "O emprego de dois-pontos em “A comissão definiu três prioridades: transparência, eficiência e controle” introduz:",
+    "options": [
+      "uma enumeração explicativa",
+      "uma pergunta direta",
+      "uma oposição",
+      "uma oração subordinada causal",
+      "uma fala obrigatoriamente em discurso direto"
+    ],
+    "answer": 0,
+    "explanation": "Os dois-pontos anunciam a enumeração que detalha as prioridades.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “O prazo terminou; entretanto, o sistema permaneceu disponível”, o ponto e vírgula:",
+    "options": [
+      "separa orações coordenadas relativamente extensas ou com relação de contraste",
+      "indica necessariamente o fim do texto",
+      "substitui os parênteses",
+      "separa sujeito e predicado",
+      "introduz uma citação"
+    ],
+    "answer": 0,
+    "explanation": "O ponto e vírgula pode separar orações coordenadas, especialmente quando há extensão ou pausa mais marcada.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a frase cuja pontuação altera o sentido por isolar uma oração explicativa:",
+    "options": [
+      "Os servidores, que concluíram o curso, receberam certificado.",
+      "Os servidores que concluíram o curso receberam certificado.",
+      "Os servidores concluíram o curso e receberam certificado.",
+      "Os servidores receberam certificado após o curso.",
+      "Os servidores concluíram o curso ontem."
+    ],
+    "answer": 0,
+    "explanation": "Com vírgulas, a oração relativa é explicativa e sugere que todos os servidores concluíram o curso.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “A decisão foi publicada — após revisão jurídica — no portal”, os travessões isolam:",
+    "options": [
+      "uma informação intercalada",
+      "um sujeito composto",
+      "uma pergunta",
+      "um vocativo",
+      "um complemento verbal obrigatório"
+    ],
+    "answer": 0,
+    "explanation": "Os travessões destacam a expressão intercalada sem alterar a estrutura principal.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a alternativa pontuada corretamente:",
+    "options": [
+      "Se houver necessidade, a equipe fará nova conferência.",
+      "Se houver necessidade a equipe, fará nova conferência.",
+      "Se, houver necessidade a equipe fará nova conferência.",
+      "Se houver, necessidade a equipe fará nova conferência.",
+      "Se houver necessidade a equipe fará, nova conferência."
+    ],
+    "answer": 0,
+    "explanation": "A oração subordinada adverbial condicional anteposta é separada por vírgula.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "O uso de ponto de interrogação é adequado em:",
+    "options": [
+      "Qual documento deverá ser apresentado?",
+      "A comissão publicou o resultado? em seguida.",
+      "O prazo terminou? portanto, o sistema bloqueou.",
+      "O relatório, foi aprovado?",
+      "A equipe revisou o processo? e enviou."
+    ],
+    "answer": 0,
+    "explanation": "O ponto de interrogação encerra uma pergunta direta.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “A medida, portanto, será mantida”, as vírgulas isolam:",
+    "options": [
+      "conector conclusivo intercalado",
+      "sujeito simples",
+      "objeto direto",
+      "oração adjetiva restritiva",
+      "adjunto adnominal obrigatório"
+    ],
+    "answer": 0,
+    "explanation": "“Portanto” aparece intercalado e deve ser isolado por vírgulas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a frase em que os parênteses foram empregados para inserir informação acessória:",
+    "options": [
+      "O prazo será de dez dias (contados da ciência oficial).",
+      "O prazo será de dez dias (contados da ciência oficial.",
+      "O prazo será de dez dias contados) da ciência oficial.",
+      "O prazo (será de dez dias contados da ciência oficial.",
+      "O prazo será) de dez dias (contados da ciência oficial."
+    ],
+    "answer": 0,
+    "explanation": "Os parênteses delimitam informação explicativa acessória.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “Não, aguarde a publicação oficial”, a vírgula indica:",
+    "options": [
+      "que “não” é uma resposta negativa destacada do comando seguinte",
+      "separação indevida entre sujeito e verbo",
+      "enumeração de objetos",
+      "oração adjetiva restritiva",
+      "aposto especificativo"
+    ],
+    "answer": 0,
+    "explanation": "A vírgula separa a resposta negativa do restante do enunciado; sua retirada poderia alterar a leitura.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "A pontuação de um texto deve ser analisada considerando:",
+    "options": [
+      "estrutura sintática e efeitos de sentido no contexto",
+      "apenas pausas respiratórias",
+      "somente o tamanho das frases",
+      "a quantidade de substantivos",
+      "a preferência estética do leitor, independentemente da sintaxe"
+    ],
+    "answer": 0,
+    "explanation": "A pontuação organiza relações sintáticas e também pode produzir efeitos semânticos e discursivos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a frase em que a vírgula está corretamente empregada:",
+    "options": [
+      "Após a análise, a comissão publicou o resultado.",
+      "A comissão, publicou o resultado.",
+      "Os candidatos entregaram, os documentos.",
+      "O relatório apresenta, dados relevantes.",
+      "A equipe revisou o processo, e protocolou-o, ontem, sem necessidade."
+    ],
+    "answer": 0,
+    "explanation": "A vírgula separa adjunto adverbial deslocado no início da oração.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “O auditor, responsável pela equipe, apresentou o relatório”, as vírgulas isolam:",
+    "options": [
+      "aposto explicativo",
+      "sujeito e predicado",
+      "objeto direto",
+      "oração subordinada restritiva",
+      "vocativo"
+    ],
+    "answer": 0,
+    "explanation": "A expressão intercalada explica quem é o auditor e funciona como aposto.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a alternativa em que a vírgula separa corretamente elementos de uma enumeração:",
+    "options": [
+      "Foram conferidos prazos, documentos, assinaturas e comprovantes.",
+      "Foram conferidos, prazos documentos assinaturas e comprovantes.",
+      "Foram conferidos prazos documentos, assinaturas e comprovantes.",
+      "Foram conferidos prazos, documentos assinaturas e, comprovantes.",
+      "Foram conferidos prazos documentos assinaturas, e comprovantes."
+    ],
+    "answer": 0,
+    "explanation": "A vírgula separa os termos coordenados da enumeração, antes do último elemento ligado por “e”.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "A vírgula não deve separar:",
+    "options": [
+      "o sujeito do verbo, quando não há intercalação",
+      "orações coordenadas assindéticas",
+      "termos de uma enumeração",
+      "vocativo do restante da oração",
+      "oração adverbial deslocada"
+    ],
+    "answer": 0,
+    "explanation": "Não se separa por vírgula o sujeito de seu verbo em ordem direta, sem elemento intercalado.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “Senhores candidatos, aguardem a chamada”, a vírgula marca:",
+    "options": [
+      "vocativo",
+      "aposto restritivo",
+      "objeto indireto",
+      "predicativo",
+      "oração causal"
+    ],
+    "answer": 0,
+    "explanation": "“Senhores candidatos” é o interlocutor chamado, portanto vocativo.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "O emprego de dois-pontos em “A comissão definiu três prioridades: transparência, eficiência e controle” introduz:",
+    "options": [
+      "uma enumeração explicativa",
+      "uma pergunta direta",
+      "uma oposição",
+      "uma oração subordinada causal",
+      "uma fala obrigatoriamente em discurso direto"
+    ],
+    "answer": 0,
+    "explanation": "Os dois-pontos anunciam a enumeração que detalha as prioridades.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “O prazo terminou; entretanto, o sistema permaneceu disponível”, o ponto e vírgula:",
+    "options": [
+      "separa orações coordenadas relativamente extensas ou com relação de contraste",
+      "indica necessariamente o fim do texto",
+      "substitui os parênteses",
+      "separa sujeito e predicado",
+      "introduz uma citação"
+    ],
+    "answer": 0,
+    "explanation": "O ponto e vírgula pode separar orações coordenadas, especialmente quando há extensão ou pausa mais marcada.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a frase cuja pontuação altera o sentido por isolar uma oração explicativa:",
+    "options": [
+      "Os servidores, que concluíram o curso, receberam certificado.",
+      "Os servidores que concluíram o curso receberam certificado.",
+      "Os servidores concluíram o curso e receberam certificado.",
+      "Os servidores receberam certificado após o curso.",
+      "Os servidores concluíram o curso ontem."
+    ],
+    "answer": 0,
+    "explanation": "Com vírgulas, a oração relativa é explicativa e sugere que todos os servidores concluíram o curso.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “A decisão foi publicada — após revisão jurídica — no portal”, os travessões isolam:",
+    "options": [
+      "uma informação intercalada",
+      "um sujeito composto",
+      "uma pergunta",
+      "um vocativo",
+      "um complemento verbal obrigatório"
+    ],
+    "answer": 0,
+    "explanation": "Os travessões destacam a expressão intercalada sem alterar a estrutura principal.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a alternativa pontuada corretamente:",
+    "options": [
+      "Se houver necessidade, a equipe fará nova conferência.",
+      "Se houver necessidade a equipe, fará nova conferência.",
+      "Se, houver necessidade a equipe fará nova conferência.",
+      "Se houver, necessidade a equipe fará nova conferência.",
+      "Se houver necessidade a equipe fará, nova conferência."
+    ],
+    "answer": 0,
+    "explanation": "A oração subordinada adverbial condicional anteposta é separada por vírgula.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "O uso de ponto de interrogação é adequado em:",
+    "options": [
+      "Qual documento deverá ser apresentado?",
+      "A comissão publicou o resultado? em seguida.",
+      "O prazo terminou? portanto, o sistema bloqueou.",
+      "O relatório, foi aprovado?",
+      "A equipe revisou o processo? e enviou."
+    ],
+    "answer": 0,
+    "explanation": "O ponto de interrogação encerra uma pergunta direta.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “A medida, portanto, será mantida”, as vírgulas isolam:",
+    "options": [
+      "conector conclusivo intercalado",
+      "sujeito simples",
+      "objeto direto",
+      "oração adjetiva restritiva",
+      "adjunto adnominal obrigatório"
+    ],
+    "answer": 0,
+    "explanation": "“Portanto” aparece intercalado e deve ser isolado por vírgulas.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Assinale a frase em que os parênteses foram empregados para inserir informação acessória:",
+    "options": [
+      "O prazo será de dez dias (contados da ciência oficial).",
+      "O prazo será de dez dias (contados da ciência oficial.",
+      "O prazo será de dez dias contados) da ciência oficial.",
+      "O prazo (será de dez dias contados da ciência oficial.",
+      "O prazo será) de dez dias (contados da ciência oficial."
+    ],
+    "answer": 0,
+    "explanation": "Os parênteses delimitam informação explicativa acessória.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "Em “Não, aguarde a publicação oficial”, a vírgula indica:",
+    "options": [
+      "que “não” é uma resposta negativa destacada do comando seguinte",
+      "separação indevida entre sujeito e verbo",
+      "enumeração de objetos",
+      "oração adjetiva restritiva",
+      "aposto especificativo"
+    ],
+    "answer": 0,
+    "explanation": "A vírgula separa a resposta negativa do restante do enunciado; sua retirada poderia alterar a leitura.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
+  },
+  {
+    "id": "exp-port-pontuacao-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Pontuação",
+    "statement": "A pontuação de um texto deve ser analisada considerando:",
+    "options": [
+      "estrutura sintática e efeitos de sentido no contexto",
+      "apenas pausas respiratórias",
+      "somente o tamanho das frases",
+      "a quantidade de substantivos",
+      "a preferência estética do leitor, independentemente da sintaxe"
+    ],
+    "answer": 0,
+    "explanation": "A pontuação organiza relações sintáticas e também pode produzir efeitos semânticos e discursivos.",
+    "origin": "Questão autoral · Língua Portuguesa · nível intermediário"
   }
 ]
