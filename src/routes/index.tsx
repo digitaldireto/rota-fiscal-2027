@@ -13,11 +13,12 @@ import {
   HardDrive,
   CircleCheck,
   GraduationCap,
+  ExternalLink,
 } from "lucide-react";
 import building from "@/assets/receita-building.png.asset.json";
 import { useStudy } from "@/hooks/use-study";
 import { RolePicker } from "@/components/study-controls";
-import { questions, subjects, EDITAL_URL } from "@/lib/study";
+import { questions, subjects, EDITAL_URL, INSCRICAO_URL } from "@/lib/study";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -69,11 +70,26 @@ function Home() {
             Simulados, materiais e um plano de estudos
             <br className="desktop-break" /> feito para a sua aprovação.
           </p>
-          <Link className="button button-yellow hero-button" to="/simulados">
-            <Play size={17} fill="currentColor" />
-            Começar a estudar
-            <ArrowRight size={20} />
-          </Link>
+          <div className="hero-actions">
+            <Link className="button button-yellow hero-button" to="/simulados">
+              <Play size={17} fill="currentColor" />
+              Começar a estudar
+              <ArrowRight size={20} />
+            </Link>
+            <a
+              className="button button-outline hero-button registration-button"
+              href={INSCRICAO_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Abrir página oficial de inscrição da FGV em nova aba"
+            >
+              <ExternalLink size={17} />
+              Fazer inscrição
+            </a>
+          </div>
+          <p className="registration-deadline">
+            Inscrições abertas até 04 de fevereiro de 2027 · Site oficial da FGV
+          </p>
           <div className="hero-trust">
             <ShieldCheck size={16} />
             Gratuito. Sem login. No seu ritmo.
