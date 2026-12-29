@@ -162,7 +162,7 @@ function Plano() {
           {role === "auditor"
             ? "duas respostas de 20 a 30 linhas: uma de Direito Tributário e outra de Legislação Aduaneira."
             : "uma resposta de 20 a 30 linhas sobre Direito Tributário e Previdenciário."}
-          {" "}O cronograma reserva um treino discursivo por semana.
+          {" "}O cronograma reserva um treino discursivo por semana (quinzenal nas rotinas de 30 minutos por dia).
         </p>
       </section>
       <section className="panel plan-config">
