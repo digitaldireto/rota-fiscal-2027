@@ -11728,5 +11728,1025 @@
     "answer": 0,
     "explanation": "O art. 60, III, exige manifestação de mais da metade das Assembleias Legislativas, cada uma pela maioria relativa de seus membros.",
     "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Na estrutura normativa brasileira, a Constituição Federal ocupa posição:",
+    "options": [
+      "inferior às leis complementares",
+      "superior às demais normas do ordenamento, servindo de parâmetro de validade",
+      "equivalente às leis ordinárias",
+      "subordinada aos decretos presidenciais",
+      "inferior aos tratados comuns"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição é o fundamento de validade das normas infraconstitucionais, que devem ser compatíveis com ela.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Uma lei ordinária que contrarie disposição constitucional pode ser:",
+    "options": [
+      "considerada inválida por inconstitucionalidade, mediante controle próprio",
+      "revogada automaticamente por decreto",
+      "mantida por ser posterior",
+      "validada por ato administrativo",
+      "considerada emenda constitucional"
+    ],
+    "answer": 0,
+    "explanation": "A lei infraconstitucional deve respeitar a Constituição; a incompatibilidade pode levar ao reconhecimento de sua inconstitucionalidade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A relação entre lei complementar e lei ordinária é corretamente descrita como:",
+    "options": [
+      "a lei complementar é sempre hierarquicamente superior à lei ordinária em qualquer matéria",
+      "não há hierarquia geral entre elas; distinguem-se sobretudo pela matéria reservada e pelo quórum de aprovação",
+      "a lei ordinária pode revogar qualquer lei complementar",
+      "a lei complementar depende de sanção do STF",
+      "a lei ordinária exige quórum de maioria absoluta"
+    ],
+    "answer": 1,
+    "explanation": "A distinção central decorre da reserva material e do processo legislativo, não de uma superioridade hierárquica abstrata em toda matéria.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Tratados internacionais de direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos:",
+    "options": [
+      "equivalem às leis ordinárias",
+      "são equivalentes às emendas constitucionais",
+      "têm sempre status de lei complementar",
+      "prevalecem sobre a Constituição",
+      "não integram o direito interno"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, § 3º, confere equivalência às emendas constitucionais aos tratados que seguem esse rito.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Segundo a orientação do STF, tratados internacionais de direitos humanos incorporados sem o rito do art. 5º, § 3º, possuem, em regra:",
+    "options": [
+      "status supralegal, abaixo da Constituição e acima da legislação ordinária",
+      "status idêntico ao de emenda constitucional",
+      "status inferior a decretos regulamentares",
+      "força apenas moral, sem efeito jurídico",
+      "hierarquia superior à Constituição"
+    ],
+    "answer": 0,
+    "explanation": "A jurisprudência do STF reconhece caráter supralegal aos tratados de direitos humanos aprovados pelo rito ordinário.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Decretos regulamentares, em relação às leis que regulamentam:",
+    "options": [
+      "podem inovar livremente na ordem jurídica e contrariar a lei",
+      "devem permanecer subordinados à lei, destinando-se a viabilizar sua fiel execução",
+      "podem revogar leis ordinárias",
+      "possuem força equivalente a emenda constitucional",
+      "dispensam fundamento legal"
+    ],
+    "answer": 1,
+    "explanation": "O regulamento executivo não pode ultrapassar os limites legais nem criar obrigações sem fundamento normativo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Uma resolução administrativa não pode validamente:",
+    "options": [
+      "detalhar procedimentos internos dentro da competência do órgão",
+      "contrariar lei ou Constituição sob o argumento de especialidade",
+      "organizar rotinas administrativas autorizadas",
+      "disciplinar matéria interna dentro dos limites legais",
+      "dar execução a norma superior"
+    ],
+    "answer": 1,
+    "explanation": "Atos infralegais devem respeitar as normas superiores e não podem inovar contra a lei ou a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A expressão supremacia formal da Constituição está relacionada:",
+    "options": [
+      "ao fato de a Constituição ser alterável por procedimento mais simples",
+      "à posição superior decorrente de sua rigidez e do procedimento especial de alteração",
+      "à maior extensão textual da Constituição",
+      "à aprovação popular de todas as leis",
+      "à impossibilidade de interpretação judicial"
+    ],
+    "answer": 1,
+    "explanation": "A rigidez constitucional confere supremacia formal, pois a alteração da Constituição exige rito mais difícil.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Uma lei anterior à Constituição de 1988 que seja materialmente incompatível com ela é, em regra:",
+    "options": [
+      "declarada inconstitucional originariamente",
+      "considerada não recepcionada pela nova ordem constitucional",
+      "automaticamente convertida em lei complementar",
+      "mantida até revogação expressa pelo Congresso",
+      "recepcionada por ser anterior"
+    ],
+    "answer": 1,
+    "explanation": "A incompatibilidade material com a nova Constituição conduz à não recepção, e não à inconstitucionalidade superveniente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A recepção de norma pré-constitucional depende, em essência:",
+    "options": [
+      "de compatibilidade material com a nova Constituição",
+      "de aprovação novamente pelo Congresso",
+      "de confirmação por decreto presidencial",
+      "de compatibilidade formal com o processo legislativo atual, necessariamente",
+      "de decisão individual do Senado"
+    ],
+    "answer": 0,
+    "explanation": "A recepção considera a compatibilidade material da norma anterior com a nova Constituição; a forma legislativa pode ser requalificada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Se uma norma anterior à Constituição é materialmente compatível com a nova ordem, mas foi editada sob forma legislativa diferente da atualmente exigida:",
+    "options": [
+      "nunca pode ser recepcionada",
+      "pode ser recepcionada, com a natureza normativa compatível com o novo sistema",
+      "transforma-se automaticamente em emenda constitucional",
+      "depende sempre de nova votação",
+      "perde eficácia até regulamentação"
+    ],
+    "answer": 1,
+    "explanation": "A recepção não exige identidade formal com o processo legislativo atual, podendo haver recepção com status adequado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A pirâmide normativa é uma representação didática que indica:",
+    "options": [
+      "a superioridade de toda norma mais antiga",
+      "a relação de fundamento de validade e subordinação entre normas",
+      "que atos administrativos podem revogar leis",
+      "que todas as normas possuem a mesma posição",
+      "que a Constituição depende de decreto para produzir efeitos"
+    ],
+    "answer": 1,
+    "explanation": "A imagem da pirâmide ilustra a estrutura escalonada do ordenamento, com normas inferiores submetidas às superiores.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A competência para editar um decreto regulamentar deve decorrer:",
+    "options": [
+      "de autorização constitucional ou legal e dos limites da competência do Executivo",
+      "de decisão judicial em qualquer caso",
+      "de iniciativa popular obrigatória",
+      "de aprovação por três quintos do Congresso",
+      "de autorização do Tribunal de Contas"
+    ],
+    "answer": 0,
+    "explanation": "O poder regulamentar decorre da Constituição e deve respeitar a lei e a competência administrativa.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "O princípio da legalidade impede que um ato normativo infralegal:",
+    "options": [
+      "organize a execução da lei dentro dos limites permitidos",
+      "crie obrigação ou restrição sem fundamento jurídico suficiente e em contrariedade à lei",
+      "detalhe procedimentos técnicos autorizados",
+      "discipline o funcionamento interno do órgão",
+      "estabeleça rotinas administrativas compatíveis com a lei"
+    ],
+    "answer": 1,
+    "explanation": "Atos infralegais não podem exceder o poder regulamentar nem contrariar a lei que lhes serve de fundamento.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Quando uma emenda constitucional observa o procedimento do art. 60, mas tende a abolir cláusula pétrea:",
+    "options": [
+      "é válida por ter seguido o rito formal",
+      "padece de inconstitucionalidade material, pois o poder reformador tem limites",
+      "revoga automaticamente a cláusula protegida",
+      "é válida se aprovada por unanimidade",
+      "depende apenas de sanção presidencial"
+    ],
+    "answer": 1,
+    "explanation": "O poder reformador é limitado materialmente e não pode deliberar proposta tendente a abolir as matérias protegidas pelo art. 60, § 4º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Na estrutura normativa brasileira, a Constituição Federal ocupa posição:",
+    "options": [
+      "inferior às leis complementares",
+      "superior às demais normas do ordenamento, servindo de parâmetro de validade",
+      "equivalente às leis ordinárias",
+      "subordinada aos decretos presidenciais",
+      "inferior aos tratados comuns"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição é o fundamento de validade das normas infraconstitucionais, que devem ser compatíveis com ela.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Uma lei ordinária que contrarie disposição constitucional pode ser:",
+    "options": [
+      "considerada inválida por inconstitucionalidade, mediante controle próprio",
+      "revogada automaticamente por decreto",
+      "mantida por ser posterior",
+      "validada por ato administrativo",
+      "considerada emenda constitucional"
+    ],
+    "answer": 0,
+    "explanation": "A lei infraconstitucional deve respeitar a Constituição; a incompatibilidade pode levar ao reconhecimento de sua inconstitucionalidade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A relação entre lei complementar e lei ordinária é corretamente descrita como:",
+    "options": [
+      "a lei complementar é sempre hierarquicamente superior à lei ordinária em qualquer matéria",
+      "não há hierarquia geral entre elas; distinguem-se sobretudo pela matéria reservada e pelo quórum de aprovação",
+      "a lei ordinária pode revogar qualquer lei complementar",
+      "a lei complementar depende de sanção do STF",
+      "a lei ordinária exige quórum de maioria absoluta"
+    ],
+    "answer": 1,
+    "explanation": "A distinção central decorre da reserva material e do processo legislativo, não de uma superioridade hierárquica abstrata em toda matéria.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Tratados internacionais de direitos humanos aprovados em cada Casa do Congresso, em dois turnos, por três quintos dos votos:",
+    "options": [
+      "equivalem às leis ordinárias",
+      "são equivalentes às emendas constitucionais",
+      "têm sempre status de lei complementar",
+      "prevalecem sobre a Constituição",
+      "não integram o direito interno"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, § 3º, confere equivalência às emendas constitucionais aos tratados que seguem esse rito.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Segundo a orientação do STF, tratados internacionais de direitos humanos incorporados sem o rito do art. 5º, § 3º, possuem, em regra:",
+    "options": [
+      "status supralegal, abaixo da Constituição e acima da legislação ordinária",
+      "status idêntico ao de emenda constitucional",
+      "status inferior a decretos regulamentares",
+      "força apenas moral, sem efeito jurídico",
+      "hierarquia superior à Constituição"
+    ],
+    "answer": 0,
+    "explanation": "A jurisprudência do STF reconhece caráter supralegal aos tratados de direitos humanos aprovados pelo rito ordinário.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Decretos regulamentares, em relação às leis que regulamentam:",
+    "options": [
+      "podem inovar livremente na ordem jurídica e contrariar a lei",
+      "devem permanecer subordinados à lei, destinando-se a viabilizar sua fiel execução",
+      "podem revogar leis ordinárias",
+      "possuem força equivalente a emenda constitucional",
+      "dispensam fundamento legal"
+    ],
+    "answer": 1,
+    "explanation": "O regulamento executivo não pode ultrapassar os limites legais nem criar obrigações sem fundamento normativo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Uma resolução administrativa não pode validamente:",
+    "options": [
+      "detalhar procedimentos internos dentro da competência do órgão",
+      "contrariar lei ou Constituição sob o argumento de especialidade",
+      "organizar rotinas administrativas autorizadas",
+      "disciplinar matéria interna dentro dos limites legais",
+      "dar execução a norma superior"
+    ],
+    "answer": 1,
+    "explanation": "Atos infralegais devem respeitar as normas superiores e não podem inovar contra a lei ou a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A expressão supremacia formal da Constituição está relacionada:",
+    "options": [
+      "ao fato de a Constituição ser alterável por procedimento mais simples",
+      "à posição superior decorrente de sua rigidez e do procedimento especial de alteração",
+      "à maior extensão textual da Constituição",
+      "à aprovação popular de todas as leis",
+      "à impossibilidade de interpretação judicial"
+    ],
+    "answer": 1,
+    "explanation": "A rigidez constitucional confere supremacia formal, pois a alteração da Constituição exige rito mais difícil.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Uma lei anterior à Constituição de 1988 que seja materialmente incompatível com ela é, em regra:",
+    "options": [
+      "declarada inconstitucional originariamente",
+      "considerada não recepcionada pela nova ordem constitucional",
+      "automaticamente convertida em lei complementar",
+      "mantida até revogação expressa pelo Congresso",
+      "recepcionada por ser anterior"
+    ],
+    "answer": 1,
+    "explanation": "A incompatibilidade material com a nova Constituição conduz à não recepção, e não à inconstitucionalidade superveniente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A recepção de norma pré-constitucional depende, em essência:",
+    "options": [
+      "de compatibilidade material com a nova Constituição",
+      "de aprovação novamente pelo Congresso",
+      "de confirmação por decreto presidencial",
+      "de compatibilidade formal com o processo legislativo atual, necessariamente",
+      "de decisão individual do Senado"
+    ],
+    "answer": 0,
+    "explanation": "A recepção considera a compatibilidade material da norma anterior com a nova Constituição; a forma legislativa pode ser requalificada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Se uma norma anterior à Constituição é materialmente compatível com a nova ordem, mas foi editada sob forma legislativa diferente da atualmente exigida:",
+    "options": [
+      "nunca pode ser recepcionada",
+      "pode ser recepcionada, com a natureza normativa compatível com o novo sistema",
+      "transforma-se automaticamente em emenda constitucional",
+      "depende sempre de nova votação",
+      "perde eficácia até regulamentação"
+    ],
+    "answer": 1,
+    "explanation": "A recepção não exige identidade formal com o processo legislativo atual, podendo haver recepção com status adequado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A pirâmide normativa é uma representação didática que indica:",
+    "options": [
+      "a superioridade de toda norma mais antiga",
+      "a relação de fundamento de validade e subordinação entre normas",
+      "que atos administrativos podem revogar leis",
+      "que todas as normas possuem a mesma posição",
+      "que a Constituição depende de decreto para produzir efeitos"
+    ],
+    "answer": 1,
+    "explanation": "A imagem da pirâmide ilustra a estrutura escalonada do ordenamento, com normas inferiores submetidas às superiores.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "A competência para editar um decreto regulamentar deve decorrer:",
+    "options": [
+      "de autorização constitucional ou legal e dos limites da competência do Executivo",
+      "de decisão judicial em qualquer caso",
+      "de iniciativa popular obrigatória",
+      "de aprovação por três quintos do Congresso",
+      "de autorização do Tribunal de Contas"
+    ],
+    "answer": 0,
+    "explanation": "O poder regulamentar decorre da Constituição e deve respeitar a lei e a competência administrativa.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "O princípio da legalidade impede que um ato normativo infralegal:",
+    "options": [
+      "organize a execução da lei dentro dos limites permitidos",
+      "crie obrigação ou restrição sem fundamento jurídico suficiente e em contrariedade à lei",
+      "detalhe procedimentos técnicos autorizados",
+      "discipline o funcionamento interno do órgão",
+      "estabeleça rotinas administrativas compatíveis com a lei"
+    ],
+    "answer": 1,
+    "explanation": "Atos infralegais não podem exceder o poder regulamentar nem contrariar a lei que lhes serve de fundamento.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-hierarquia-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Hierarquia das normas jurídicas",
+    "statement": "Quando uma emenda constitucional observa o procedimento do art. 60, mas tende a abolir cláusula pétrea:",
+    "options": [
+      "é válida por ter seguido o rito formal",
+      "padece de inconstitucionalidade material, pois o poder reformador tem limites",
+      "revoga automaticamente a cláusula protegida",
+      "é válida se aprovada por unanimidade",
+      "depende apenas de sanção presidencial"
+    ],
+    "answer": 1,
+    "explanation": "O poder reformador é limitado materialmente e não pode deliberar proposta tendente a abolir as matérias protegidas pelo art. 60, § 4º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "Constituem fundamentos da República Federativa do Brasil, conforme o art. 1º:",
+    "options": [
+      "soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político",
+      "desenvolvimento nacional, erradicação da pobreza e prevalência dos direitos humanos",
+      "independência nacional, defesa da paz e solução pacífica dos conflitos",
+      "legalidade, impessoalidade, moralidade, publicidade e eficiência",
+      "livre concorrência, propriedade privada e defesa do consumidor"
+    ],
+    "answer": 0,
+    "explanation": "O art. 1º enumera cinco fundamentos da República: soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A forma de Estado adotada pela Constituição brasileira é:",
+    "options": [
+      "unitária",
+      "federativa",
+      "confederativa",
+      "monárquica",
+      "regional, sem autonomia dos entes"
+    ],
+    "answer": 1,
+    "explanation": "A República Federativa do Brasil é formada pela união indissolúvel dos Estados, Municípios e Distrito Federal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A forma de governo brasileira é:",
+    "options": [
+      "monarquia constitucional",
+      "república",
+      "parlamentarismo obrigatório",
+      "confederação",
+      "diretório"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição define o Brasil como República, forma de governo caracterizada, entre outros elementos, por eletividade e temporariedade dos mandatos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "O princípio democrático expresso no parágrafo único do art. 1º estabelece que:",
+    "options": [
+      "todo poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição",
+      "todo poder pertence exclusivamente ao Congresso Nacional",
+      "a soberania popular é exercida apenas por plebiscitos",
+      "o povo não pode participar diretamente das decisões políticas",
+      "o exercício do poder é atribuído aos órgãos judiciais"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição consagra a soberania popular exercida por representação e também por mecanismos diretos previstos no texto constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "São objetivos fundamentais da República Federativa do Brasil:",
+    "options": [
+      "construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e reduzir desigualdades; e promover o bem de todos",
+      "assegurar a independência nacional e a igualdade entre os Estados",
+      "conceder asilo político e solucionar conflitos pela paz",
+      "defender a concorrência e a propriedade privada exclusivamente",
+      "organizar os Poderes e instituir tributos"
+    ],
+    "answer": 0,
+    "explanation": "O art. 3º enumera quatro objetivos fundamentais, distintos dos fundamentos do art. 1º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A prevalência dos direitos humanos é princípio que rege o Brasil:",
+    "options": [
+      "nas relações internacionais",
+      "na organização interna dos municípios exclusivamente",
+      "na elaboração de decretos regulamentares",
+      "na repartição de competências tributárias",
+      "na escolha dos membros do Poder Judiciário"
+    ],
+    "answer": 0,
+    "explanation": "A prevalência dos direitos humanos integra os princípios constitucionais que regem as relações internacionais brasileiras.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A independência nacional, a não intervenção e a igualdade entre os Estados são:",
+    "options": [
+      "fundamentos do art. 1º",
+      "princípios que regem as relações internacionais do Brasil, previstos no art. 4º",
+      "objetivos fundamentais do art. 3º",
+      "princípios exclusivos da Administração Pública",
+      "cláusulas de competência municipal"
+    ],
+    "answer": 1,
+    "explanation": "Esses princípios estão no art. 4º, que disciplina a atuação do Brasil nas relações internacionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "O pluralismo político, como fundamento da República, pressupõe:",
+    "options": [
+      "a existência de partido político único",
+      "a convivência de diferentes ideias, correntes políticas e formas legítimas de participação",
+      "a proibição de divergência ideológica",
+      "a submissão dos partidos ao Poder Judiciário em suas posições políticas",
+      "a exclusão de minorias do debate público"
+    ],
+    "answer": 1,
+    "explanation": "O pluralismo político protege a diversidade de ideias e a participação de diferentes correntes na vida democrática.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A dignidade da pessoa humana, como fundamento constitucional:",
+    "options": [
+      "é princípio sem força jurídica, de caráter apenas simbólico",
+      "orienta a interpretação e aplicação do ordenamento e a proteção da pessoa",
+      "aplica-se somente a brasileiros natos",
+      "pode ser afastada por ato administrativo",
+      "restringe-se às relações de trabalho"
+    ],
+    "answer": 1,
+    "explanation": "A dignidade é fundamento da República e parâmetro interpretativo relevante para direitos e deveres constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A solução pacífica dos conflitos e a defesa da paz são:",
+    "options": [
+      "princípios das relações internacionais do Brasil",
+      "fundamentos da organização municipal",
+      "regras de processo legislativo",
+      "objetivos exclusivos da política econômica",
+      "competências privativas do Senado"
+    ],
+    "answer": 0,
+    "explanation": "O art. 4º inclui a defesa da paz e a solução pacífica dos conflitos entre os princípios internacionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A concessão de asilo político está prevista na Constituição como:",
+    "options": [
+      "fundamento da República",
+      "princípio que rege as relações internacionais",
+      "objetivo fundamental do art. 3º",
+      "direito político exclusivo de brasileiros",
+      "competência legislativa municipal"
+    ],
+    "answer": 1,
+    "explanation": "A concessão de asilo político consta expressamente do rol do art. 4º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A erradicação da pobreza e da marginalização e a redução das desigualdades sociais e regionais são:",
+    "options": [
+      "fundamentos da República",
+      "objetivos fundamentais da República",
+      "princípios das relações internacionais",
+      "regras de organização dos Poderes",
+      "direitos políticos individuais"
+    ],
+    "answer": 1,
+    "explanation": "Essas finalidades integram o art. 3º, III, como objetivos fundamentais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A República Federativa do Brasil busca a integração econômica, política, social e cultural dos povos da América Latina, visando:",
+    "options": [
+      "à formação de uma comunidade latino-americana de nações",
+      "à criação de um Estado unitário continental",
+      "à substituição da soberania nacional por autoridade estrangeira",
+      "à extinção das fronteiras constitucionais",
+      "à adoção obrigatória de moeda única"
+    ],
+    "answer": 0,
+    "explanation": "O parágrafo único do art. 4º estabelece esse objetivo de integração latino-americana.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A cidadania, prevista no art. 1º, como fundamento da República, relaciona-se:",
+    "options": [
+      "à participação do indivíduo na vida política e à titularidade de direitos e deveres na comunidade estatal",
+      "somente à nacionalidade originária",
+      "exclusivamente ao direito de votar aos 18 anos",
+      "à ocupação de cargo público efetivo",
+      "à dispensa de cumprimento das leis"
+    ],
+    "answer": 0,
+    "explanation": "Cidadania envolve participação política e exercício de direitos e deveres, não se limitando ao voto.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A vedação constitucional de discriminações arbitrárias e a promoção do bem de todos sem preconceitos relacionam-se especialmente:",
+    "options": [
+      "ao objetivo fundamental previsto no art. 3º, IV",
+      "ao fundamento da soberania",
+      "à competência exclusiva do Senado",
+      "ao princípio da separação dos Poderes",
+      "à regra de iniciativa de emenda constitucional"
+    ],
+    "answer": 0,
+    "explanation": "O art. 3º, IV, estabelece como objetivo promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e outras formas de discriminação.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "Constituem fundamentos da República Federativa do Brasil, conforme o art. 1º:",
+    "options": [
+      "soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político",
+      "desenvolvimento nacional, erradicação da pobreza e prevalência dos direitos humanos",
+      "independência nacional, defesa da paz e solução pacífica dos conflitos",
+      "legalidade, impessoalidade, moralidade, publicidade e eficiência",
+      "livre concorrência, propriedade privada e defesa do consumidor"
+    ],
+    "answer": 0,
+    "explanation": "O art. 1º enumera cinco fundamentos da República: soberania, cidadania, dignidade, valores sociais do trabalho e da livre iniciativa e pluralismo político.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A forma de Estado adotada pela Constituição brasileira é:",
+    "options": [
+      "unitária",
+      "federativa",
+      "confederativa",
+      "monárquica",
+      "regional, sem autonomia dos entes"
+    ],
+    "answer": 1,
+    "explanation": "A República Federativa do Brasil é formada pela união indissolúvel dos Estados, Municípios e Distrito Federal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A forma de governo brasileira é:",
+    "options": [
+      "monarquia constitucional",
+      "república",
+      "parlamentarismo obrigatório",
+      "confederação",
+      "diretório"
+    ],
+    "answer": 1,
+    "explanation": "A Constituição define o Brasil como República, forma de governo caracterizada, entre outros elementos, por eletividade e temporariedade dos mandatos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "O princípio democrático expresso no parágrafo único do art. 1º estabelece que:",
+    "options": [
+      "todo poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição",
+      "todo poder pertence exclusivamente ao Congresso Nacional",
+      "a soberania popular é exercida apenas por plebiscitos",
+      "o povo não pode participar diretamente das decisões políticas",
+      "o exercício do poder é atribuído aos órgãos judiciais"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição consagra a soberania popular exercida por representação e também por mecanismos diretos previstos no texto constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "São objetivos fundamentais da República Federativa do Brasil:",
+    "options": [
+      "construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e reduzir desigualdades; e promover o bem de todos",
+      "assegurar a independência nacional e a igualdade entre os Estados",
+      "conceder asilo político e solucionar conflitos pela paz",
+      "defender a concorrência e a propriedade privada exclusivamente",
+      "organizar os Poderes e instituir tributos"
+    ],
+    "answer": 0,
+    "explanation": "O art. 3º enumera quatro objetivos fundamentais, distintos dos fundamentos do art. 1º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A prevalência dos direitos humanos é princípio que rege o Brasil:",
+    "options": [
+      "nas relações internacionais",
+      "na organização interna dos municípios exclusivamente",
+      "na elaboração de decretos regulamentares",
+      "na repartição de competências tributárias",
+      "na escolha dos membros do Poder Judiciário"
+    ],
+    "answer": 0,
+    "explanation": "A prevalência dos direitos humanos integra os princípios constitucionais que regem as relações internacionais brasileiras.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A independência nacional, a não intervenção e a igualdade entre os Estados são:",
+    "options": [
+      "fundamentos do art. 1º",
+      "princípios que regem as relações internacionais do Brasil, previstos no art. 4º",
+      "objetivos fundamentais do art. 3º",
+      "princípios exclusivos da Administração Pública",
+      "cláusulas de competência municipal"
+    ],
+    "answer": 1,
+    "explanation": "Esses princípios estão no art. 4º, que disciplina a atuação do Brasil nas relações internacionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "O pluralismo político, como fundamento da República, pressupõe:",
+    "options": [
+      "a existência de partido político único",
+      "a convivência de diferentes ideias, correntes políticas e formas legítimas de participação",
+      "a proibição de divergência ideológica",
+      "a submissão dos partidos ao Poder Judiciário em suas posições políticas",
+      "a exclusão de minorias do debate público"
+    ],
+    "answer": 1,
+    "explanation": "O pluralismo político protege a diversidade de ideias e a participação de diferentes correntes na vida democrática.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A dignidade da pessoa humana, como fundamento constitucional:",
+    "options": [
+      "é princípio sem força jurídica, de caráter apenas simbólico",
+      "orienta a interpretação e aplicação do ordenamento e a proteção da pessoa",
+      "aplica-se somente a brasileiros natos",
+      "pode ser afastada por ato administrativo",
+      "restringe-se às relações de trabalho"
+    ],
+    "answer": 1,
+    "explanation": "A dignidade é fundamento da República e parâmetro interpretativo relevante para direitos e deveres constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A solução pacífica dos conflitos e a defesa da paz são:",
+    "options": [
+      "princípios das relações internacionais do Brasil",
+      "fundamentos da organização municipal",
+      "regras de processo legislativo",
+      "objetivos exclusivos da política econômica",
+      "competências privativas do Senado"
+    ],
+    "answer": 0,
+    "explanation": "O art. 4º inclui a defesa da paz e a solução pacífica dos conflitos entre os princípios internacionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A concessão de asilo político está prevista na Constituição como:",
+    "options": [
+      "fundamento da República",
+      "princípio que rege as relações internacionais",
+      "objetivo fundamental do art. 3º",
+      "direito político exclusivo de brasileiros",
+      "competência legislativa municipal"
+    ],
+    "answer": 1,
+    "explanation": "A concessão de asilo político consta expressamente do rol do art. 4º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A erradicação da pobreza e da marginalização e a redução das desigualdades sociais e regionais são:",
+    "options": [
+      "fundamentos da República",
+      "objetivos fundamentais da República",
+      "princípios das relações internacionais",
+      "regras de organização dos Poderes",
+      "direitos políticos individuais"
+    ],
+    "answer": 1,
+    "explanation": "Essas finalidades integram o art. 3º, III, como objetivos fundamentais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A República Federativa do Brasil busca a integração econômica, política, social e cultural dos povos da América Latina, visando:",
+    "options": [
+      "à formação de uma comunidade latino-americana de nações",
+      "à criação de um Estado unitário continental",
+      "à substituição da soberania nacional por autoridade estrangeira",
+      "à extinção das fronteiras constitucionais",
+      "à adoção obrigatória de moeda única"
+    ],
+    "answer": 0,
+    "explanation": "O parágrafo único do art. 4º estabelece esse objetivo de integração latino-americana.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A cidadania, prevista no art. 1º, como fundamento da República, relaciona-se:",
+    "options": [
+      "à participação do indivíduo na vida política e à titularidade de direitos e deveres na comunidade estatal",
+      "somente à nacionalidade originária",
+      "exclusivamente ao direito de votar aos 18 anos",
+      "à ocupação de cargo público efetivo",
+      "à dispensa de cumprimento das leis"
+    ],
+    "answer": 0,
+    "explanation": "Cidadania envolve participação política e exercício de direitos e deveres, não se limitando ao voto.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-fundamentais-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Dos princípios fundamentais da Constituição da República Federativa do Brasil",
+    "statement": "A vedação constitucional de discriminações arbitrárias e a promoção do bem de todos sem preconceitos relacionam-se especialmente:",
+    "options": [
+      "ao objetivo fundamental previsto no art. 3º, IV",
+      "ao fundamento da soberania",
+      "à competência exclusiva do Senado",
+      "ao princípio da separação dos Poderes",
+      "à regra de iniciativa de emenda constitucional"
+    ],
+    "answer": 0,
+    "explanation": "O art. 3º, IV, estabelece como objetivo promover o bem de todos, sem preconceitos de origem, raça, sexo, cor, idade e outras formas de discriminação.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
   }
 ]
