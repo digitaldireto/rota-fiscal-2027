@@ -7138,5 +7138,1535 @@
     "answer": 0,
     "explanation": "A binomial modela sucessos em n ensaios independentes de Bernoulli com probabilidade constante.",
     "origin": "Questão autoral · Raciocínio Lógico e Estatística · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "São elementos tradicionalmente apontados como constitutivos do Estado:",
+    "options": [
+      "povo, território e soberania",
+      "governo, moeda e idioma",
+      "população, religião e partido",
+      "território, empresa e mercado",
+      "povo, Constituição escrita e eleições diretas"
+    ],
+    "answer": 0,
+    "explanation": "A formulação clássica identifica povo, território e poder soberano como elementos do Estado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A soberania caracteriza-se, em sua dimensão interna, como:",
+    "options": [
+      "poder supremo dentro da ordem estatal",
+      "subordinação do Estado a qualquer município",
+      "competência exclusiva do Poder Judiciário",
+      "ausência de autoridade política",
+      "poder limitado à administração tributária"
+    ],
+    "answer": 0,
+    "explanation": "Internamente, soberania representa a autoridade suprema do Estado sobre seu território e sua população.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A diferença entre Estado e governo consiste em que:",
+    "options": [
+      "o Estado é a estrutura política permanente; o governo é o conjunto de órgãos e agentes que exerce temporariamente a direção política",
+      "Estado e governo são expressões sempre sinônimas",
+      "o governo possui território e o Estado não",
+      "o Estado muda a cada eleição e o governo é permanente",
+      "o governo é elemento geográfico do Estado"
+    ],
+    "answer": 0,
+    "explanation": "O Estado é a organização política institucional; governos são exercidos por titulares temporários.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A forma de Estado adotada pelo Brasil é:",
+    "options": [
+      "federação",
+      "confederação",
+      "Estado unitário",
+      "monarquia composta",
+      "protetorado"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição de 1988 estabelece a República Federativa do Brasil, formada pela união indissolúvel dos entes federativos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "Na federação brasileira, a autonomia dos entes federados compreende:",
+    "options": [
+      "auto-organização, autogoverno, autoadministração e competências próprias, nos limites constitucionais",
+      "soberania internacional independente",
+      "direito de secessão unilateral",
+      "poder de descumprir a Constituição Federal",
+      "competência ilimitada para criar tribunais superiores"
+    ],
+    "answer": 0,
+    "explanation": "Os entes federados são autônomos, mas não soberanos, e exercem competências constitucionalmente delimitadas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A soberania popular, nos termos constitucionais, é exercida:",
+    "options": [
+      "pelo sufrágio universal e pelo voto direto e secreto, além dos instrumentos de democracia direta previstos na Constituição",
+      "exclusivamente por decisões judiciais",
+      "somente por representantes do Poder Executivo",
+      "apenas por plebiscitos, sem eleições",
+      "por delegação permanente às Forças Armadas"
+    ],
+    "answer": 0,
+    "explanation": "O art. 14 prevê sufrágio e voto, além de plebiscito, referendo e iniciativa popular.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A forma republicana de governo relaciona-se, entre outros aspectos, à:",
+    "options": [
+      "eletividade, temporariedade dos mandatos e responsabilidade dos governantes",
+      "hereditariedade vitalícia do chefe de Estado",
+      "ausência de responsabilização política",
+      "transmissão automática do cargo aos descendentes",
+      "concentração permanente do poder em uma pessoa"
+    ],
+    "answer": 0,
+    "explanation": "A República contrapõe-se à monarquia hereditária e envolve mandato temporário e responsabilidade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "O princípio democrático pressupõe:",
+    "options": [
+      "participação popular direta ou por representantes legitimamente eleitos",
+      "exclusão dos cidadãos das decisões políticas",
+      "governo sem legitimidade eleitoral",
+      "concentração de todas as funções em um órgão",
+      "supressão do pluralismo político"
+    ],
+    "answer": 0,
+    "explanation": "A democracia admite participação direta e representativa, com pluralismo e legitimidade popular.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "O território estatal corresponde:",
+    "options": [
+      "ao espaço geográfico sobre o qual o Estado exerce sua autoridade",
+      "apenas à área urbana da capital",
+      "ao conjunto de cidadãos residentes no exterior",
+      "à extensão de sua economia",
+      "ao espaço ocupado exclusivamente pelos órgãos públicos"
+    ],
+    "answer": 0,
+    "explanation": "O território delimita o âmbito espacial de exercício do poder estatal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A distinção entre população e povo, em sentido jurídico-político, é que:",
+    "options": [
+      "povo corresponde ao vínculo jurídico-político de nacionalidade; população abrange as pessoas presentes no território",
+      "população é sempre sinônimo de eleitorado",
+      "povo inclui apenas estrangeiros residentes",
+      "população exclui nacionais ausentes",
+      "povo é elemento exclusivamente econômico"
+    ],
+    "answer": 0,
+    "explanation": "Povo é conceito jurídico ligado à nacionalidade; população é conceito demográfico.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "O Estado de Direito caracteriza-se pela:",
+    "options": [
+      "submissão do poder público à Constituição e às leis",
+      "possibilidade de atuação estatal sem limites jurídicos",
+      "supremacia pessoal do governante sobre o ordenamento",
+      "ausência de controle dos atos administrativos",
+      "inexistência de direitos fundamentais"
+    ],
+    "answer": 0,
+    "explanation": "No Estado de Direito, o exercício do poder está juridicamente limitado e sujeito a controle.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A finalidade do Estado, em uma perspectiva constitucional democrática, inclui:",
+    "options": [
+      "promover o bem comum e assegurar direitos, dentro dos limites constitucionais",
+      "garantir interesses privados de governantes",
+      "eliminar a participação política",
+      "substituir todas as organizações sociais",
+      "exercer poder sem prestação de contas"
+    ],
+    "answer": 0,
+    "explanation": "A atuação estatal deve orientar-se pelos objetivos constitucionais e pela proteção dos direitos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A federação distingue-se da confederação porque:",
+    "options": [
+      "na federação, os entes não possuem direito unilateral de secessão e integram um Estado soberano",
+      "na federação, cada ente é soberano internacionalmente",
+      "na confederação, há necessariamente Constituição única com competências rígidas",
+      "na federação, os entes não possuem autonomia",
+      "a confederação é sempre um Estado unitário"
+    ],
+    "answer": 0,
+    "explanation": "A federação constitui um único Estado soberano; a confederação resulta de associação de Estados soberanos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A nacionalidade é relevante para a Teoria do Estado porque:",
+    "options": [
+      "estabelece vínculo jurídico-político entre a pessoa e o Estado",
+      "define exclusivamente o domicílio civil",
+      "determina o território nacional",
+      "substitui o conceito de soberania",
+      "é sinônimo de residência temporária"
+    ],
+    "answer": 0,
+    "explanation": "A nacionalidade cria vínculo jurídico-político que integra a pessoa ao povo do Estado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "O pluralismo político, como fundamento da República, implica:",
+    "options": [
+      "reconhecimento da diversidade de ideias, partidos e correntes políticas",
+      "imposição de partido único",
+      "proibição de oposição política",
+      "uniformidade ideológica obrigatória",
+      "eliminação da liberdade de associação"
+    ],
+    "answer": 0,
+    "explanation": "O pluralismo protege a diversidade política e a convivência de diferentes projetos e ideias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "São elementos tradicionalmente apontados como constitutivos do Estado:",
+    "options": [
+      "povo, território e soberania",
+      "governo, moeda e idioma",
+      "população, religião e partido",
+      "território, empresa e mercado",
+      "povo, Constituição escrita e eleições diretas"
+    ],
+    "answer": 0,
+    "explanation": "A formulação clássica identifica povo, território e poder soberano como elementos do Estado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A soberania caracteriza-se, em sua dimensão interna, como:",
+    "options": [
+      "poder supremo dentro da ordem estatal",
+      "subordinação do Estado a qualquer município",
+      "competência exclusiva do Poder Judiciário",
+      "ausência de autoridade política",
+      "poder limitado à administração tributária"
+    ],
+    "answer": 0,
+    "explanation": "Internamente, soberania representa a autoridade suprema do Estado sobre seu território e sua população.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A diferença entre Estado e governo consiste em que:",
+    "options": [
+      "o Estado é a estrutura política permanente; o governo é o conjunto de órgãos e agentes que exerce temporariamente a direção política",
+      "Estado e governo são expressões sempre sinônimas",
+      "o governo possui território e o Estado não",
+      "o Estado muda a cada eleição e o governo é permanente",
+      "o governo é elemento geográfico do Estado"
+    ],
+    "answer": 0,
+    "explanation": "O Estado é a organização política institucional; governos são exercidos por titulares temporários.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A forma de Estado adotada pelo Brasil é:",
+    "options": [
+      "federação",
+      "confederação",
+      "Estado unitário",
+      "monarquia composta",
+      "protetorado"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição de 1988 estabelece a República Federativa do Brasil, formada pela união indissolúvel dos entes federativos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "Na federação brasileira, a autonomia dos entes federados compreende:",
+    "options": [
+      "auto-organização, autogoverno, autoadministração e competências próprias, nos limites constitucionais",
+      "soberania internacional independente",
+      "direito de secessão unilateral",
+      "poder de descumprir a Constituição Federal",
+      "competência ilimitada para criar tribunais superiores"
+    ],
+    "answer": 0,
+    "explanation": "Os entes federados são autônomos, mas não soberanos, e exercem competências constitucionalmente delimitadas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A soberania popular, nos termos constitucionais, é exercida:",
+    "options": [
+      "pelo sufrágio universal e pelo voto direto e secreto, além dos instrumentos de democracia direta previstos na Constituição",
+      "exclusivamente por decisões judiciais",
+      "somente por representantes do Poder Executivo",
+      "apenas por plebiscitos, sem eleições",
+      "por delegação permanente às Forças Armadas"
+    ],
+    "answer": 0,
+    "explanation": "O art. 14 prevê sufrágio e voto, além de plebiscito, referendo e iniciativa popular.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A forma republicana de governo relaciona-se, entre outros aspectos, à:",
+    "options": [
+      "eletividade, temporariedade dos mandatos e responsabilidade dos governantes",
+      "hereditariedade vitalícia do chefe de Estado",
+      "ausência de responsabilização política",
+      "transmissão automática do cargo aos descendentes",
+      "concentração permanente do poder em uma pessoa"
+    ],
+    "answer": 0,
+    "explanation": "A República contrapõe-se à monarquia hereditária e envolve mandato temporário e responsabilidade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "O princípio democrático pressupõe:",
+    "options": [
+      "participação popular direta ou por representantes legitimamente eleitos",
+      "exclusão dos cidadãos das decisões políticas",
+      "governo sem legitimidade eleitoral",
+      "concentração de todas as funções em um órgão",
+      "supressão do pluralismo político"
+    ],
+    "answer": 0,
+    "explanation": "A democracia admite participação direta e representativa, com pluralismo e legitimidade popular.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "O território estatal corresponde:",
+    "options": [
+      "ao espaço geográfico sobre o qual o Estado exerce sua autoridade",
+      "apenas à área urbana da capital",
+      "ao conjunto de cidadãos residentes no exterior",
+      "à extensão de sua economia",
+      "ao espaço ocupado exclusivamente pelos órgãos públicos"
+    ],
+    "answer": 0,
+    "explanation": "O território delimita o âmbito espacial de exercício do poder estatal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A distinção entre população e povo, em sentido jurídico-político, é que:",
+    "options": [
+      "povo corresponde ao vínculo jurídico-político de nacionalidade; população abrange as pessoas presentes no território",
+      "população é sempre sinônimo de eleitorado",
+      "povo inclui apenas estrangeiros residentes",
+      "população exclui nacionais ausentes",
+      "povo é elemento exclusivamente econômico"
+    ],
+    "answer": 0,
+    "explanation": "Povo é conceito jurídico ligado à nacionalidade; população é conceito demográfico.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "O Estado de Direito caracteriza-se pela:",
+    "options": [
+      "submissão do poder público à Constituição e às leis",
+      "possibilidade de atuação estatal sem limites jurídicos",
+      "supremacia pessoal do governante sobre o ordenamento",
+      "ausência de controle dos atos administrativos",
+      "inexistência de direitos fundamentais"
+    ],
+    "answer": 0,
+    "explanation": "No Estado de Direito, o exercício do poder está juridicamente limitado e sujeito a controle.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A finalidade do Estado, em uma perspectiva constitucional democrática, inclui:",
+    "options": [
+      "promover o bem comum e assegurar direitos, dentro dos limites constitucionais",
+      "garantir interesses privados de governantes",
+      "eliminar a participação política",
+      "substituir todas as organizações sociais",
+      "exercer poder sem prestação de contas"
+    ],
+    "answer": 0,
+    "explanation": "A atuação estatal deve orientar-se pelos objetivos constitucionais e pela proteção dos direitos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A federação distingue-se da confederação porque:",
+    "options": [
+      "na federação, os entes não possuem direito unilateral de secessão e integram um Estado soberano",
+      "na federação, cada ente é soberano internacionalmente",
+      "na confederação, há necessariamente Constituição única com competências rígidas",
+      "na federação, os entes não possuem autonomia",
+      "a confederação é sempre um Estado unitário"
+    ],
+    "answer": 0,
+    "explanation": "A federação constitui um único Estado soberano; a confederação resulta de associação de Estados soberanos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "A nacionalidade é relevante para a Teoria do Estado porque:",
+    "options": [
+      "estabelece vínculo jurídico-político entre a pessoa e o Estado",
+      "define exclusivamente o domicílio civil",
+      "determina o território nacional",
+      "substitui o conceito de soberania",
+      "é sinônimo de residência temporária"
+    ],
+    "answer": 0,
+    "explanation": "A nacionalidade cria vínculo jurídico-político que integra a pessoa ao povo do Estado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-tge-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria Geral do Estado",
+    "statement": "O pluralismo político, como fundamento da República, implica:",
+    "options": [
+      "reconhecimento da diversidade de ideias, partidos e correntes políticas",
+      "imposição de partido único",
+      "proibição de oposição política",
+      "uniformidade ideológica obrigatória",
+      "eliminação da liberdade de associação"
+    ],
+    "answer": 0,
+    "explanation": "O pluralismo protege a diversidade política e a convivência de diferentes projetos e ideias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A separação de Poderes prevista na Constituição brasileira estabelece:",
+    "options": [
+      "Legislativo, Executivo e Judiciário independentes e harmônicos entre si",
+      "subordinação do Judiciário ao Executivo",
+      "supremacia hierárquica do Legislativo sobre os demais",
+      "concentração das funções estatais no Presidente",
+      "independência absoluta sem mecanismos de controle"
+    ],
+    "answer": 0,
+    "explanation": "O art. 2º estabelece independência e harmonia entre os Poderes da União.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A função típica do Poder Legislativo federal é:",
+    "options": [
+      "legislar e fiscalizar",
+      "administrar políticas públicas e julgar crimes comuns",
+      "julgar definitivamente todas as causas",
+      "executar diretamente o orçamento de cada município",
+      "exercer exclusivamente a jurisdição constitucional"
+    ],
+    "answer": 0,
+    "explanation": "Legislar e fiscalizar são funções típicas do Congresso Nacional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A função típica do Poder Executivo é:",
+    "options": [
+      "administrar e executar políticas públicas",
+      "editar sentenças judiciais",
+      "julgar definitivamente conflitos privados",
+      "exercer controle abstrato de constitucionalidade como função típica",
+      "aprovar emendas constitucionais sozinho"
+    ],
+    "answer": 0,
+    "explanation": "A função administrativa e de governo é típica do Executivo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A função típica do Poder Judiciário consiste em:",
+    "options": [
+      "exercer jurisdição, solucionando conflitos com força de decisão estatal",
+      "elaborar leis em caráter geral como função principal",
+      "executar políticas públicas como atividade típica",
+      "fiscalizar contas do Executivo em substituição ao Legislativo",
+      "nomear todos os agentes políticos"
+    ],
+    "answer": 0,
+    "explanation": "A jurisdição é a função típica do Judiciário.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "O sistema de freios e contrapesos busca:",
+    "options": [
+      "evitar abusos mediante mecanismos recíprocos de controle entre os Poderes",
+      "eliminar a autonomia dos Poderes",
+      "concentrar decisões em um único órgão",
+      "impedir qualquer cooperação institucional",
+      "substituir a Constituição por acordos políticos"
+    ],
+    "answer": 0,
+    "explanation": "Os controles recíprocos limitam o exercício abusivo do poder e preservam o equilíbrio institucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "O veto presidencial a projeto de lei aprovado pelo Congresso é exemplo de:",
+    "options": [
+      "mecanismo de controle recíproco no processo legislativo",
+      "exercício de jurisdição",
+      "função exclusiva do Poder Judiciário",
+      "poder constituinte originário",
+      "competência legislativa municipal"
+    ],
+    "answer": 0,
+    "explanation": "O veto integra o processo legislativo e permite participação do Executivo na formação da lei.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "O Congresso Nacional exerce controle externo da administração pública federal com auxílio:",
+    "options": [
+      "do Tribunal de Contas da União",
+      "do Supremo Tribunal Federal",
+      "da Advocacia-Geral da União",
+      "do Conselho Nacional do Ministério Público",
+      "do Banco Central"
+    ],
+    "answer": 0,
+    "explanation": "O art. 71 atribui ao TCU o auxílio ao Congresso no controle externo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A possibilidade de o Poder Executivo editar medidas provisórias demonstra:",
+    "options": [
+      "exercício de função normativa atípica, nas hipóteses constitucionais",
+      "transferência definitiva da função legislativa",
+      "subordinação do Congresso ao Presidente",
+      "exercício de função jurisdicional",
+      "poder ilimitado para legislar sobre qualquer matéria"
+    ],
+    "answer": 0,
+    "explanation": "A edição de medidas provisórias é atribuição normativa excepcional do Executivo, sujeita a requisitos e controle parlamentar.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "Quando o Senado Federal processa e julga determinadas autoridades por crimes de responsabilidade, exerce função:",
+    "options": [
+      "jurisdicional atípica",
+      "administrativa típica",
+      "legislativa ordinária",
+      "executiva",
+      "consultiva"
+    ],
+    "answer": 0,
+    "explanation": "O julgamento político-jurídico pelo Senado é exemplo de função atípica.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A independência entre os Poderes significa que:",
+    "options": [
+      "cada Poder possui competências próprias e não está hierarquicamente subordinado aos demais",
+      "cada Poder pode descumprir decisões constitucionais",
+      "não existem controles recíprocos",
+      "um Poder pode extinguir outro livremente",
+      "os Poderes não podem cooperar"
+    ],
+    "answer": 0,
+    "explanation": "Independência afasta subordinação hierárquica, mas não elimina controles e colaboração constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A harmonia entre os Poderes pressupõe:",
+    "options": [
+      "cooperação institucional e respeito às competências constitucionais",
+      "ausência de divergências políticas",
+      "renúncia à autonomia funcional",
+      "subordinação do Legislativo ao Judiciário",
+      "identidade de funções entre os órgãos"
+    ],
+    "answer": 0,
+    "explanation": "Harmonia envolve convivência institucional e respeito aos limites constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "O controle de constitucionalidade exercido pelo Judiciário é exemplo de:",
+    "options": [
+      "mecanismo de proteção da supremacia da Constituição",
+      "função administrativa típica",
+      "atividade de elaboração de orçamento",
+      "poder de revisão de decisões eleitorais por conveniência",
+      "competência exclusiva do Executivo"
+    ],
+    "answer": 0,
+    "explanation": "A jurisdição constitucional permite afastar normas incompatíveis com a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União é exercida pelo Congresso Nacional mediante:",
+    "options": [
+      "controle externo, com auxílio do TCU",
+      "controle exclusivo do Presidente",
+      "controle exclusivo do STF",
+      "controle dos municípios sem participação federal",
+      "controle privado por empresas contratadas"
+    ],
+    "answer": 0,
+    "explanation": "O controle externo é atribuído ao Congresso, com auxílio técnico do Tribunal de Contas da União.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A escolha de ministros de tribunais superiores pelo Presidente, observados os requisitos constitucionais e a participação do Senado quando prevista, exemplifica:",
+    "options": [
+      "interação entre Poderes no sistema de freios e contrapesos",
+      "subordinação do Judiciário ao Executivo",
+      "transferência da jurisdição ao Legislativo",
+      "poder constituinte derivado",
+      "ausência de controle político"
+    ],
+    "answer": 0,
+    "explanation": "O procedimento envolve competências compartilhadas entre Executivo e Legislativo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A vedação de delegação de atribuições entre Poderes deve ser compreendida:",
+    "options": [
+      "como regra de preservação da separação funcional, ressalvadas hipóteses constitucionais",
+      "como proibição absoluta de qualquer função atípica",
+      "como autorização para delegação ilimitada",
+      "como regra aplicável apenas aos municípios",
+      "como norma sem relação com a separação de Poderes"
+    ],
+    "answer": 0,
+    "explanation": "A separação é regra, mas a própria Constituição prevê funções atípicas e mecanismos específicos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A separação de Poderes prevista na Constituição brasileira estabelece:",
+    "options": [
+      "Legislativo, Executivo e Judiciário independentes e harmônicos entre si",
+      "subordinação do Judiciário ao Executivo",
+      "supremacia hierárquica do Legislativo sobre os demais",
+      "concentração das funções estatais no Presidente",
+      "independência absoluta sem mecanismos de controle"
+    ],
+    "answer": 0,
+    "explanation": "O art. 2º estabelece independência e harmonia entre os Poderes da União.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A função típica do Poder Legislativo federal é:",
+    "options": [
+      "legislar e fiscalizar",
+      "administrar políticas públicas e julgar crimes comuns",
+      "julgar definitivamente todas as causas",
+      "executar diretamente o orçamento de cada município",
+      "exercer exclusivamente a jurisdição constitucional"
+    ],
+    "answer": 0,
+    "explanation": "Legislar e fiscalizar são funções típicas do Congresso Nacional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A função típica do Poder Executivo é:",
+    "options": [
+      "administrar e executar políticas públicas",
+      "editar sentenças judiciais",
+      "julgar definitivamente conflitos privados",
+      "exercer controle abstrato de constitucionalidade como função típica",
+      "aprovar emendas constitucionais sozinho"
+    ],
+    "answer": 0,
+    "explanation": "A função administrativa e de governo é típica do Executivo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A função típica do Poder Judiciário consiste em:",
+    "options": [
+      "exercer jurisdição, solucionando conflitos com força de decisão estatal",
+      "elaborar leis em caráter geral como função principal",
+      "executar políticas públicas como atividade típica",
+      "fiscalizar contas do Executivo em substituição ao Legislativo",
+      "nomear todos os agentes políticos"
+    ],
+    "answer": 0,
+    "explanation": "A jurisdição é a função típica do Judiciário.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "O sistema de freios e contrapesos busca:",
+    "options": [
+      "evitar abusos mediante mecanismos recíprocos de controle entre os Poderes",
+      "eliminar a autonomia dos Poderes",
+      "concentrar decisões em um único órgão",
+      "impedir qualquer cooperação institucional",
+      "substituir a Constituição por acordos políticos"
+    ],
+    "answer": 0,
+    "explanation": "Os controles recíprocos limitam o exercício abusivo do poder e preservam o equilíbrio institucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "O veto presidencial a projeto de lei aprovado pelo Congresso é exemplo de:",
+    "options": [
+      "mecanismo de controle recíproco no processo legislativo",
+      "exercício de jurisdição",
+      "função exclusiva do Poder Judiciário",
+      "poder constituinte originário",
+      "competência legislativa municipal"
+    ],
+    "answer": 0,
+    "explanation": "O veto integra o processo legislativo e permite participação do Executivo na formação da lei.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "O Congresso Nacional exerce controle externo da administração pública federal com auxílio:",
+    "options": [
+      "do Tribunal de Contas da União",
+      "do Supremo Tribunal Federal",
+      "da Advocacia-Geral da União",
+      "do Conselho Nacional do Ministério Público",
+      "do Banco Central"
+    ],
+    "answer": 0,
+    "explanation": "O art. 71 atribui ao TCU o auxílio ao Congresso no controle externo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A possibilidade de o Poder Executivo editar medidas provisórias demonstra:",
+    "options": [
+      "exercício de função normativa atípica, nas hipóteses constitucionais",
+      "transferência definitiva da função legislativa",
+      "subordinação do Congresso ao Presidente",
+      "exercício de função jurisdicional",
+      "poder ilimitado para legislar sobre qualquer matéria"
+    ],
+    "answer": 0,
+    "explanation": "A edição de medidas provisórias é atribuição normativa excepcional do Executivo, sujeita a requisitos e controle parlamentar.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "Quando o Senado Federal processa e julga determinadas autoridades por crimes de responsabilidade, exerce função:",
+    "options": [
+      "jurisdicional atípica",
+      "administrativa típica",
+      "legislativa ordinária",
+      "executiva",
+      "consultiva"
+    ],
+    "answer": 0,
+    "explanation": "O julgamento político-jurídico pelo Senado é exemplo de função atípica.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A independência entre os Poderes significa que:",
+    "options": [
+      "cada Poder possui competências próprias e não está hierarquicamente subordinado aos demais",
+      "cada Poder pode descumprir decisões constitucionais",
+      "não existem controles recíprocos",
+      "um Poder pode extinguir outro livremente",
+      "os Poderes não podem cooperar"
+    ],
+    "answer": 0,
+    "explanation": "Independência afasta subordinação hierárquica, mas não elimina controles e colaboração constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A harmonia entre os Poderes pressupõe:",
+    "options": [
+      "cooperação institucional e respeito às competências constitucionais",
+      "ausência de divergências políticas",
+      "renúncia à autonomia funcional",
+      "subordinação do Legislativo ao Judiciário",
+      "identidade de funções entre os órgãos"
+    ],
+    "answer": 0,
+    "explanation": "Harmonia envolve convivência institucional e respeito aos limites constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "O controle de constitucionalidade exercido pelo Judiciário é exemplo de:",
+    "options": [
+      "mecanismo de proteção da supremacia da Constituição",
+      "função administrativa típica",
+      "atividade de elaboração de orçamento",
+      "poder de revisão de decisões eleitorais por conveniência",
+      "competência exclusiva do Executivo"
+    ],
+    "answer": 0,
+    "explanation": "A jurisdição constitucional permite afastar normas incompatíveis com a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União é exercida pelo Congresso Nacional mediante:",
+    "options": [
+      "controle externo, com auxílio do TCU",
+      "controle exclusivo do Presidente",
+      "controle exclusivo do STF",
+      "controle dos municípios sem participação federal",
+      "controle privado por empresas contratadas"
+    ],
+    "answer": 0,
+    "explanation": "O controle externo é atribuído ao Congresso, com auxílio técnico do Tribunal de Contas da União.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A escolha de ministros de tribunais superiores pelo Presidente, observados os requisitos constitucionais e a participação do Senado quando prevista, exemplifica:",
+    "options": [
+      "interação entre Poderes no sistema de freios e contrapesos",
+      "subordinação do Judiciário ao Executivo",
+      "transferência da jurisdição ao Legislativo",
+      "poder constituinte derivado",
+      "ausência de controle político"
+    ],
+    "answer": 0,
+    "explanation": "O procedimento envolve competências compartilhadas entre Executivo e Legislativo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderes-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os Poderes do Estado e as respectivas funções",
+    "statement": "A vedação de delegação de atribuições entre Poderes deve ser compreendida:",
+    "options": [
+      "como regra de preservação da separação funcional, ressalvadas hipóteses constitucionais",
+      "como proibição absoluta de qualquer função atípica",
+      "como autorização para delegação ilimitada",
+      "como regra aplicável apenas aos municípios",
+      "como norma sem relação com a separação de Poderes"
+    ],
+    "answer": 0,
+    "explanation": "A separação é regra, mas a própria Constituição prevê funções atípicas e mecanismos específicos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Constituição, em sentido jurídico, é:",
+    "options": [
+      "norma fundamental que organiza o Estado, estrutura o poder e estabelece direitos e garantias",
+      "lei ordinária que regula apenas a administração",
+      "ato administrativo editado pelo chefe do Executivo",
+      "conjunto de decisões judiciais sem força normativa",
+      "documento restrito à organização municipal"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição estrutura o Estado, distribui competências e consagra direitos fundamentais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Quanto à forma, a Constituição brasileira de 1988 é classificada como:",
+    "options": [
+      "escrita",
+      "costumeira",
+      "consuetudinária não codificada",
+      "flexível exclusivamente",
+      "histórica não promulgada"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição de 1988 está sistematizada em texto escrito e solene.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Quanto à origem, a Constituição de 1988 é:",
+    "options": [
+      "promulgada",
+      "outorgada",
+      "cesarista",
+      "pactuada por monarca",
+      "costumeira"
+    ],
+    "answer": 0,
+    "explanation": "Foi elaborada por Assembleia Nacional Constituinte, com legitimidade democrática, sendo promulgada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Quanto à estabilidade, a Constituição brasileira é classificada como:",
+    "options": [
+      "rígida",
+      "flexível",
+      "imutável em todas as disposições",
+      "costumeira",
+      "semirrígida por regra geral"
+    ],
+    "answer": 0,
+    "explanation": "A alteração constitucional exige procedimento mais dificultoso do que o das leis ordinárias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "O preâmbulo da Constituição:",
+    "options": [
+      "apresenta valores e propósitos, mas não possui força normativa autônoma equivalente às normas constitucionais",
+      "é cláusula pétrea expressa",
+      "pode criar competências não previstas no texto",
+      "substitui o dispositivo constitucional",
+      "tem hierarquia superior aos direitos fundamentais"
+    ],
+    "answer": 0,
+    "explanation": "O preâmbulo possui relevância interpretativa, mas não tem força normativa autônoma como os dispositivos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A supremacia formal da Constituição rígida decorre:",
+    "options": [
+      "do procedimento especial e mais dificultoso de alteração constitucional",
+      "da quantidade de artigos do texto",
+      "da aprovação por maioria simples em qualquer lei",
+      "da edição de decretos pelo Executivo",
+      "da ausência de controle judicial"
+    ],
+    "answer": 0,
+    "explanation": "A rigidez confere posição hierárquica superior às normas constitucionais no plano formal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "O poder constituinte originário caracteriza-se, na doutrina clássica, por ser:",
+    "options": [
+      "inicial, autônomo e juridicamente ilimitado em relação à ordem anterior",
+      "derivado e condicionado pela Constituição anterior",
+      "subordinado às leis ordinárias",
+      "exercido exclusivamente pelo Judiciário",
+      "temporário e limitado por emendas futuras"
+    ],
+    "answer": 0,
+    "explanation": "O poder originário inaugura nova ordem jurídica e não se subordina juridicamente à ordem anterior.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A interpretação constitucional deve considerar:",
+    "options": [
+      "unidade da Constituição, concordância prática e máxima efetividade, entre outros princípios",
+      "apenas o sentido isolado de uma palavra",
+      "exclusivamente a vontade de um agente político",
+      "a prevalência automática da lei ordinária",
+      "a impossibilidade de ponderar normas"
+    ],
+    "answer": 0,
+    "explanation": "A hermenêutica constitucional utiliza princípios interpretativos para harmonizar normas e maximizar sua eficácia.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Uma Constituição analítica caracteriza-se por:",
+    "options": [
+      "disciplinar extensa variedade de matérias em seu texto",
+      "tratar exclusivamente da organização dos Poderes",
+      "ser necessariamente não escrita",
+      "não conter direitos fundamentais",
+      "ser sempre flexível"
+    ],
+    "answer": 0,
+    "explanation": "Constituições analíticas detalham ampla gama de assuntos, além da estrutura básica do Estado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Uma Constituição dogmática é elaborada:",
+    "options": [
+      "em determinado momento histórico, a partir de ideias e princípios sistematizados",
+      "gradualmente por costumes imemoriais",
+      "exclusivamente por decisões judiciais",
+      "sem texto ou sistematização",
+      "por repetição de práticas administrativas"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição dogmática resulta de elaboração consciente e sistemática em um momento histórico.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A Constituição material considera:",
+    "options": [
+      "as normas que tratam de matérias essencialmente constitucionais, independentemente da forma",
+      "somente os dispositivos inseridos em documento escrito",
+      "apenas regras de processo legislativo",
+      "todas as leis ordinárias sem distinção",
+      "exclusivamente normas tributárias"
+    ],
+    "answer": 0,
+    "explanation": "O critério material considera o conteúdo: organização do Estado, poder e direitos fundamentais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A Constituição formal identifica normas constitucionais:",
+    "options": [
+      "pela forma e pelo procedimento de inclusão no texto constitucional",
+      "somente pela relevância política do conteúdo",
+      "pela origem em decretos administrativos",
+      "pela aprovação em lei municipal",
+      "pela aplicação exclusiva em processos judiciais"
+    ],
+    "answer": 0,
+    "explanation": "No critério formal, é constitucional a norma inserida no texto pelo procedimento constituinte, independentemente do conteúdo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "O princípio da unidade da Constituição orienta o intérprete a:",
+    "options": [
+      "interpretar as normas constitucionais como parte de um sistema coerente",
+      "considerar cada artigo isoladamente e sem harmonização",
+      "sempre invalidar a norma mais recente",
+      "dar preferência automática à norma infraconstitucional",
+      "ignorar conflitos aparentes"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição deve ser interpretada como conjunto integrado, buscando harmonização entre suas disposições.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A força normativa da Constituição significa que:",
+    "options": [
+      "suas disposições possuem eficácia jurídica e orientam concretamente a atuação estatal e social",
+      "o texto constitucional é mera recomendação política",
+      "somente leis ordinárias produzem efeitos jurídicos",
+      "a Constituição não vincula o legislador",
+      "os direitos fundamentais dependem sempre de lei para existir"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição é norma jurídica vinculante, não simples programa político sem eficácia.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "O método sistemático de interpretação constitucional consiste em:",
+    "options": [
+      "compreender o dispositivo em relação às demais normas e princípios do sistema",
+      "analisar apenas a origem etimológica de uma palavra",
+      "desconsiderar o contexto constitucional",
+      "substituir o texto por preferências pessoais",
+      "aplicar somente precedentes estrangeiros"
+    ],
+    "answer": 0,
+    "explanation": "A interpretação sistemática considera a relação do dispositivo com o conjunto constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Constituição, em sentido jurídico, é:",
+    "options": [
+      "norma fundamental que organiza o Estado, estrutura o poder e estabelece direitos e garantias",
+      "lei ordinária que regula apenas a administração",
+      "ato administrativo editado pelo chefe do Executivo",
+      "conjunto de decisões judiciais sem força normativa",
+      "documento restrito à organização municipal"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição estrutura o Estado, distribui competências e consagra direitos fundamentais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Quanto à forma, a Constituição brasileira de 1988 é classificada como:",
+    "options": [
+      "escrita",
+      "costumeira",
+      "consuetudinária não codificada",
+      "flexível exclusivamente",
+      "histórica não promulgada"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição de 1988 está sistematizada em texto escrito e solene.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Quanto à origem, a Constituição de 1988 é:",
+    "options": [
+      "promulgada",
+      "outorgada",
+      "cesarista",
+      "pactuada por monarca",
+      "costumeira"
+    ],
+    "answer": 0,
+    "explanation": "Foi elaborada por Assembleia Nacional Constituinte, com legitimidade democrática, sendo promulgada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Quanto à estabilidade, a Constituição brasileira é classificada como:",
+    "options": [
+      "rígida",
+      "flexível",
+      "imutável em todas as disposições",
+      "costumeira",
+      "semirrígida por regra geral"
+    ],
+    "answer": 0,
+    "explanation": "A alteração constitucional exige procedimento mais dificultoso do que o das leis ordinárias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "O preâmbulo da Constituição:",
+    "options": [
+      "apresenta valores e propósitos, mas não possui força normativa autônoma equivalente às normas constitucionais",
+      "é cláusula pétrea expressa",
+      "pode criar competências não previstas no texto",
+      "substitui o dispositivo constitucional",
+      "tem hierarquia superior aos direitos fundamentais"
+    ],
+    "answer": 0,
+    "explanation": "O preâmbulo possui relevância interpretativa, mas não tem força normativa autônoma como os dispositivos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A supremacia formal da Constituição rígida decorre:",
+    "options": [
+      "do procedimento especial e mais dificultoso de alteração constitucional",
+      "da quantidade de artigos do texto",
+      "da aprovação por maioria simples em qualquer lei",
+      "da edição de decretos pelo Executivo",
+      "da ausência de controle judicial"
+    ],
+    "answer": 0,
+    "explanation": "A rigidez confere posição hierárquica superior às normas constitucionais no plano formal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "O poder constituinte originário caracteriza-se, na doutrina clássica, por ser:",
+    "options": [
+      "inicial, autônomo e juridicamente ilimitado em relação à ordem anterior",
+      "derivado e condicionado pela Constituição anterior",
+      "subordinado às leis ordinárias",
+      "exercido exclusivamente pelo Judiciário",
+      "temporário e limitado por emendas futuras"
+    ],
+    "answer": 0,
+    "explanation": "O poder originário inaugura nova ordem jurídica e não se subordina juridicamente à ordem anterior.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A interpretação constitucional deve considerar:",
+    "options": [
+      "unidade da Constituição, concordância prática e máxima efetividade, entre outros princípios",
+      "apenas o sentido isolado de uma palavra",
+      "exclusivamente a vontade de um agente político",
+      "a prevalência automática da lei ordinária",
+      "a impossibilidade de ponderar normas"
+    ],
+    "answer": 0,
+    "explanation": "A hermenêutica constitucional utiliza princípios interpretativos para harmonizar normas e maximizar sua eficácia.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Uma Constituição analítica caracteriza-se por:",
+    "options": [
+      "disciplinar extensa variedade de matérias em seu texto",
+      "tratar exclusivamente da organização dos Poderes",
+      "ser necessariamente não escrita",
+      "não conter direitos fundamentais",
+      "ser sempre flexível"
+    ],
+    "answer": 0,
+    "explanation": "Constituições analíticas detalham ampla gama de assuntos, além da estrutura básica do Estado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "Uma Constituição dogmática é elaborada:",
+    "options": [
+      "em determinado momento histórico, a partir de ideias e princípios sistematizados",
+      "gradualmente por costumes imemoriais",
+      "exclusivamente por decisões judiciais",
+      "sem texto ou sistematização",
+      "por repetição de práticas administrativas"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição dogmática resulta de elaboração consciente e sistemática em um momento histórico.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A Constituição material considera:",
+    "options": [
+      "as normas que tratam de matérias essencialmente constitucionais, independentemente da forma",
+      "somente os dispositivos inseridos em documento escrito",
+      "apenas regras de processo legislativo",
+      "todas as leis ordinárias sem distinção",
+      "exclusivamente normas tributárias"
+    ],
+    "answer": 0,
+    "explanation": "O critério material considera o conteúdo: organização do Estado, poder e direitos fundamentais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A Constituição formal identifica normas constitucionais:",
+    "options": [
+      "pela forma e pelo procedimento de inclusão no texto constitucional",
+      "somente pela relevância política do conteúdo",
+      "pela origem em decretos administrativos",
+      "pela aprovação em lei municipal",
+      "pela aplicação exclusiva em processos judiciais"
+    ],
+    "answer": 0,
+    "explanation": "No critério formal, é constitucional a norma inserida no texto pelo procedimento constituinte, independentemente do conteúdo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "O princípio da unidade da Constituição orienta o intérprete a:",
+    "options": [
+      "interpretar as normas constitucionais como parte de um sistema coerente",
+      "considerar cada artigo isoladamente e sem harmonização",
+      "sempre invalidar a norma mais recente",
+      "dar preferência automática à norma infraconstitucional",
+      "ignorar conflitos aparentes"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição deve ser interpretada como conjunto integrado, buscando harmonização entre suas disposições.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "A força normativa da Constituição significa que:",
+    "options": [
+      "suas disposições possuem eficácia jurídica e orientam concretamente a atuação estatal e social",
+      "o texto constitucional é mera recomendação política",
+      "somente leis ordinárias produzem efeitos jurídicos",
+      "a Constituição não vincula o legislador",
+      "os direitos fundamentais dependem sempre de lei para existir"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição é norma jurídica vinculante, não simples programa político sem eficácia.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-teoria-const-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Teoria geral da Constituição",
+    "statement": "O método sistemático de interpretação constitucional consiste em:",
+    "options": [
+      "compreender o dispositivo em relação às demais normas e princípios do sistema",
+      "analisar apenas a origem etimológica de uma palavra",
+      "desconsiderar o contexto constitucional",
+      "substituir o texto por preferências pessoais",
+      "aplicar somente precedentes estrangeiros"
+    ],
+    "answer": 0,
+    "explanation": "A interpretação sistemática considera a relação do dispositivo com o conjunto constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
   }
 ]
