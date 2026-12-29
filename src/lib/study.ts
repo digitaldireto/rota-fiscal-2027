@@ -168,11 +168,11 @@ export function createPlan(role: Role, hours: number, days: number, weeks: numbe
   for (let week = 0; week < safeWeeks; week++) {
     for (let dayOfWeek = 0; dayOfWeek < safeDays; dayOfWeek++) {
       const day = week * safeDays + dayOfWeek;
-      const blocks = minutes >= 90 ? 3 : 2;
       const isLastStudyDay = dayOfWeek === safeDays - 1;
       // Reserve 30–60 minutes for a full handwritten answer; with only 30 min/day,
       // alternate the writing practice every other week so it does not consume every final day.
       const isDiscursiveDay = isLastStudyDay && (minutes >= 60 || week % 2 === 1);
+      const blocks = isDiscursiveDay && minutes <= 30 ? 1 : minutes >= 90 ? 3 : 2;
       const writingMinutes = isDiscursiveDay
         ? Math.min(60, Math.max(30, Math.round(minutes * 0.4)))
         : 0;
