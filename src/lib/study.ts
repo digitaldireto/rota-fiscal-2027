@@ -6,7 +6,7 @@ export type Role = "analista" | "auditor";
 export const roleNames = { analista: "Analista-Tributário", auditor: "Auditor-Fiscal" };
 export const EDITAL_URL =
   "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira/edital.pdf/view";
-export const INSCRICAO_URL = "https://conhecimento.fgv.br/concursos/rfb26";
+export const INSCRICAO_URL = "https://portal.conhecimento.fgv.br/?returnUrl=/Home/Inscricoes";
 export type Question = {
   id: string;
   role: string;
