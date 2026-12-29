@@ -11218,5 +11218,515 @@
     "answer": 2,
     "explanation": "A ADI federal não abrange lei municipal diretamente perante a Constituição Federal; permanecem possíveis vias como controle difuso e ADPF, observados seus requisitos.",
     "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A Constituição Federal de 1988 é classificada, quanto à estabilidade, como:",
+    "options": [
+      "imutável",
+      "flexível",
+      "rígida",
+      "semirrígida, porque todas as normas podem ser alteradas por lei ordinária",
+      "costumeira"
+    ],
+    "answer": 2,
+    "explanation": "A Constituição é rígida porque sua alteração exige procedimento mais solene do que o das leis ordinárias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A reforma constitucional ordinária prevista no texto de 1988 ocorre mediante:",
+    "options": [
+      "decreto legislativo",
+      "emenda constitucional, observados os requisitos do art. 60",
+      "lei complementar aprovada por maioria absoluta",
+      "medida provisória",
+      "resolução do STF"
+    ],
+    "answer": 1,
+    "explanation": "A alteração formal da Constituição ocorre por emenda constitucional, segundo o procedimento qualificado do art. 60.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "Podem propor emenda à Constituição Federal:",
+    "options": [
+      "um terço, no mínimo, dos membros da Câmara ou do Senado; o Presidente da República; ou mais da metade das Assembleias Legislativas, manifestando-se cada uma pela maioria relativa de seus membros",
+      "qualquer cidadão por iniciativa popular direta, nos mesmos termos de projeto de lei",
+      "somente o Presidente da República",
+      "o STF, por maioria absoluta",
+      "qualquer governador isoladamente"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, I a III, estabelece essas três hipóteses de iniciativa de proposta de emenda.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A proposta de emenda à Constituição será aprovada se obtiver:",
+    "options": [
+      "maioria simples em sessão conjunta",
+      "maioria absoluta em turno único em cada Casa",
+      "três quintos dos votos dos respectivos membros, em dois turnos, em cada Casa do Congresso Nacional",
+      "dois terços em sessão conjunta",
+      "unanimidade em uma das Casas"
+    ],
+    "answer": 2,
+    "explanation": "O art. 60, § 2º, exige dois turnos em cada Casa e aprovação por três quintos dos respectivos membros.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A emenda constitucional aprovada é promulgada:",
+    "options": [
+      "pelo Presidente da República, após sanção",
+      "pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem",
+      "pelo Supremo Tribunal Federal",
+      "pelo Congresso Nacional em sessão conjunta, com sanção presidencial",
+      "pelo Presidente do Senado, isoladamente"
+    ],
+    "answer": 1,
+    "explanation": "A promulgação cabe às Mesas das duas Casas, conforme o art. 60, § 3º, sem sanção presidencial.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A Constituição não poderá ser emendada durante:",
+    "options": [
+      "recesso parlamentar ordinário",
+      "ano de eleições gerais",
+      "intervenção federal, estado de defesa ou estado de sítio",
+      "vigência de medida provisória",
+      "funcionamento de comissão parlamentar de inquérito"
+    ],
+    "answer": 2,
+    "explanation": "O art. 60, § 1º, prevê limitações circunstanciais durante intervenção federal, estado de defesa e estado de sítio.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A proposta de emenda tendente a abolir a forma federativa de Estado:",
+    "options": [
+      "pode ser aprovada se alcançar unanimidade",
+      "é vedada por constituir limitação material expressa ao poder de reforma",
+      "depende de plebiscito para ser válida",
+      "pode ser aprovada por lei complementar",
+      "é permitida durante estado de defesa"
+    ],
+    "answer": 1,
+    "explanation": "A forma federativa integra o rol de cláusulas pétreas do art. 60, § 4º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "Também constitui cláusula pétrea expressa:",
+    "options": [
+      "a organização atual dos ministérios",
+      "o voto direto, secreto, universal e periódico",
+      "o número atual de deputados federais",
+      "a forma de cálculo de todo tributo",
+      "a estrutura administrativa de cada município"
+    ],
+    "answer": 1,
+    "explanation": "O art. 60, § 4º, protege o voto direto, secreto, universal e periódico.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A proposta de emenda rejeitada ou havida por prejudicada:",
+    "options": [
+      "pode ser reapresentada na mesma sessão legislativa por outro legitimado",
+      "não pode ser objeto de nova proposta na mesma sessão legislativa",
+      "transforma-se automaticamente em lei ordinária",
+      "deve ser encaminhada ao STF",
+      "pode ser reapresentada imediatamente mediante maioria simples"
+    ],
+    "answer": 1,
+    "explanation": "O art. 60, § 5º, impede que a matéria de proposta rejeitada ou prejudicada seja objeto de nova proposta na mesma sessão legislativa.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A revisão constitucional prevista no art. 3º do ADCT:",
+    "options": [
+      "é procedimento permanente que pode ser utilizado a cada cinco anos",
+      "foi prevista para ocorrer após cinco anos da promulgação, pelo voto da maioria absoluta dos membros do Congresso Nacional, em sessão unicameral",
+      "exigia aprovação por três quintos em dois turnos em cada Casa",
+      "poderia ser convocada livremente pelo Presidente da República",
+      "permanece aberta para uso sempre que houver consenso parlamentar"
+    ],
+    "answer": 1,
+    "explanation": "O ADCT previu revisão após cinco anos, em sessão unicameral e por maioria absoluta; foi mecanismo excepcional, já realizado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A distinção correta entre reforma e revisão constitucional, no modelo de 1988, é:",
+    "options": [
+      "a reforma ocorre por emendas conforme o art. 60; a revisão foi mecanismo excepcional previsto no ADCT",
+      "a revisão é feita por decreto presidencial e a reforma por lei ordinária",
+      "ambas são procedimentos permanentes idênticos",
+      "a reforma exige plebiscito e a revisão depende de sanção",
+      "a revisão pode abolir cláusulas pétreas, ao contrário da reforma"
+    ],
+    "answer": 0,
+    "explanation": "A reforma é o procedimento ordinário de emenda do art. 60; a revisão do ADCT foi excepcional e temporalmente delimitada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "O poder de reforma constitucional é considerado derivado porque:",
+    "options": [
+      "cria uma ordem jurídica sem qualquer vínculo com a Constituição anterior",
+      "decorre da própria Constituição e deve respeitar os limites por ela impostos",
+      "é exercido exclusivamente pelo povo em assembleia constituinte",
+      "não se submete a limites materiais",
+      "pode alterar a Constituição por lei ordinária"
+    ],
+    "answer": 1,
+    "explanation": "O poder reformador é instituído pela Constituição, condicionado e limitado por ela.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A limitação material ao poder de emenda significa que:",
+    "options": [
+      "nenhum dispositivo constitucional pode ser alterado",
+      "não será objeto de deliberação proposta tendente a abolir as matérias protegidas pelo art. 60, § 4º",
+      "toda emenda depende de consulta popular",
+      "somente direitos sociais são protegidos",
+      "o Congresso não pode modificar regras de organização estatal"
+    ],
+    "answer": 1,
+    "explanation": "A cláusula pétrea impede proposta tendente a abolir as matérias protegidas, sem tornar imutável cada palavra do texto constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "Uma emenda constitucional, após aprovada pelo Congresso, depende de sanção ou veto presidencial?",
+    "options": [
+      "sim, como qualquer lei ordinária",
+      "sim, mas apenas se alterar direitos fundamentais",
+      "não; a promulgação é feita pelas Mesas da Câmara e do Senado",
+      "depende de sanção do Presidente do STF",
+      "depende de referendo popular obrigatório"
+    ],
+    "answer": 2,
+    "explanation": "O processo de emenda não prevê sanção ou veto presidencial; as Mesas das Casas promulgam o texto aprovado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A iniciativa de mais da metade das Assembleias Legislativas para propor emenda exige que:",
+    "options": [
+      "cada Assembleia se manifeste por maioria relativa de seus membros",
+      "todas aprovem por unanimidade",
+      "cada governador encaminhe decreto",
+      "a manifestação ocorra por maioria de dois terços",
+      "a Câmara dos Deputados autorize previamente"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, III, exige manifestação de mais da metade das Assembleias Legislativas, cada uma pela maioria relativa de seus membros.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A Constituição Federal de 1988 é classificada, quanto à estabilidade, como:",
+    "options": [
+      "imutável",
+      "flexível",
+      "rígida",
+      "semirrígida, porque todas as normas podem ser alteradas por lei ordinária",
+      "costumeira"
+    ],
+    "answer": 2,
+    "explanation": "A Constituição é rígida porque sua alteração exige procedimento mais solene do que o das leis ordinárias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A reforma constitucional ordinária prevista no texto de 1988 ocorre mediante:",
+    "options": [
+      "decreto legislativo",
+      "emenda constitucional, observados os requisitos do art. 60",
+      "lei complementar aprovada por maioria absoluta",
+      "medida provisória",
+      "resolução do STF"
+    ],
+    "answer": 1,
+    "explanation": "A alteração formal da Constituição ocorre por emenda constitucional, segundo o procedimento qualificado do art. 60.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "Podem propor emenda à Constituição Federal:",
+    "options": [
+      "um terço, no mínimo, dos membros da Câmara ou do Senado; o Presidente da República; ou mais da metade das Assembleias Legislativas, manifestando-se cada uma pela maioria relativa de seus membros",
+      "qualquer cidadão por iniciativa popular direta, nos mesmos termos de projeto de lei",
+      "somente o Presidente da República",
+      "o STF, por maioria absoluta",
+      "qualquer governador isoladamente"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, I a III, estabelece essas três hipóteses de iniciativa de proposta de emenda.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A proposta de emenda à Constituição será aprovada se obtiver:",
+    "options": [
+      "maioria simples em sessão conjunta",
+      "maioria absoluta em turno único em cada Casa",
+      "três quintos dos votos dos respectivos membros, em dois turnos, em cada Casa do Congresso Nacional",
+      "dois terços em sessão conjunta",
+      "unanimidade em uma das Casas"
+    ],
+    "answer": 2,
+    "explanation": "O art. 60, § 2º, exige dois turnos em cada Casa e aprovação por três quintos dos respectivos membros.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A emenda constitucional aprovada é promulgada:",
+    "options": [
+      "pelo Presidente da República, após sanção",
+      "pelas Mesas da Câmara dos Deputados e do Senado Federal, com o respectivo número de ordem",
+      "pelo Supremo Tribunal Federal",
+      "pelo Congresso Nacional em sessão conjunta, com sanção presidencial",
+      "pelo Presidente do Senado, isoladamente"
+    ],
+    "answer": 1,
+    "explanation": "A promulgação cabe às Mesas das duas Casas, conforme o art. 60, § 3º, sem sanção presidencial.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A Constituição não poderá ser emendada durante:",
+    "options": [
+      "recesso parlamentar ordinário",
+      "ano de eleições gerais",
+      "intervenção federal, estado de defesa ou estado de sítio",
+      "vigência de medida provisória",
+      "funcionamento de comissão parlamentar de inquérito"
+    ],
+    "answer": 2,
+    "explanation": "O art. 60, § 1º, prevê limitações circunstanciais durante intervenção federal, estado de defesa e estado de sítio.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A proposta de emenda tendente a abolir a forma federativa de Estado:",
+    "options": [
+      "pode ser aprovada se alcançar unanimidade",
+      "é vedada por constituir limitação material expressa ao poder de reforma",
+      "depende de plebiscito para ser válida",
+      "pode ser aprovada por lei complementar",
+      "é permitida durante estado de defesa"
+    ],
+    "answer": 1,
+    "explanation": "A forma federativa integra o rol de cláusulas pétreas do art. 60, § 4º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "Também constitui cláusula pétrea expressa:",
+    "options": [
+      "a organização atual dos ministérios",
+      "o voto direto, secreto, universal e periódico",
+      "o número atual de deputados federais",
+      "a forma de cálculo de todo tributo",
+      "a estrutura administrativa de cada município"
+    ],
+    "answer": 1,
+    "explanation": "O art. 60, § 4º, protege o voto direto, secreto, universal e periódico.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A proposta de emenda rejeitada ou havida por prejudicada:",
+    "options": [
+      "pode ser reapresentada na mesma sessão legislativa por outro legitimado",
+      "não pode ser objeto de nova proposta na mesma sessão legislativa",
+      "transforma-se automaticamente em lei ordinária",
+      "deve ser encaminhada ao STF",
+      "pode ser reapresentada imediatamente mediante maioria simples"
+    ],
+    "answer": 1,
+    "explanation": "O art. 60, § 5º, impede que a matéria de proposta rejeitada ou prejudicada seja objeto de nova proposta na mesma sessão legislativa.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A revisão constitucional prevista no art. 3º do ADCT:",
+    "options": [
+      "é procedimento permanente que pode ser utilizado a cada cinco anos",
+      "foi prevista para ocorrer após cinco anos da promulgação, pelo voto da maioria absoluta dos membros do Congresso Nacional, em sessão unicameral",
+      "exigia aprovação por três quintos em dois turnos em cada Casa",
+      "poderia ser convocada livremente pelo Presidente da República",
+      "permanece aberta para uso sempre que houver consenso parlamentar"
+    ],
+    "answer": 1,
+    "explanation": "O ADCT previu revisão após cinco anos, em sessão unicameral e por maioria absoluta; foi mecanismo excepcional, já realizado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A distinção correta entre reforma e revisão constitucional, no modelo de 1988, é:",
+    "options": [
+      "a reforma ocorre por emendas conforme o art. 60; a revisão foi mecanismo excepcional previsto no ADCT",
+      "a revisão é feita por decreto presidencial e a reforma por lei ordinária",
+      "ambas são procedimentos permanentes idênticos",
+      "a reforma exige plebiscito e a revisão depende de sanção",
+      "a revisão pode abolir cláusulas pétreas, ao contrário da reforma"
+    ],
+    "answer": 0,
+    "explanation": "A reforma é o procedimento ordinário de emenda do art. 60; a revisão do ADCT foi excepcional e temporalmente delimitada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "O poder de reforma constitucional é considerado derivado porque:",
+    "options": [
+      "cria uma ordem jurídica sem qualquer vínculo com a Constituição anterior",
+      "decorre da própria Constituição e deve respeitar os limites por ela impostos",
+      "é exercido exclusivamente pelo povo em assembleia constituinte",
+      "não se submete a limites materiais",
+      "pode alterar a Constituição por lei ordinária"
+    ],
+    "answer": 1,
+    "explanation": "O poder reformador é instituído pela Constituição, condicionado e limitado por ela.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A limitação material ao poder de emenda significa que:",
+    "options": [
+      "nenhum dispositivo constitucional pode ser alterado",
+      "não será objeto de deliberação proposta tendente a abolir as matérias protegidas pelo art. 60, § 4º",
+      "toda emenda depende de consulta popular",
+      "somente direitos sociais são protegidos",
+      "o Congresso não pode modificar regras de organização estatal"
+    ],
+    "answer": 1,
+    "explanation": "A cláusula pétrea impede proposta tendente a abolir as matérias protegidas, sem tornar imutável cada palavra do texto constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "Uma emenda constitucional, após aprovada pelo Congresso, depende de sanção ou veto presidencial?",
+    "options": [
+      "sim, como qualquer lei ordinária",
+      "sim, mas apenas se alterar direitos fundamentais",
+      "não; a promulgação é feita pelas Mesas da Câmara e do Senado",
+      "depende de sanção do Presidente do STF",
+      "depende de referendo popular obrigatório"
+    ],
+    "answer": 2,
+    "explanation": "O processo de emenda não prevê sanção ou veto presidencial; as Mesas das Casas promulgam o texto aprovado.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-emenda-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Emenda, reforma e revisão constitucional",
+    "statement": "A iniciativa de mais da metade das Assembleias Legislativas para propor emenda exige que:",
+    "options": [
+      "cada Assembleia se manifeste por maioria relativa de seus membros",
+      "todas aprovem por unanimidade",
+      "cada governador encaminhe decreto",
+      "a manifestação ocorra por maioria de dois terços",
+      "a Câmara dos Deputados autorize previamente"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, III, exige manifestação de mais da metade das Assembleias Legislativas, cada uma pela maioria relativa de seus membros.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
   }
 ]
