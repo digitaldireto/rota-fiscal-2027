@@ -4,6 +4,7 @@ import { BookOpen, ChevronDown, ExternalLink, Search } from "lucide-react";
 import { useStudy } from "@/hooks/use-study";
 import { RolePicker } from "@/components/study-controls";
 import { subjects, EDITAL_URL } from "@/lib/study";
+import { getApostilaGuide, getTopicStudyNotes } from "@/data/apostila-guides";
 export const Route = createFileRoute("/materiais")({
   validateSearch: (s: Record<string, unknown>): { q?: string } =>
     typeof s["q"] === "string" ? { q: s["q"] } : {},
@@ -40,7 +41,7 @@ function Materiais() {
         <span className="section-kicker">APRENDA COM DIREÇÃO</span>
         <h1>Materiais de estudo</h1>
         <p>
-          O programa do edital, organizado para você saber o que estudar e acompanhar cada assunto.
+          Apostilas organizadas por disciplina, com fundamentos, como a FGV cobra, dicas práticas, pegadinhas e revisão.
         </p>
       </div>
       <section className="panel">
@@ -82,7 +83,7 @@ function Materiais() {
           </div>
         </div>
         <p className="helper">
-          Guia de conteúdo programático, não uma apostila teórica. Abra cada disciplina para
+          Abra cada disciplina para
           consultar os tópicos completos do edital e marcar o que já estudou.
         </p>
       </section>
@@ -90,6 +91,7 @@ function Materiais() {
         {list.map((s) => {
           const expanded = open.includes(s.id);
           const read = state.read.filter((k) => k.startsWith(`${state.role}-${s.id}-`)).length;
+          const guide = getApostilaGuide(s.id, state.role);
           return (
             <section key={s.id} className="subject-card">
               <button
@@ -112,6 +114,7 @@ function Materiais() {
                 <div className="subject-content">
                   {s.topics.map((t, i) => {
                     const key = `${state.role}-${s.id}-${i}`;
+                    const notes = getTopicStudyNotes(s.id, t.title, t.content, state.role);
                     return (
                       <details
                         className="topic-detail"
@@ -121,14 +124,13 @@ function Materiais() {
                         <summary>
                           {i + 1}. {t.title}
                         </summary>
-                        <p>{t.content}</p>
-                        <div className="callout">
-                          <strong>Como estudar este assunto</strong>
-                          <br />
-                          Leia a teoria e, quando houver referência legal, consulte o texto da norma
-                          atualizado. Faça um resumo dos conceitos e das exceções. Resolva questões
-                          e revise os erros antes de marcar o assunto como estudado.
+                        <div className="apostila-theory"><b>BASE DO EDITAL</b><p>{notes.overview}</p></div>
+                        <div className="apostila-study-grid">
+                          <section><h4>Como a FGV cobra</h4><ul>{notes.fgv.map((item) => <li key={item}>{item}</li>)}</ul></section>
+                          <section><h4>Dicas para acertar</h4><ul>{notes.tips.map((item) => <li key={item}>{item}</li>)}</ul></section>
+                          <section><h4>Pegadinhas e erros comuns</h4><ul>{notes.traps.map((item) => <li key={item}>{item}</li>)}</ul></section>
                         </div>
+                        <div className="apostila-revision"><strong>Roteiro de revisão</strong><p>{notes.revision}</p></div>
                         <label className="topic-check">
                           <input
                             type="checkbox"
