@@ -1,6 +1,7 @@
 import curriculum from "@/data/curriculum.json";
 import official from "@/data/official-questions.json";
 import concepts from "@/data/concept-questions.json";
+import expandedQuestions from "@/data/question-bank-expansion.json";
 export type Role = "analista" | "auditor";
 export const roleNames = { analista: "Analista-Tributário", auditor: "Auditor-Fiscal" };
 export const EDITAL_URL =
@@ -57,7 +58,7 @@ function numericQuestions(): Question[] {
   }
   return result;
 }
-export const questions: Question[] = [...official, ...concepts, ...numericQuestions()];
+export const questions: Question[] = [...official, ...concepts, ...expandedQuestions, ...numericQuestions()];
 export function availableQuestions(role: Role, subject = "all", topic = "all") {
   return questions.filter(
     (q) =>
