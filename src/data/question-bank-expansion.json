@@ -8668,5 +8668,1535 @@
     "answer": 0,
     "explanation": "A interpretação sistemática considera a relação do dispositivo com o conjunto constitucional.",
     "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A supremacia da Constituição significa que:",
+    "options": [
+      "as normas infraconstitucionais devem ser compatíveis com a Constituição",
+      "leis ordinárias podem afastar normas constitucionais",
+      "decretos possuem hierarquia superior à Constituição",
+      "atos administrativos podem modificar o texto constitucional",
+      "a Constituição depende de lei complementar para produzir efeitos"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição ocupa posição superior no ordenamento e condiciona a validade das normas inferiores.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A incompatibilidade de uma lei com a Constituição pode gerar:",
+    "options": [
+      "declaração de inconstitucionalidade, conforme o sistema de controle",
+      "revogação automática da Constituição",
+      "transformação da lei em emenda constitucional",
+      "validade provisória irrestrita da lei",
+      "competência legislativa do Poder Judiciário"
+    ],
+    "answer": 0,
+    "explanation": "A supremacia constitucional é protegida pelo controle de constitucionalidade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "O controle de constitucionalidade tem como fundamento central:",
+    "options": [
+      "preservar a supremacia e a força normativa da Constituição",
+      "garantir que toda lei seja aprovada por unanimidade",
+      "impedir a atuação do Poder Legislativo",
+      "substituir o processo legislativo",
+      "assegurar a superioridade de decretos"
+    ],
+    "answer": 0,
+    "explanation": "O controle verifica a compatibilidade das normas com a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A rigidez constitucional relaciona-se à supremacia porque:",
+    "options": [
+      "dificulta a alteração do texto constitucional e protege sua posição hierárquica",
+      "permite que qualquer lei altere a Constituição",
+      "elimina a necessidade de controle de constitucionalidade",
+      "torna todas as normas constitucionais imutáveis",
+      "atribui ao Executivo poder de reforma livre"
+    ],
+    "answer": 0,
+    "explanation": "O procedimento especial de reforma distingue a Constituição das leis comuns.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "Uma lei ordinária posterior que contrarie a Constituição:",
+    "options": [
+      "pode ser declarada inconstitucional, não prevalecendo por ser posterior",
+      "revoga automaticamente a norma constitucional anterior",
+      "prevalece pelo critério cronológico",
+      "transforma-se em norma constitucional",
+      "é válida se aprovada por maioria simples"
+    ],
+    "answer": 0,
+    "explanation": "O critério cronológico não permite que lei infraconstitucional derrogue a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A supremacia constitucional vincula:",
+    "options": [
+      "os Poderes Públicos e orienta a interpretação e aplicação do direito",
+      "apenas o Poder Judiciário",
+      "somente os particulares em contratos",
+      "exclusivamente o Congresso Nacional",
+      "apenas os órgãos da administração direta"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição vincula todos os órgãos e agentes estatais, além de irradiar efeitos nas relações jurídicas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "O princípio da interpretação conforme a Constituição permite:",
+    "options": [
+      "preferir, entre interpretações possíveis, aquela compatível com a Constituição, respeitados os limites do texto",
+      "reescrever livremente a lei pelo Judiciário",
+      "validar qualquer norma inconstitucional",
+      "ignorar o sentido possível do texto legal",
+      "afastar a Constituição em favor de decreto"
+    ],
+    "answer": 0,
+    "explanation": "A interpretação conforme preserva a lei quando existe interpretação plausível compatível com a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A supremacia formal da Constituição decorre especialmente:",
+    "options": [
+      "de sua posição hierárquica assegurada por processo constituinte e rigidez",
+      "do número de cidadãos que a aprovaram em plebiscito",
+      "de sua extensão textual",
+      "da existência de leis complementares",
+      "da publicação em diário oficial"
+    ],
+    "answer": 0,
+    "explanation": "A supremacia formal decorre da posição superior e do procedimento diferenciado de elaboração e reforma.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "No ordenamento jurídico, uma norma inferior deve ser:",
+    "options": [
+      "interpretada e aplicada de modo compatível com as normas constitucionais",
+      "aplicada mesmo que contrarie expressamente a Constituição",
+      "considerada superior se for mais recente",
+      "utilizada para restringir direitos sem fundamento constitucional",
+      "tratada como parâmetro de validade da Constituição"
+    ],
+    "answer": 0,
+    "explanation": "A validade e a interpretação das normas inferiores dependem de compatibilidade constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A Constituição funciona como parâmetro de validade:",
+    "options": [
+      "das normas infraconstitucionais",
+      "somente dos atos privados",
+      "apenas dos tratados sem aprovação legislativa",
+      "exclusivamente dos regulamentos municipais",
+      "somente das decisões administrativas"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição é fundamento de validade das demais normas do ordenamento.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A declaração de inconstitucionalidade em regra reconhece:",
+    "options": [
+      "incompatibilidade da norma com a Constituição",
+      "revogação constitucional por lei ordinária",
+      "alteração do poder constituinte originário",
+      "conflito entre duas leis municipais apenas",
+      "a inexistência do processo legislativo"
+    ],
+    "answer": 0,
+    "explanation": "O controle de constitucionalidade examina a validade da norma perante a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "O princípio da supremacia impede que:",
+    "options": [
+      "atos estatais contrariem validamente a Constituição",
+      "o Congresso aprove leis ordinárias",
+      "o Judiciário interprete normas",
+      "o Executivo regulamente leis",
+      "os entes federativos exerçam autonomia constitucional"
+    ],
+    "answer": 0,
+    "explanation": "Nenhum ato estatal pode validamente contrariar a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A Constituição como fundamento de validade do sistema implica que:",
+    "options": [
+      "as normas inferiores retiram dela sua legitimidade jurídica",
+      "a Constituição deriva sua validade de decretos",
+      "as leis ordinárias podem alterar suas cláusulas",
+      "os atos administrativos possuem autonomia normativa ilimitada",
+      "o costume sempre prevalece sobre o texto constitucional"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição ocupa o ápice do sistema e fundamenta a validade das normas inferiores.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A supremacia constitucional também exige que a Administração Pública:",
+    "options": [
+      "atue em conformidade com a Constituição, inclusive com os direitos fundamentais",
+      "obedeça apenas a ordens hierárquicas, mesmo ilegais",
+      "aplique leis sem controle de constitucionalidade",
+      "possa afastar direitos fundamentais por conveniência",
+      "substitua a lei por preferências administrativas"
+    ],
+    "answer": 0,
+    "explanation": "A Administração está diretamente vinculada à Constituição e aos princípios que a regem.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A rigidez constitucional não significa:",
+    "options": [
+      "impossibilidade absoluta de alteração do texto constitucional",
+      "exigência de procedimento mais difícil que o das leis ordinárias",
+      "proteção reforçada da hierarquia constitucional",
+      "existência de limites materiais ao poder de reforma",
+      "necessidade de quórum qualificado para emendas"
+    ],
+    "answer": 0,
+    "explanation": "Constituições rígidas podem ser alteradas, mas por procedimento especial; não são necessariamente imutáveis.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A supremacia da Constituição significa que:",
+    "options": [
+      "as normas infraconstitucionais devem ser compatíveis com a Constituição",
+      "leis ordinárias podem afastar normas constitucionais",
+      "decretos possuem hierarquia superior à Constituição",
+      "atos administrativos podem modificar o texto constitucional",
+      "a Constituição depende de lei complementar para produzir efeitos"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição ocupa posição superior no ordenamento e condiciona a validade das normas inferiores.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A incompatibilidade de uma lei com a Constituição pode gerar:",
+    "options": [
+      "declaração de inconstitucionalidade, conforme o sistema de controle",
+      "revogação automática da Constituição",
+      "transformação da lei em emenda constitucional",
+      "validade provisória irrestrita da lei",
+      "competência legislativa do Poder Judiciário"
+    ],
+    "answer": 0,
+    "explanation": "A supremacia constitucional é protegida pelo controle de constitucionalidade.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "O controle de constitucionalidade tem como fundamento central:",
+    "options": [
+      "preservar a supremacia e a força normativa da Constituição",
+      "garantir que toda lei seja aprovada por unanimidade",
+      "impedir a atuação do Poder Legislativo",
+      "substituir o processo legislativo",
+      "assegurar a superioridade de decretos"
+    ],
+    "answer": 0,
+    "explanation": "O controle verifica a compatibilidade das normas com a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A rigidez constitucional relaciona-se à supremacia porque:",
+    "options": [
+      "dificulta a alteração do texto constitucional e protege sua posição hierárquica",
+      "permite que qualquer lei altere a Constituição",
+      "elimina a necessidade de controle de constitucionalidade",
+      "torna todas as normas constitucionais imutáveis",
+      "atribui ao Executivo poder de reforma livre"
+    ],
+    "answer": 0,
+    "explanation": "O procedimento especial de reforma distingue a Constituição das leis comuns.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "Uma lei ordinária posterior que contrarie a Constituição:",
+    "options": [
+      "pode ser declarada inconstitucional, não prevalecendo por ser posterior",
+      "revoga automaticamente a norma constitucional anterior",
+      "prevalece pelo critério cronológico",
+      "transforma-se em norma constitucional",
+      "é válida se aprovada por maioria simples"
+    ],
+    "answer": 0,
+    "explanation": "O critério cronológico não permite que lei infraconstitucional derrogue a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A supremacia constitucional vincula:",
+    "options": [
+      "os Poderes Públicos e orienta a interpretação e aplicação do direito",
+      "apenas o Poder Judiciário",
+      "somente os particulares em contratos",
+      "exclusivamente o Congresso Nacional",
+      "apenas os órgãos da administração direta"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição vincula todos os órgãos e agentes estatais, além de irradiar efeitos nas relações jurídicas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "O princípio da interpretação conforme a Constituição permite:",
+    "options": [
+      "preferir, entre interpretações possíveis, aquela compatível com a Constituição, respeitados os limites do texto",
+      "reescrever livremente a lei pelo Judiciário",
+      "validar qualquer norma inconstitucional",
+      "ignorar o sentido possível do texto legal",
+      "afastar a Constituição em favor de decreto"
+    ],
+    "answer": 0,
+    "explanation": "A interpretação conforme preserva a lei quando existe interpretação plausível compatível com a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A supremacia formal da Constituição decorre especialmente:",
+    "options": [
+      "de sua posição hierárquica assegurada por processo constituinte e rigidez",
+      "do número de cidadãos que a aprovaram em plebiscito",
+      "de sua extensão textual",
+      "da existência de leis complementares",
+      "da publicação em diário oficial"
+    ],
+    "answer": 0,
+    "explanation": "A supremacia formal decorre da posição superior e do procedimento diferenciado de elaboração e reforma.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "No ordenamento jurídico, uma norma inferior deve ser:",
+    "options": [
+      "interpretada e aplicada de modo compatível com as normas constitucionais",
+      "aplicada mesmo que contrarie expressamente a Constituição",
+      "considerada superior se for mais recente",
+      "utilizada para restringir direitos sem fundamento constitucional",
+      "tratada como parâmetro de validade da Constituição"
+    ],
+    "answer": 0,
+    "explanation": "A validade e a interpretação das normas inferiores dependem de compatibilidade constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A Constituição funciona como parâmetro de validade:",
+    "options": [
+      "das normas infraconstitucionais",
+      "somente dos atos privados",
+      "apenas dos tratados sem aprovação legislativa",
+      "exclusivamente dos regulamentos municipais",
+      "somente das decisões administrativas"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição é fundamento de validade das demais normas do ordenamento.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A declaração de inconstitucionalidade em regra reconhece:",
+    "options": [
+      "incompatibilidade da norma com a Constituição",
+      "revogação constitucional por lei ordinária",
+      "alteração do poder constituinte originário",
+      "conflito entre duas leis municipais apenas",
+      "a inexistência do processo legislativo"
+    ],
+    "answer": 0,
+    "explanation": "O controle de constitucionalidade examina a validade da norma perante a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "O princípio da supremacia impede que:",
+    "options": [
+      "atos estatais contrariem validamente a Constituição",
+      "o Congresso aprove leis ordinárias",
+      "o Judiciário interprete normas",
+      "o Executivo regulamente leis",
+      "os entes federativos exerçam autonomia constitucional"
+    ],
+    "answer": 0,
+    "explanation": "Nenhum ato estatal pode validamente contrariar a Constituição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A Constituição como fundamento de validade do sistema implica que:",
+    "options": [
+      "as normas inferiores retiram dela sua legitimidade jurídica",
+      "a Constituição deriva sua validade de decretos",
+      "as leis ordinárias podem alterar suas cláusulas",
+      "os atos administrativos possuem autonomia normativa ilimitada",
+      "o costume sempre prevalece sobre o texto constitucional"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição ocupa o ápice do sistema e fundamenta a validade das normas inferiores.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A supremacia constitucional também exige que a Administração Pública:",
+    "options": [
+      "atue em conformidade com a Constituição, inclusive com os direitos fundamentais",
+      "obedeça apenas a ordens hierárquicas, mesmo ilegais",
+      "aplique leis sem controle de constitucionalidade",
+      "possa afastar direitos fundamentais por conveniência",
+      "substitua a lei por preferências administrativas"
+    ],
+    "answer": 0,
+    "explanation": "A Administração está diretamente vinculada à Constituição e aos princípios que a regem.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-supremacia-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Supremacia da Constituição",
+    "statement": "A rigidez constitucional não significa:",
+    "options": [
+      "impossibilidade absoluta de alteração do texto constitucional",
+      "exigência de procedimento mais difícil que o das leis ordinárias",
+      "proteção reforçada da hierarquia constitucional",
+      "existência de limites materiais ao poder de reforma",
+      "necessidade de quórum qualificado para emendas"
+    ],
+    "answer": 0,
+    "explanation": "Constituições rígidas podem ser alteradas, mas por procedimento especial; não são necessariamente imutáveis.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Normas constitucionais de eficácia plena são aquelas que:",
+    "options": [
+      "produzem seus efeitos essenciais desde a entrada em vigor, independentemente de integração legislativa",
+      "dependem sempre de lei complementar para qualquer efeito",
+      "não possuem aplicabilidade jurídica",
+      "admitem restrição livre por decreto",
+      "são meras recomendações políticas"
+    ],
+    "answer": 0,
+    "explanation": "Normas de eficácia plena têm aplicabilidade direta, imediata e integral, conforme a classificação clássica.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Normas de eficácia contida caracterizam-se por:",
+    "options": [
+      "aplicabilidade imediata, mas com possibilidade de restrição nos termos constitucionais",
+      "ausência total de efeitos até lei futura",
+      "impossibilidade de regulamentação",
+      "eficácia exclusivamente programática",
+      "necessidade de emenda para produzir qualquer efeito"
+    ],
+    "answer": 0,
+    "explanation": "Produzem efeitos desde logo, mas podem ter seu alcance restringido por previsão constitucional ou legislação autorizada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Normas de eficácia limitada:",
+    "options": [
+      "dependem de integração normativa para plena produção de determinados efeitos",
+      "não possuem qualquer valor jurídico",
+      "são sempre autoaplicáveis integralmente",
+      "não vinculam o legislador",
+      "podem ser afastadas por ato administrativo"
+    ],
+    "answer": 0,
+    "explanation": "Precisam de complementação normativa para alcançar a plenitude de seus efeitos, embora já produzam efeitos jurídicos mínimos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Uma norma constitucional que estabelece objetivos a serem perseguidos pelo Estado é frequentemente classificada como:",
+    "options": [
+      "programática",
+      "de eficácia plena exclusivamente",
+      "de eficácia contida necessariamente",
+      "norma individual e concreta",
+      "regra administrativa infraconstitucional"
+    ],
+    "answer": 0,
+    "explanation": "Normas programáticas traçam fins e diretrizes para a atuação estatal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A aplicabilidade direta de uma norma significa que:",
+    "options": [
+      "ela pode incidir sem depender de intermediação legislativa para iniciar sua aplicação",
+      "ela só vale após decreto regulamentar",
+      "ela depende de decisão judicial em todos os casos",
+      "ela não produz efeitos jurídicos",
+      "ela se aplica somente a contratos privados"
+    ],
+    "answer": 0,
+    "explanation": "Aplicabilidade direta indica incidência sem necessidade de norma intermediária para sua aplicação inicial.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Uma norma de eficácia limitada pode produzir, antes da lei integradora:",
+    "options": [
+      "efeitos como vincular o legislador e impedir normas incompatíveis com seus comandos",
+      "nenhum efeito jurídico em qualquer hipótese",
+      "apenas efeitos econômicos",
+      "revogação automática de toda legislação",
+      "poder para o Executivo criar crimes"
+    ],
+    "answer": 0,
+    "explanation": "Mesmo sem plena regulamentação, normas limitadas vinculam o poder público e podem servir como parâmetro de controle.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A classificação tradicional das normas quanto à eficácia é associada à doutrina de:",
+    "options": [
+      "José Afonso da Silva",
+      "Hans Kelsen exclusivamente",
+      "Montesquieu",
+      "Rousseau",
+      "John Locke"
+    ],
+    "answer": 0,
+    "explanation": "A classificação em eficácia plena, contida e limitada é tradicionalmente associada a José Afonso da Silva.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A eficácia contida distingue-se da limitada porque:",
+    "options": [
+      "a contida é imediatamente aplicável, enquanto a limitada depende de integração para plena eficácia",
+      "a limitada é sempre imediata e a contida nunca produz efeitos",
+      "ambas não possuem qualquer eficácia",
+      "a contida depende de emenda e a limitada de decreto",
+      "não há distinção doutrinária entre elas"
+    ],
+    "answer": 0,
+    "explanation": "A eficácia contida nasce aplicável e pode ser restringida; a limitada demanda integração para plena eficácia.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A expressão “na forma da lei”, em dispositivo constitucional, pode indicar:",
+    "options": [
+      "necessidade de regulamentação, a depender do conteúdo e da estrutura da norma",
+      "sempre eficácia plena e integral",
+      "ausência de qualquer vinculação jurídica",
+      "revogação automática da norma",
+      "proibição de atuação do legislador"
+    ],
+    "answer": 0,
+    "explanation": "A expressão pode sinalizar necessidade de integração, mas a classificação depende da análise do dispositivo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Normas definidoras de direitos e garantias fundamentais têm, conforme a Constituição:",
+    "options": [
+      "aplicação imediata, sem que isso signifique que todas sejam de eficácia plena",
+      "aplicação apenas após lei ordinária",
+      "eficácia exclusivamente programática",
+      "validade condicionada a decreto",
+      "ausência de força vinculante"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, § 1º, determina aplicação imediata, mas isso não elimina diferenças de densidade normativa.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A eficácia jurídica de uma norma constitucional refere-se:",
+    "options": [
+      "à aptidão para produzir efeitos jurídicos",
+      "à popularidade política do dispositivo",
+      "à quantidade de vezes que é citada",
+      "à sua extensão textual",
+      "à aprovação por unanimidade"
+    ],
+    "answer": 0,
+    "explanation": "Eficácia jurídica é a capacidade de produzir efeitos no ordenamento.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Uma norma programática:",
+    "options": [
+      "orienta políticas públicas e vincula a atuação estatal à realização de objetivos constitucionais",
+      "é juridicamente irrelevante",
+      "autoriza o Estado a descumprir direitos fundamentais",
+      "não pode orientar a interpretação das leis",
+      "é equivalente a uma recomendação privada"
+    ],
+    "answer": 0,
+    "explanation": "Normas programáticas estabelecem fins constitucionais e condicionam a atuação dos poderes públicos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A reserva legal prevista em uma norma de eficácia contida pode permitir:",
+    "options": [
+      "que a lei restrinja o exercício do direito nos limites autorizados pela Constituição",
+      "que decreto revogue o direito fundamental",
+      "que qualquer autoridade elimine o direito",
+      "que o legislador altere cláusula pétrea",
+      "que a Administração dispense o devido processo"
+    ],
+    "answer": 0,
+    "explanation": "A restrição deve respeitar a autorização constitucional e os demais limites do sistema.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A plena eficácia de uma norma limitada pode depender:",
+    "options": [
+      "da edição de lei integradora que concretize o comando constitucional",
+      "da aprovação de uma lei municipal em todos os casos",
+      "da revogação da Constituição",
+      "de decisão administrativa individual",
+      "da ausência de regulamentação"
+    ],
+    "answer": 0,
+    "explanation": "A norma integradora detalha condições e meios para a concretização do comando constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Ao interpretar uma norma constitucional de eficácia limitada, o intérprete deve:",
+    "options": [
+      "reconhecer sua força vinculante e buscar máxima efetividade dentro das possibilidades normativas",
+      "considerá-la inexistente até a edição de lei",
+      "permitir que o legislador a ignore",
+      "substituí-la por decreto",
+      "afastar qualquer efeito interpretativo"
+    ],
+    "answer": 0,
+    "explanation": "A falta de integração não elimina a força normativa nem os efeitos mínimos da disposição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Normas constitucionais de eficácia plena são aquelas que:",
+    "options": [
+      "produzem seus efeitos essenciais desde a entrada em vigor, independentemente de integração legislativa",
+      "dependem sempre de lei complementar para qualquer efeito",
+      "não possuem aplicabilidade jurídica",
+      "admitem restrição livre por decreto",
+      "são meras recomendações políticas"
+    ],
+    "answer": 0,
+    "explanation": "Normas de eficácia plena têm aplicabilidade direta, imediata e integral, conforme a classificação clássica.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Normas de eficácia contida caracterizam-se por:",
+    "options": [
+      "aplicabilidade imediata, mas com possibilidade de restrição nos termos constitucionais",
+      "ausência total de efeitos até lei futura",
+      "impossibilidade de regulamentação",
+      "eficácia exclusivamente programática",
+      "necessidade de emenda para produzir qualquer efeito"
+    ],
+    "answer": 0,
+    "explanation": "Produzem efeitos desde logo, mas podem ter seu alcance restringido por previsão constitucional ou legislação autorizada.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Normas de eficácia limitada:",
+    "options": [
+      "dependem de integração normativa para plena produção de determinados efeitos",
+      "não possuem qualquer valor jurídico",
+      "são sempre autoaplicáveis integralmente",
+      "não vinculam o legislador",
+      "podem ser afastadas por ato administrativo"
+    ],
+    "answer": 0,
+    "explanation": "Precisam de complementação normativa para alcançar a plenitude de seus efeitos, embora já produzam efeitos jurídicos mínimos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Uma norma constitucional que estabelece objetivos a serem perseguidos pelo Estado é frequentemente classificada como:",
+    "options": [
+      "programática",
+      "de eficácia plena exclusivamente",
+      "de eficácia contida necessariamente",
+      "norma individual e concreta",
+      "regra administrativa infraconstitucional"
+    ],
+    "answer": 0,
+    "explanation": "Normas programáticas traçam fins e diretrizes para a atuação estatal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A aplicabilidade direta de uma norma significa que:",
+    "options": [
+      "ela pode incidir sem depender de intermediação legislativa para iniciar sua aplicação",
+      "ela só vale após decreto regulamentar",
+      "ela depende de decisão judicial em todos os casos",
+      "ela não produz efeitos jurídicos",
+      "ela se aplica somente a contratos privados"
+    ],
+    "answer": 0,
+    "explanation": "Aplicabilidade direta indica incidência sem necessidade de norma intermediária para sua aplicação inicial.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Uma norma de eficácia limitada pode produzir, antes da lei integradora:",
+    "options": [
+      "efeitos como vincular o legislador e impedir normas incompatíveis com seus comandos",
+      "nenhum efeito jurídico em qualquer hipótese",
+      "apenas efeitos econômicos",
+      "revogação automática de toda legislação",
+      "poder para o Executivo criar crimes"
+    ],
+    "answer": 0,
+    "explanation": "Mesmo sem plena regulamentação, normas limitadas vinculam o poder público e podem servir como parâmetro de controle.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A classificação tradicional das normas quanto à eficácia é associada à doutrina de:",
+    "options": [
+      "José Afonso da Silva",
+      "Hans Kelsen exclusivamente",
+      "Montesquieu",
+      "Rousseau",
+      "John Locke"
+    ],
+    "answer": 0,
+    "explanation": "A classificação em eficácia plena, contida e limitada é tradicionalmente associada a José Afonso da Silva.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A eficácia contida distingue-se da limitada porque:",
+    "options": [
+      "a contida é imediatamente aplicável, enquanto a limitada depende de integração para plena eficácia",
+      "a limitada é sempre imediata e a contida nunca produz efeitos",
+      "ambas não possuem qualquer eficácia",
+      "a contida depende de emenda e a limitada de decreto",
+      "não há distinção doutrinária entre elas"
+    ],
+    "answer": 0,
+    "explanation": "A eficácia contida nasce aplicável e pode ser restringida; a limitada demanda integração para plena eficácia.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A expressão “na forma da lei”, em dispositivo constitucional, pode indicar:",
+    "options": [
+      "necessidade de regulamentação, a depender do conteúdo e da estrutura da norma",
+      "sempre eficácia plena e integral",
+      "ausência de qualquer vinculação jurídica",
+      "revogação automática da norma",
+      "proibição de atuação do legislador"
+    ],
+    "answer": 0,
+    "explanation": "A expressão pode sinalizar necessidade de integração, mas a classificação depende da análise do dispositivo.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Normas definidoras de direitos e garantias fundamentais têm, conforme a Constituição:",
+    "options": [
+      "aplicação imediata, sem que isso signifique que todas sejam de eficácia plena",
+      "aplicação apenas após lei ordinária",
+      "eficácia exclusivamente programática",
+      "validade condicionada a decreto",
+      "ausência de força vinculante"
+    ],
+    "answer": 0,
+    "explanation": "O art. 5º, § 1º, determina aplicação imediata, mas isso não elimina diferenças de densidade normativa.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A eficácia jurídica de uma norma constitucional refere-se:",
+    "options": [
+      "à aptidão para produzir efeitos jurídicos",
+      "à popularidade política do dispositivo",
+      "à quantidade de vezes que é citada",
+      "à sua extensão textual",
+      "à aprovação por unanimidade"
+    ],
+    "answer": 0,
+    "explanation": "Eficácia jurídica é a capacidade de produzir efeitos no ordenamento.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Uma norma programática:",
+    "options": [
+      "orienta políticas públicas e vincula a atuação estatal à realização de objetivos constitucionais",
+      "é juridicamente irrelevante",
+      "autoriza o Estado a descumprir direitos fundamentais",
+      "não pode orientar a interpretação das leis",
+      "é equivalente a uma recomendação privada"
+    ],
+    "answer": 0,
+    "explanation": "Normas programáticas estabelecem fins constitucionais e condicionam a atuação dos poderes públicos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A reserva legal prevista em uma norma de eficácia contida pode permitir:",
+    "options": [
+      "que a lei restrinja o exercício do direito nos limites autorizados pela Constituição",
+      "que decreto revogue o direito fundamental",
+      "que qualquer autoridade elimine o direito",
+      "que o legislador altere cláusula pétrea",
+      "que a Administração dispense o devido processo"
+    ],
+    "answer": 0,
+    "explanation": "A restrição deve respeitar a autorização constitucional e os demais limites do sistema.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "A plena eficácia de uma norma limitada pode depender:",
+    "options": [
+      "da edição de lei integradora que concretize o comando constitucional",
+      "da aprovação de uma lei municipal em todos os casos",
+      "da revogação da Constituição",
+      "de decisão administrativa individual",
+      "da ausência de regulamentação"
+    ],
+    "answer": 0,
+    "explanation": "A norma integradora detalha condições e meios para a concretização do comando constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-eficacia-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Aplicabilidade e eficácia das normas constitucionais",
+    "statement": "Ao interpretar uma norma constitucional de eficácia limitada, o intérprete deve:",
+    "options": [
+      "reconhecer sua força vinculante e buscar máxima efetividade dentro das possibilidades normativas",
+      "considerá-la inexistente até a edição de lei",
+      "permitir que o legislador a ignore",
+      "substituí-la por decreto",
+      "afastar qualquer efeito interpretativo"
+    ],
+    "answer": 0,
+    "explanation": "A falta de integração não elimina a força normativa nem os efeitos mínimos da disposição.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte originário é responsável por:",
+    "options": [
+      "instituir uma nova ordem constitucional",
+      "alterar leis ordinárias",
+      "editar regulamentos administrativos",
+      "julgar ações diretas de inconstitucionalidade",
+      "aprovar orçamento anual"
+    ],
+    "answer": 0,
+    "explanation": "O poder originário cria uma nova Constituição e inaugura uma ordem jurídica.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte derivado reformador é exercido por meio:",
+    "options": [
+      "de emendas constitucionais, observados os limites constitucionais",
+      "de leis ordinárias aprovadas por maioria simples",
+      "de decretos presidenciais",
+      "de decisões administrativas",
+      "de costumes parlamentares"
+    ],
+    "answer": 0,
+    "explanation": "O poder reformador altera o texto constitucional pelo procedimento previsto no art. 60.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte derivado é considerado limitado porque:",
+    "options": [
+      "deve respeitar limites formais, circunstanciais e materiais estabelecidos pela Constituição",
+      "pode alterar qualquer dispositivo sem restrição",
+      "não depende de procedimento",
+      "é superior ao poder originário",
+      "pode abolir direitos e garantias individuais livremente"
+    ],
+    "answer": 0,
+    "explanation": "O poder derivado é juridicamente condicionado pela Constituição vigente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "É limite circunstancial ao poder de reforma:",
+    "options": [
+      "a vedação de emenda durante intervenção federal, estado de defesa ou estado de sítio",
+      "a proibição de emenda em ano eleitoral",
+      "a exigência de plebiscito para toda emenda",
+      "a necessidade de sanção presidencial",
+      "a aprovação por maioria simples em turno único"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, § 1º, impede emendas durante essas situações excepcionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "Entre as limitações materiais explícitas ao poder de emenda está:",
+    "options": [
+      "a forma federativa de Estado",
+      "a duração de toda política pública",
+      "a organização de cada secretaria municipal",
+      "a alíquota de todo tributo",
+      "o número de ministérios"
+    ],
+    "answer": 0,
+    "explanation": "A forma federativa integra o rol de cláusulas pétreas do art. 60, § 4º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A iniciativa de proposta de emenda à Constituição pode ser apresentada por:",
+    "options": [
+      "um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal",
+      "qualquer cidadão individualmente, por petição direta ao Congresso",
+      "exclusivamente pelo Presidente da República",
+      "qualquer ministro de Estado",
+      "qualquer governador isoladamente"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60 prevê iniciativa de um terço dos membros de qualquer das Casas, além de outros legitimados.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A proposta de emenda constitucional deve ser discutida e votada:",
+    "options": [
+      "em cada Casa do Congresso, em dois turnos, considerando-se aprovada se obtiver três quintos dos votos dos respectivos membros",
+      "em sessão conjunta, por maioria simples",
+      "em turno único, por maioria absoluta",
+      "apenas na Câmara, por três quintos",
+      "apenas no Senado, por dois terços"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, § 2º, exige dois turnos em cada Casa e três quintos dos votos dos respectivos membros.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A emenda constitucional aprovada:",
+    "options": [
+      "é promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal",
+      "depende de sanção presidencial",
+      "é promulgada pelo Supremo Tribunal Federal",
+      "é publicada pelo Tribunal de Contas",
+      "depende de referendo obrigatório"
+    ],
+    "answer": 0,
+    "explanation": "A promulgação cabe às Mesas da Câmara e do Senado, com o respectivo número de ordem.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A Constituição não pode ser emendada durante:",
+    "options": [
+      "estado de sítio",
+      "recesso parlamentar ordinário, necessariamente",
+      "ano de eleições municipais",
+      "período de férias judiciais",
+      "tramitação de lei complementar"
+    ],
+    "answer": 0,
+    "explanation": "A vedação circunstancial abrange intervenção federal, estado de defesa e estado de sítio.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A proposta de emenda rejeitada ou prejudicada:",
+    "options": [
+      "não pode ser objeto de nova proposta na mesma sessão legislativa",
+      "pode ser reapresentada imediatamente por qualquer parlamentar",
+      "é promulgada automaticamente",
+      "transforma-se em lei complementar",
+      "suspende a Constituição"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, § 5º, impede reapresentação da matéria na mesma sessão legislativa.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte decorrente está relacionado:",
+    "options": [
+      "à capacidade de os Estados elaborarem suas próprias Constituições, observados os princípios da Constituição Federal",
+      "à edição de emendas à Constituição Federal pelo município",
+      "à criação de nova soberania estadual",
+      "à alteração unilateral de tratados internacionais",
+      "à revisão judicial de leis federais"
+    ],
+    "answer": 0,
+    "explanation": "Os Estados exercem poder constituinte decorrente ao elaborar suas Constituições estaduais dentro dos limites federais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte originário é considerado inicial porque:",
+    "options": [
+      "inaugura uma nova ordem jurídica",
+      "depende de autorização da Constituição anterior",
+      "é exercido por lei complementar",
+      "atua apenas em períodos eleitorais",
+      "se limita a regulamentar direitos já previstos"
+    ],
+    "answer": 0,
+    "explanation": "É inicial por estabelecer o fundamento de validade da nova ordem constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A titularidade do poder constituinte, no Estado democrático brasileiro, é atribuída:",
+    "options": [
+      "ao povo",
+      "ao Presidente da República",
+      "ao Congresso Nacional exclusivamente",
+      "ao Supremo Tribunal Federal",
+      "às Forças Armadas"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição afirma que todo poder emana do povo, que o exerce por representantes eleitos ou diretamente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte derivado revisor previsto no ADCT:",
+    "options": [
+      "foi um mecanismo específico de revisão constitucional realizado após cinco anos da promulgação",
+      "permanece disponível a cada cinco anos",
+      "autoriza revisão ilimitada por maioria simples",
+      "substitui o procedimento ordinário de emenda em qualquer época",
+      "é exercido pelo STF"
+    ],
+    "answer": 0,
+    "explanation": "O art. 3º do ADCT previu revisão após cinco anos, em sessão unicameral e por maioria absoluta.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "Uma emenda constitucional que tenda a abolir o voto direto, secreto, universal e periódico:",
+    "options": [
+      "é vedada por limitação material expressa",
+      "é válida se aprovada por unanimidade",
+      "depende apenas de sanção presidencial",
+      "pode ser aprovada por lei ordinária",
+      "é permitida em estado de sítio"
+    ],
+    "answer": 0,
+    "explanation": "O voto direto, secreto, universal e periódico integra o rol de cláusulas pétreas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte originário é responsável por:",
+    "options": [
+      "instituir uma nova ordem constitucional",
+      "alterar leis ordinárias",
+      "editar regulamentos administrativos",
+      "julgar ações diretas de inconstitucionalidade",
+      "aprovar orçamento anual"
+    ],
+    "answer": 0,
+    "explanation": "O poder originário cria uma nova Constituição e inaugura uma ordem jurídica.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte derivado reformador é exercido por meio:",
+    "options": [
+      "de emendas constitucionais, observados os limites constitucionais",
+      "de leis ordinárias aprovadas por maioria simples",
+      "de decretos presidenciais",
+      "de decisões administrativas",
+      "de costumes parlamentares"
+    ],
+    "answer": 0,
+    "explanation": "O poder reformador altera o texto constitucional pelo procedimento previsto no art. 60.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte derivado é considerado limitado porque:",
+    "options": [
+      "deve respeitar limites formais, circunstanciais e materiais estabelecidos pela Constituição",
+      "pode alterar qualquer dispositivo sem restrição",
+      "não depende de procedimento",
+      "é superior ao poder originário",
+      "pode abolir direitos e garantias individuais livremente"
+    ],
+    "answer": 0,
+    "explanation": "O poder derivado é juridicamente condicionado pela Constituição vigente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "É limite circunstancial ao poder de reforma:",
+    "options": [
+      "a vedação de emenda durante intervenção federal, estado de defesa ou estado de sítio",
+      "a proibição de emenda em ano eleitoral",
+      "a exigência de plebiscito para toda emenda",
+      "a necessidade de sanção presidencial",
+      "a aprovação por maioria simples em turno único"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, § 1º, impede emendas durante essas situações excepcionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "Entre as limitações materiais explícitas ao poder de emenda está:",
+    "options": [
+      "a forma federativa de Estado",
+      "a duração de toda política pública",
+      "a organização de cada secretaria municipal",
+      "a alíquota de todo tributo",
+      "o número de ministérios"
+    ],
+    "answer": 0,
+    "explanation": "A forma federativa integra o rol de cláusulas pétreas do art. 60, § 4º.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A iniciativa de proposta de emenda à Constituição pode ser apresentada por:",
+    "options": [
+      "um terço, no mínimo, dos membros da Câmara dos Deputados ou do Senado Federal",
+      "qualquer cidadão individualmente, por petição direta ao Congresso",
+      "exclusivamente pelo Presidente da República",
+      "qualquer ministro de Estado",
+      "qualquer governador isoladamente"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60 prevê iniciativa de um terço dos membros de qualquer das Casas, além de outros legitimados.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A proposta de emenda constitucional deve ser discutida e votada:",
+    "options": [
+      "em cada Casa do Congresso, em dois turnos, considerando-se aprovada se obtiver três quintos dos votos dos respectivos membros",
+      "em sessão conjunta, por maioria simples",
+      "em turno único, por maioria absoluta",
+      "apenas na Câmara, por três quintos",
+      "apenas no Senado, por dois terços"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, § 2º, exige dois turnos em cada Casa e três quintos dos votos dos respectivos membros.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A emenda constitucional aprovada:",
+    "options": [
+      "é promulgada pelas Mesas da Câmara dos Deputados e do Senado Federal",
+      "depende de sanção presidencial",
+      "é promulgada pelo Supremo Tribunal Federal",
+      "é publicada pelo Tribunal de Contas",
+      "depende de referendo obrigatório"
+    ],
+    "answer": 0,
+    "explanation": "A promulgação cabe às Mesas da Câmara e do Senado, com o respectivo número de ordem.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A Constituição não pode ser emendada durante:",
+    "options": [
+      "estado de sítio",
+      "recesso parlamentar ordinário, necessariamente",
+      "ano de eleições municipais",
+      "período de férias judiciais",
+      "tramitação de lei complementar"
+    ],
+    "answer": 0,
+    "explanation": "A vedação circunstancial abrange intervenção federal, estado de defesa e estado de sítio.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A proposta de emenda rejeitada ou prejudicada:",
+    "options": [
+      "não pode ser objeto de nova proposta na mesma sessão legislativa",
+      "pode ser reapresentada imediatamente por qualquer parlamentar",
+      "é promulgada automaticamente",
+      "transforma-se em lei complementar",
+      "suspende a Constituição"
+    ],
+    "answer": 0,
+    "explanation": "O art. 60, § 5º, impede reapresentação da matéria na mesma sessão legislativa.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte decorrente está relacionado:",
+    "options": [
+      "à capacidade de os Estados elaborarem suas próprias Constituições, observados os princípios da Constituição Federal",
+      "à edição de emendas à Constituição Federal pelo município",
+      "à criação de nova soberania estadual",
+      "à alteração unilateral de tratados internacionais",
+      "à revisão judicial de leis federais"
+    ],
+    "answer": 0,
+    "explanation": "Os Estados exercem poder constituinte decorrente ao elaborar suas Constituições estaduais dentro dos limites federais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte originário é considerado inicial porque:",
+    "options": [
+      "inaugura uma nova ordem jurídica",
+      "depende de autorização da Constituição anterior",
+      "é exercido por lei complementar",
+      "atua apenas em períodos eleitorais",
+      "se limita a regulamentar direitos já previstos"
+    ],
+    "answer": 0,
+    "explanation": "É inicial por estabelecer o fundamento de validade da nova ordem constitucional.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "A titularidade do poder constituinte, no Estado democrático brasileiro, é atribuída:",
+    "options": [
+      "ao povo",
+      "ao Presidente da República",
+      "ao Congresso Nacional exclusivamente",
+      "ao Supremo Tribunal Federal",
+      "às Forças Armadas"
+    ],
+    "answer": 0,
+    "explanation": "A Constituição afirma que todo poder emana do povo, que o exerce por representantes eleitos ou diretamente.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "O poder constituinte derivado revisor previsto no ADCT:",
+    "options": [
+      "foi um mecanismo específico de revisão constitucional realizado após cinco anos da promulgação",
+      "permanece disponível a cada cinco anos",
+      "autoriza revisão ilimitada por maioria simples",
+      "substitui o procedimento ordinário de emenda em qualquer época",
+      "é exercido pelo STF"
+    ],
+    "answer": 0,
+    "explanation": "O art. 3º do ADCT previu revisão após cinco anos, em sessão unicameral e por maioria absoluta.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-poderconst-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Poder constituinte",
+    "statement": "Uma emenda constitucional que tenda a abolir o voto direto, secreto, universal e periódico:",
+    "options": [
+      "é vedada por limitação material expressa",
+      "é válida se aprovada por unanimidade",
+      "depende apenas de sanção presidencial",
+      "pode ser aprovada por lei ordinária",
+      "é permitida em estado de sítio"
+    ],
+    "answer": 0,
+    "explanation": "O voto direto, secreto, universal e periódico integra o rol de cláusulas pétreas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
   }
 ]
