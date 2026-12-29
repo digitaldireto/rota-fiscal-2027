@@ -84,11 +84,11 @@ function Home() {
               aria-label="Abrir página oficial de inscrição da FGV em nova aba"
             >
               <ExternalLink size={17} />
-              Fazer inscrição
+              Inscreva-se na FGV
             </a>
           </div>
           <p className="registration-deadline">
-            Inscrições abertas até 04 de fevereiro de 2027 · Site oficial da FGV
+            Inscrições até 04/02/2027, às 16h (horário de Brasília) · Site oficial da FGV
           </p>
           <div className="hero-trust">
             <ShieldCheck size={16} />
