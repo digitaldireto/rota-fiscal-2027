@@ -10198,5 +10198,515 @@
     "answer": 0,
     "explanation": "O voto direto, secreto, universal e periódico integra o rol de cláusulas pétreas.",
     "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-01",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A Constituição de 1988 consagra a dignidade da pessoa humana como:",
+    "options": [
+      "fundamento da República Federativa do Brasil",
+      "objetivo fundamental da República",
+      "princípio exclusivo da ordem econômica",
+      "regra de competência legislativa",
+      "garantia restrita aos brasileiros natos"
+    ],
+    "answer": 0,
+    "explanation": "A dignidade da pessoa humana está expressamente prevista no art. 1º, III, como fundamento da República.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-02",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "O princípio da igualdade, previsto no caput do art. 5º, exige:",
+    "options": [
+      "tratamento absolutamente idêntico em qualquer circunstância",
+      "tratamento igual aos iguais e desigual aos desiguais, na medida de suas desigualdades, com justificativa constitucional",
+      "proibição de toda ação afirmativa",
+      "aplicação apenas nas relações entre particulares",
+      "eliminação de distinções previstas na própria Constituição"
+    ],
+    "answer": 1,
+    "explanation": "A igualdade material admite diferenciações justificadas para reduzir desigualdades, sem discriminações arbitrárias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-03",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A legalidade dirigida à Administração Pública significa que o agente público:",
+    "options": [
+      "pode fazer tudo o que a lei não proíbe",
+      "atua conforme sua preferência quando houver interesse público",
+      "somente pode agir quando houver fundamento jurídico que autorize sua atuação",
+      "pode afastar a lei por decisão administrativa",
+      "está sujeito apenas a ordens hierárquicas"
+    ],
+    "answer": 2,
+    "explanation": "Ao contrário do particular, a Administração está vinculada à ordem jurídica e depende de autorização normativa para agir.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-04",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A impessoalidade administrativa impede, entre outras condutas:",
+    "options": [
+      "a divulgação de atos oficiais em qualquer hipótese",
+      "a realização de concurso público",
+      "a promoção pessoal de autoridades por meio da publicidade institucional",
+      "a prestação de serviços públicos universais",
+      "a adoção de critérios objetivos de seleção"
+    ],
+    "answer": 2,
+    "explanation": "A publicidade institucional deve ter caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens de promoção pessoal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-05",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "O princípio da publicidade:",
+    "options": [
+      "determina transparência como regra, ressalvadas hipóteses constitucionais e legais de sigilo",
+      "torna públicos irrestritamente todos os dados pessoais",
+      "impede a classificação de informações cuja divulgação ponha em risco a sociedade ou o Estado",
+      "aplica-se apenas aos atos do Poder Executivo",
+      "dispensa motivação dos atos administrativos"
+    ],
+    "answer": 0,
+    "explanation": "A publicidade é regra na atuação estatal, mas convive com hipóteses legítimas de sigilo e proteção de dados.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-06",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A eficiência, incluída expressamente no caput do art. 37 pela EC 19/1998, orienta a Administração a:",
+    "options": [
+      "priorizar a rapidez mesmo com violação da lei",
+      "buscar resultados e qualidade na prestação dos serviços, respeitando a legalidade",
+      "substituir o controle de legalidade por avaliação de desempenho",
+      "dispensar licitação sempre que houver economia",
+      "eliminar garantias dos administrados"
+    ],
+    "answer": 1,
+    "explanation": "Eficiência exige boa gestão e resultados, sem autorizar o afastamento dos demais princípios constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-07",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "O devido processo legal, previsto no art. 5º, LIV, assegura que:",
+    "options": [
+      "ninguém será privado da liberdade ou de seus bens sem o devido processo legal",
+      "qualquer processo deve ser julgado em duas instâncias",
+      "a Administração nunca pode aplicar sanções",
+      "toda decisão deve ser submetida previamente ao STF",
+      "somente processos judiciais estão sujeitos a garantias processuais"
+    ],
+    "answer": 0,
+    "explanation": "O devido processo legal protege contra privações arbitrárias e também incide em processos administrativos sancionadores.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-08",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "Em processo administrativo que possa resultar em sanção, contraditório e ampla defesa asseguram:",
+    "options": [
+      "apenas o direito de receber a decisão final",
+      "possibilidade de conhecer a acusação, apresentar argumentos e provas e influenciar a decisão",
+      "direito irrestrito de impedir a conclusão do processo",
+      "obrigatoriedade de defesa por advogado em todo e qualquer procedimento",
+      "suspensão automática do processo diante de qualquer manifestação"
+    ],
+    "answer": 1,
+    "explanation": "As garantias incluem ciência dos atos, oportunidade de reação e utilização dos meios de defesa admitidos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-09",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A razoabilidade e a proporcionalidade, no controle de medidas estatais, servem para:",
+    "options": [
+      "autorizar o julgador a substituir livremente escolhas legítimas do administrador",
+      "verificar adequação, necessidade e equilíbrio da medida em relação à finalidade legítima",
+      "afastar automaticamente qualquer restrição a direitos fundamentais",
+      "dispensar previsão legal de medidas restritivas",
+      "impedir a ponderação entre direitos fundamentais"
+    ],
+    "answer": 1,
+    "explanation": "A proporcionalidade examina adequação, necessidade e proporcionalidade em sentido estrito, evitando excessos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-10",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A segurança jurídica protege, entre outros aspectos:",
+    "options": [
+      "a possibilidade de a Administração rever indefinidamente qualquer ato",
+      "a confiança legítima e a estabilidade das relações jurídicas, nos termos do ordenamento",
+      "a imutabilidade absoluta de toda interpretação jurídica",
+      "a prevalência de expectativas contrárias à lei",
+      "a impossibilidade de alteração legislativa"
+    ],
+    "answer": 1,
+    "explanation": "Segurança jurídica e proteção da confiança limitam mudanças abruptas e preservam estabilidade, respeitados os mecanismos legais de revisão.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-11",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A vedação ao anonimato, prevista no art. 5º, IV, da Constituição:",
+    "options": [
+      "impede a manifestação de opiniões críticas",
+      "protege a livre manifestação do pensamento, mas veda o anonimato",
+      "autoriza censura prévia de manifestações políticas",
+      "restringe a liberdade de expressão a jornalistas",
+      "elimina a possibilidade de responsabilização posterior"
+    ],
+    "answer": 1,
+    "explanation": "A liberdade de manifestação é assegurada, mas o anonimato é vedado, permitindo a responsabilização por abusos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-12",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A liberdade de consciência e de crença significa que:",
+    "options": [
+      "o Estado pode impor uma religião oficial",
+      "é inviolável a liberdade de consciência e de crença, assegurado o livre exercício dos cultos religiosos, na forma constitucional",
+      "somente religiões majoritárias recebem proteção",
+      "a liberdade religiosa afasta toda norma geral de segurança e ordem pública",
+      "a proteção alcança apenas o espaço privado"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, VI, protege a liberdade de consciência e crença e o livre exercício dos cultos, com proteção aos locais e liturgias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-13",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "O princípio republicano relaciona-se, entre outros elementos:",
+    "options": [
+      "à hereditariedade do chefe de Estado",
+      "à eletividade, temporariedade dos mandatos e responsabilidade dos governantes",
+      "à concentração permanente do poder em uma família",
+      "à ausência de prestação de contas",
+      "à vitaliciedade de todos os cargos políticos"
+    ],
+    "answer": 1,
+    "explanation": "A República contrapõe-se à monarquia hereditária e envolve representação, temporariedade e responsabilidade no exercício do poder.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-14",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A separação dos Poderes prevista no art. 2º da Constituição:",
+    "options": [
+      "estabelece independência e harmonia entre Legislativo, Executivo e Judiciário",
+      "impede qualquer mecanismo de controle recíproco",
+      "atribui supremacia hierárquica ao Poder Judiciário",
+      "torna impossível o exercício de funções atípicas",
+      "autoriza um Poder a extinguir outro por decisão própria"
+    ],
+    "answer": 0,
+    "explanation": "Os Poderes são independentes e harmônicos, com mecanismos constitucionais de freios e contrapesos e funções típicas e atípicas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-auditor-15",
+    "role": "auditor",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A aplicação dos direitos fundamentais nas relações entre particulares é conhecida como:",
+    "options": [
+      "eficácia horizontal dos direitos fundamentais",
+      "controle concentrado incidental",
+      "reserva do possível legislativa",
+      "mutação constitucional formal",
+      "poder constituinte decorrente"
+    ],
+    "answer": 0,
+    "explanation": "A eficácia horizontal reconhece que direitos fundamentais também podem produzir efeitos nas relações privadas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-01",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A Constituição de 1988 consagra a dignidade da pessoa humana como:",
+    "options": [
+      "fundamento da República Federativa do Brasil",
+      "objetivo fundamental da República",
+      "princípio exclusivo da ordem econômica",
+      "regra de competência legislativa",
+      "garantia restrita aos brasileiros natos"
+    ],
+    "answer": 0,
+    "explanation": "A dignidade da pessoa humana está expressamente prevista no art. 1º, III, como fundamento da República.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-02",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "O princípio da igualdade, previsto no caput do art. 5º, exige:",
+    "options": [
+      "tratamento absolutamente idêntico em qualquer circunstância",
+      "tratamento igual aos iguais e desigual aos desiguais, na medida de suas desigualdades, com justificativa constitucional",
+      "proibição de toda ação afirmativa",
+      "aplicação apenas nas relações entre particulares",
+      "eliminação de distinções previstas na própria Constituição"
+    ],
+    "answer": 1,
+    "explanation": "A igualdade material admite diferenciações justificadas para reduzir desigualdades, sem discriminações arbitrárias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-03",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A legalidade dirigida à Administração Pública significa que o agente público:",
+    "options": [
+      "pode fazer tudo o que a lei não proíbe",
+      "atua conforme sua preferência quando houver interesse público",
+      "somente pode agir quando houver fundamento jurídico que autorize sua atuação",
+      "pode afastar a lei por decisão administrativa",
+      "está sujeito apenas a ordens hierárquicas"
+    ],
+    "answer": 2,
+    "explanation": "Ao contrário do particular, a Administração está vinculada à ordem jurídica e depende de autorização normativa para agir.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-04",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A impessoalidade administrativa impede, entre outras condutas:",
+    "options": [
+      "a divulgação de atos oficiais em qualquer hipótese",
+      "a realização de concurso público",
+      "a promoção pessoal de autoridades por meio da publicidade institucional",
+      "a prestação de serviços públicos universais",
+      "a adoção de critérios objetivos de seleção"
+    ],
+    "answer": 2,
+    "explanation": "A publicidade institucional deve ter caráter educativo, informativo ou de orientação social, sem nomes, símbolos ou imagens de promoção pessoal.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-05",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "O princípio da publicidade:",
+    "options": [
+      "determina transparência como regra, ressalvadas hipóteses constitucionais e legais de sigilo",
+      "torna públicos irrestritamente todos os dados pessoais",
+      "impede a classificação de informações cuja divulgação ponha em risco a sociedade ou o Estado",
+      "aplica-se apenas aos atos do Poder Executivo",
+      "dispensa motivação dos atos administrativos"
+    ],
+    "answer": 0,
+    "explanation": "A publicidade é regra na atuação estatal, mas convive com hipóteses legítimas de sigilo e proteção de dados.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-06",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A eficiência, incluída expressamente no caput do art. 37 pela EC 19/1998, orienta a Administração a:",
+    "options": [
+      "priorizar a rapidez mesmo com violação da lei",
+      "buscar resultados e qualidade na prestação dos serviços, respeitando a legalidade",
+      "substituir o controle de legalidade por avaliação de desempenho",
+      "dispensar licitação sempre que houver economia",
+      "eliminar garantias dos administrados"
+    ],
+    "answer": 1,
+    "explanation": "Eficiência exige boa gestão e resultados, sem autorizar o afastamento dos demais princípios constitucionais.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-07",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "O devido processo legal, previsto no art. 5º, LIV, assegura que:",
+    "options": [
+      "ninguém será privado da liberdade ou de seus bens sem o devido processo legal",
+      "qualquer processo deve ser julgado em duas instâncias",
+      "a Administração nunca pode aplicar sanções",
+      "toda decisão deve ser submetida previamente ao STF",
+      "somente processos judiciais estão sujeitos a garantias processuais"
+    ],
+    "answer": 0,
+    "explanation": "O devido processo legal protege contra privações arbitrárias e também incide em processos administrativos sancionadores.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-08",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "Em processo administrativo que possa resultar em sanção, contraditório e ampla defesa asseguram:",
+    "options": [
+      "apenas o direito de receber a decisão final",
+      "possibilidade de conhecer a acusação, apresentar argumentos e provas e influenciar a decisão",
+      "direito irrestrito de impedir a conclusão do processo",
+      "obrigatoriedade de defesa por advogado em todo e qualquer procedimento",
+      "suspensão automática do processo diante de qualquer manifestação"
+    ],
+    "answer": 1,
+    "explanation": "As garantias incluem ciência dos atos, oportunidade de reação e utilização dos meios de defesa admitidos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-09",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A razoabilidade e a proporcionalidade, no controle de medidas estatais, servem para:",
+    "options": [
+      "autorizar o julgador a substituir livremente escolhas legítimas do administrador",
+      "verificar adequação, necessidade e equilíbrio da medida em relação à finalidade legítima",
+      "afastar automaticamente qualquer restrição a direitos fundamentais",
+      "dispensar previsão legal de medidas restritivas",
+      "impedir a ponderação entre direitos fundamentais"
+    ],
+    "answer": 1,
+    "explanation": "A proporcionalidade examina adequação, necessidade e proporcionalidade em sentido estrito, evitando excessos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-10",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A segurança jurídica protege, entre outros aspectos:",
+    "options": [
+      "a possibilidade de a Administração rever indefinidamente qualquer ato",
+      "a confiança legítima e a estabilidade das relações jurídicas, nos termos do ordenamento",
+      "a imutabilidade absoluta de toda interpretação jurídica",
+      "a prevalência de expectativas contrárias à lei",
+      "a impossibilidade de alteração legislativa"
+    ],
+    "answer": 1,
+    "explanation": "Segurança jurídica e proteção da confiança limitam mudanças abruptas e preservam estabilidade, respeitados os mecanismos legais de revisão.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-11",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A vedação ao anonimato, prevista no art. 5º, IV, da Constituição:",
+    "options": [
+      "impede a manifestação de opiniões críticas",
+      "protege a livre manifestação do pensamento, mas veda o anonimato",
+      "autoriza censura prévia de manifestações políticas",
+      "restringe a liberdade de expressão a jornalistas",
+      "elimina a possibilidade de responsabilização posterior"
+    ],
+    "answer": 1,
+    "explanation": "A liberdade de manifestação é assegurada, mas o anonimato é vedado, permitindo a responsabilização por abusos.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-12",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A liberdade de consciência e de crença significa que:",
+    "options": [
+      "o Estado pode impor uma religião oficial",
+      "é inviolável a liberdade de consciência e de crença, assegurado o livre exercício dos cultos religiosos, na forma constitucional",
+      "somente religiões majoritárias recebem proteção",
+      "a liberdade religiosa afasta toda norma geral de segurança e ordem pública",
+      "a proteção alcança apenas o espaço privado"
+    ],
+    "answer": 1,
+    "explanation": "O art. 5º, VI, protege a liberdade de consciência e crença e o livre exercício dos cultos, com proteção aos locais e liturgias.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-13",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "O princípio republicano relaciona-se, entre outros elementos:",
+    "options": [
+      "à hereditariedade do chefe de Estado",
+      "à eletividade, temporariedade dos mandatos e responsabilidade dos governantes",
+      "à concentração permanente do poder em uma família",
+      "à ausência de prestação de contas",
+      "à vitaliciedade de todos os cargos políticos"
+    ],
+    "answer": 1,
+    "explanation": "A República contrapõe-se à monarquia hereditária e envolve representação, temporariedade e responsabilidade no exercício do poder.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-14",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A separação dos Poderes prevista no art. 2º da Constituição:",
+    "options": [
+      "estabelece independência e harmonia entre Legislativo, Executivo e Judiciário",
+      "impede qualquer mecanismo de controle recíproco",
+      "atribui supremacia hierárquica ao Poder Judiciário",
+      "torna impossível o exercício de funções atípicas",
+      "autoriza um Poder a extinguir outro por decisão própria"
+    ],
+    "answer": 0,
+    "explanation": "Os Poderes são independentes e harmônicos, com mecanismos constitucionais de freios e contrapesos e funções típicas e atípicas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
+  },
+  {
+    "id": "exp-const-principios-analista-15",
+    "role": "analista",
+    "subject": "constitucional",
+    "topic": "Os princípios constitucionais",
+    "statement": "A aplicação dos direitos fundamentais nas relações entre particulares é conhecida como:",
+    "options": [
+      "eficácia horizontal dos direitos fundamentais",
+      "controle concentrado incidental",
+      "reserva do possível legislativa",
+      "mutação constitucional formal",
+      "poder constituinte decorrente"
+    ],
+    "answer": 0,
+    "explanation": "A eficácia horizontal reconhece que direitos fundamentais também podem produzir efeitos nas relações privadas.",
+    "origin": "Questão autoral · Direito Constitucional · nível intermediário"
   }
 ]
