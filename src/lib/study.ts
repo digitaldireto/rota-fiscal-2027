@@ -185,7 +185,9 @@ export function createPlan(role: Role, hours: number, days: number, weeks: numbe
         const blockMinutes = isDiscursiveDay
           ? block === blocks - 1
             ? writingMinutes
-            : Math.round(studyMinutes / (blocks - 1))
+            : block === blocks - 2
+              ? studyMinutes - allocated
+              : Math.round(studyMinutes / (blocks - 1))
           : block === blocks - 1
             ? minutes - allocated
             : Math.round((minutes * percentages[block]!) / 100);
