@@ -1,0 +1,512 @@
+[
+  {
+    "id": "exp-port-interp-analista-01",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “A digitalização reduziu o tempo de análise, mas não eliminou a necessidade de conferência humana.” A ideia central do trecho é que:",
+    "options": [
+      "a tecnologia agiliza o trabalho, sem dispensar a revisão humana.",
+      "a conferência humana se tornou desnecessária.",
+      "a digitalização aumentou o tempo de análise.",
+      "a análise passou a ser exclusivamente automática.",
+      "a tecnologia impede a identificação de erros."
+    ],
+    "answer": 0,
+    "explanation": "A conjunção “mas” introduz ressalva: houve ganho de agilidade, porém a conferência humana permanece necessária.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-02",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Em um relatório lê-se: “Embora a arrecadação tenha crescido, a equipe manteve o plano de revisão dos procedimentos.” É correto concluir que:",
+    "options": [
+      "o crescimento da arrecadação não levou ao abandono da revisão.",
+      "a revisão foi suspensa por falta de arrecadação.",
+      "a arrecadação diminuiu durante o período.",
+      "o plano de revisão dependia exclusivamente da queda da receita.",
+      "a equipe considerou os procedimentos infalíveis."
+    ],
+    "answer": 0,
+    "explanation": "“Embora” expressa concessão. O aumento da arrecadação não impediu a manutenção do plano de revisão.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-03",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “O sistema apresentou instabilidade em dois dias. Por isso, o atendimento foi reorganizado.” A expressão “por isso” estabelece relação de:",
+    "options": [
+      "consequência.",
+      "oposição.",
+      "comparação.",
+      "concessão.",
+      "condição."
+    ],
+    "answer": 0,
+    "explanation": "A reorganização do atendimento é apresentada como consequência da instabilidade do sistema.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-04",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "“A medida foi anunciada como provisória; semanas depois, contudo, tornou-se permanente.” O termo “contudo” sinaliza:",
+    "options": [
+      "contraste entre a expectativa inicial e o resultado posterior.",
+      "explicação da causa da medida.",
+      "adição de uma informação equivalente.",
+      "conclusão lógica sem ressalvas.",
+      "finalidade da medida."
+    ],
+    "answer": 0,
+    "explanation": "“Contudo” é conectivo adversativo e introduz contraste com o caráter inicialmente provisório.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-05",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Considere: “O parecer foi encaminhado à chefia, que solicitou ajustes antes da publicação.” O pronome relativo “que” retoma:",
+    "options": [
+      "a chefia.",
+      "o parecer.",
+      "os ajustes.",
+      "a publicação.",
+      "o encaminhamento."
+    ],
+    "answer": 0,
+    "explanation": "O termo imediatamente retomado pelo pronome relativo é “chefia”, sujeito da oração “solicitou ajustes”.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-06",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “Não basta reunir dados; é preciso interpretá-los à luz do contexto.” O trecho defende que:",
+    "options": [
+      "a coleta de dados deve ser acompanhada de análise contextual.",
+      "a interpretação dispensa a coleta de dados.",
+      "dados isolados sempre revelam toda a realidade.",
+      "o contexto deve ser ignorado para evitar vieses.",
+      "a reunião de dados é inútil em qualquer situação."
+    ],
+    "answer": 0,
+    "explanation": "A estrutura “não basta... é preciso...” distingue coleta e interpretação, defendendo a análise contextual.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-07",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Em “A norma foi alterada. Essa mudança exigiu a atualização dos formulários”, a expressão “essa mudança” funciona como:",
+    "options": [
+      "retomada de uma informação anterior.",
+      "antecipação de uma informação futura.",
+      "introdução de personagem novo.",
+      "marcador de oposição.",
+      "indicação de hipótese."
+    ],
+    "answer": 0,
+    "explanation": "“Essa mudança” resume e retoma o fato anteriormente mencionado: a alteração da norma.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-08",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "“O prazo foi prorrogado, não porque houvesse falha no sistema, mas porque documentos essenciais ainda estavam pendentes.” A frase informa que a prorrogação ocorreu:",
+    "options": [
+      "pela pendência de documentos essenciais.",
+      "por falha no sistema.",
+      "por decisão sem justificativa.",
+      "porque todos os documentos já haviam sido analisados.",
+      "para reduzir a quantidade de documentos."
+    ],
+    "answer": 0,
+    "explanation": "A construção correlativa “não porque..., mas porque...” rejeita a primeira causa e afirma a segunda.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-09",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “A equipe revisou os cálculos antes de divulgar o resultado, a fim de evitar inconsistências.” A expressão “a fim de” indica:",
+    "options": [
+      "finalidade.",
+      "causa passada.",
+      "concessão.",
+      "oposição.",
+      "proporção."
+    ],
+    "answer": 0,
+    "explanation": "A locução “a fim de” introduz o objetivo da revisão: evitar inconsistências.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-10",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Em um texto argumentativo, a afirmação “A transparência fortalece a confiança institucional” funciona principalmente como:",
+    "options": [
+      "uma tese ou ideia defendida.",
+      "um dado estatístico comprovado no próprio trecho.",
+      "uma ordem dirigida ao leitor.",
+      "uma citação normativa literal.",
+      "uma descrição de procedimento operacional."
+    ],
+    "answer": 0,
+    "explanation": "A frase apresenta uma proposição geral que pode ser sustentada por argumentos, característica de tese.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-11",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “Os indicadores melhoraram no trimestre. Ainda assim, a administração decidiu aprofundar o diagnóstico.” A expressão “ainda assim” indica que:",
+    "options": [
+      "a decisão foi tomada apesar da melhora dos indicadores.",
+      "a melhora ocorreu como consequência do diagnóstico.",
+      "o diagnóstico já havia sido concluído.",
+      "os indicadores permaneceram inalterados.",
+      "a administração desistiu de analisar os dados."
+    ],
+    "answer": 0,
+    "explanation": "“Ainda assim” tem valor concessivo/adversativo: a decisão de aprofundar o diagnóstico ocorreu apesar da melhora.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-12",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "“O relatório não apresenta apenas números: contextualiza resultados, identifica tendências e aponta limitações.” A organização do trecho destaca:",
+    "options": [
+      "três funções complementares do relatório.",
+      "uma oposição entre números e resultados.",
+      "uma sequência de causas e consequências inevitáveis.",
+      "uma dúvida sobre a utilidade do relatório.",
+      "uma condição para que existam números."
+    ],
+    "answer": 0,
+    "explanation": "A enumeração apresenta funções adicionais e complementares atribuídas ao relatório.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-13",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Considere: “Quando os dados são comparáveis, a série histórica permite identificar tendências.” Segundo o trecho, a identificação de tendências depende:",
+    "options": [
+      "da comparabilidade dos dados.",
+      "da ausência de série histórica.",
+      "da substituição dos dados por opiniões.",
+      "da divulgação imediata dos resultados.",
+      "da eliminação de qualquer variação."
+    ],
+    "answer": 0,
+    "explanation": "A oração introduzida por “quando” estabelece a condição em que a série histórica permite identificar tendências.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-14",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “A proposta parecia simples. Na prática, exigiu integração entre setores, revisão de rotinas e treinamento.” O segundo período:",
+    "options": [
+      "contrasta a impressão inicial com a complexidade da execução.",
+      "confirma que a proposta não exigia planejamento.",
+      "apresenta a causa da simplicidade da proposta.",
+      "nega que tenha havido mudanças nas rotinas.",
+      "descreve uma etapa anterior à proposta."
+    ],
+    "answer": 0,
+    "explanation": "“Na prática” contrapõe a aparência inicial à realidade mais complexa da implementação.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-analista-15",
+    "role": "analista",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "“O servidor consultou a base normativa antes de responder, pois precisava fundamentar a orientação.” A conjunção “pois” introduz:",
+    "options": [
+      "a justificativa para a consulta realizada.",
+      "uma consequência da resposta.",
+      "uma condição para consultar a base.",
+      "uma oposição à fundamentação.",
+      "uma comparação entre orientações."
+    ],
+    "answer": 0,
+    "explanation": "“Pois” apresenta a razão pela qual o servidor consultou a base normativa.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-01",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “A digitalização reduziu o tempo de análise, mas não eliminou a necessidade de conferência humana.” A ideia central do trecho é que:",
+    "options": [
+      "a tecnologia agiliza o trabalho, sem dispensar a revisão humana.",
+      "a conferência humana se tornou desnecessária.",
+      "a digitalização aumentou o tempo de análise.",
+      "a análise passou a ser exclusivamente automática.",
+      "a tecnologia impede a identificação de erros."
+    ],
+    "answer": 0,
+    "explanation": "A conjunção “mas” introduz ressalva: houve ganho de agilidade, porém a conferência humana permanece necessária.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-02",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Em um relatório lê-se: “Embora a arrecadação tenha crescido, a equipe manteve o plano de revisão dos procedimentos.” É correto concluir que:",
+    "options": [
+      "o crescimento da arrecadação não levou ao abandono da revisão.",
+      "a revisão foi suspensa por falta de arrecadação.",
+      "a arrecadação diminuiu durante o período.",
+      "o plano de revisão dependia exclusivamente da queda da receita.",
+      "a equipe considerou os procedimentos infalíveis."
+    ],
+    "answer": 0,
+    "explanation": "“Embora” expressa concessão. O aumento da arrecadação não impediu a manutenção do plano de revisão.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-03",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “O sistema apresentou instabilidade em dois dias. Por isso, o atendimento foi reorganizado.” A expressão “por isso” estabelece relação de:",
+    "options": [
+      "consequência.",
+      "oposição.",
+      "comparação.",
+      "concessão.",
+      "condição."
+    ],
+    "answer": 0,
+    "explanation": "A reorganização do atendimento é apresentada como consequência da instabilidade do sistema.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-04",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "“A medida foi anunciada como provisória; semanas depois, contudo, tornou-se permanente.” O termo “contudo” sinaliza:",
+    "options": [
+      "contraste entre a expectativa inicial e o resultado posterior.",
+      "explicação da causa da medida.",
+      "adição de uma informação equivalente.",
+      "conclusão lógica sem ressalvas.",
+      "finalidade da medida."
+    ],
+    "answer": 0,
+    "explanation": "“Contudo” é conectivo adversativo e introduz contraste com o caráter inicialmente provisório.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-05",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Considere: “O parecer foi encaminhado à chefia, que solicitou ajustes antes da publicação.” O pronome relativo “que” retoma:",
+    "options": [
+      "a chefia.",
+      "o parecer.",
+      "os ajustes.",
+      "a publicação.",
+      "o encaminhamento."
+    ],
+    "answer": 0,
+    "explanation": "O termo imediatamente retomado pelo pronome relativo é “chefia”, sujeito da oração “solicitou ajustes”.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-06",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “Não basta reunir dados; é preciso interpretá-los à luz do contexto.” O trecho defende que:",
+    "options": [
+      "a coleta de dados deve ser acompanhada de análise contextual.",
+      "a interpretação dispensa a coleta de dados.",
+      "dados isolados sempre revelam toda a realidade.",
+      "o contexto deve ser ignorado para evitar vieses.",
+      "a reunião de dados é inútil em qualquer situação."
+    ],
+    "answer": 0,
+    "explanation": "A estrutura “não basta... é preciso...” distingue coleta e interpretação, defendendo a análise contextual.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-07",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Em “A norma foi alterada. Essa mudança exigiu a atualização dos formulários”, a expressão “essa mudança” funciona como:",
+    "options": [
+      "retomada de uma informação anterior.",
+      "antecipação de uma informação futura.",
+      "introdução de personagem novo.",
+      "marcador de oposição.",
+      "indicação de hipótese."
+    ],
+    "answer": 0,
+    "explanation": "“Essa mudança” resume e retoma o fato anteriormente mencionado: a alteração da norma.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-08",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "“O prazo foi prorrogado, não porque houvesse falha no sistema, mas porque documentos essenciais ainda estavam pendentes.” A frase informa que a prorrogação ocorreu:",
+    "options": [
+      "pela pendência de documentos essenciais.",
+      "por falha no sistema.",
+      "por decisão sem justificativa.",
+      "porque todos os documentos já haviam sido analisados.",
+      "para reduzir a quantidade de documentos."
+    ],
+    "answer": 0,
+    "explanation": "A construção correlativa “não porque..., mas porque...” rejeita a primeira causa e afirma a segunda.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-09",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “A equipe revisou os cálculos antes de divulgar o resultado, a fim de evitar inconsistências.” A expressão “a fim de” indica:",
+    "options": [
+      "finalidade.",
+      "causa passada.",
+      "concessão.",
+      "oposição.",
+      "proporção."
+    ],
+    "answer": 0,
+    "explanation": "A locução “a fim de” introduz o objetivo da revisão: evitar inconsistências.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-10",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Em um texto argumentativo, a afirmação “A transparência fortalece a confiança institucional” funciona principalmente como:",
+    "options": [
+      "uma tese ou ideia defendida.",
+      "um dado estatístico comprovado no próprio trecho.",
+      "uma ordem dirigida ao leitor.",
+      "uma citação normativa literal.",
+      "uma descrição de procedimento operacional."
+    ],
+    "answer": 0,
+    "explanation": "A frase apresenta uma proposição geral que pode ser sustentada por argumentos, característica de tese.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-11",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “Os indicadores melhoraram no trimestre. Ainda assim, a administração decidiu aprofundar o diagnóstico.” A expressão “ainda assim” indica que:",
+    "options": [
+      "a decisão foi tomada apesar da melhora dos indicadores.",
+      "a melhora ocorreu como consequência do diagnóstico.",
+      "o diagnóstico já havia sido concluído.",
+      "os indicadores permaneceram inalterados.",
+      "a administração desistiu de analisar os dados."
+    ],
+    "answer": 0,
+    "explanation": "“Ainda assim” tem valor concessivo/adversativo: a decisão de aprofundar o diagnóstico ocorreu apesar da melhora.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-12",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "“O relatório não apresenta apenas números: contextualiza resultados, identifica tendências e aponta limitações.” A organização do trecho destaca:",
+    "options": [
+      "três funções complementares do relatório.",
+      "uma oposição entre números e resultados.",
+      "uma sequência de causas e consequências inevitáveis.",
+      "uma dúvida sobre a utilidade do relatório.",
+      "uma condição para que existam números."
+    ],
+    "answer": 0,
+    "explanation": "A enumeração apresenta funções adicionais e complementares atribuídas ao relatório.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-13",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Considere: “Quando os dados são comparáveis, a série histórica permite identificar tendências.” Segundo o trecho, a identificação de tendências depende:",
+    "options": [
+      "da comparabilidade dos dados.",
+      "da ausência de série histórica.",
+      "da substituição dos dados por opiniões.",
+      "da divulgação imediata dos resultados.",
+      "da eliminação de qualquer variação."
+    ],
+    "answer": 0,
+    "explanation": "A oração introduzida por “quando” estabelece a condição em que a série histórica permite identificar tendências.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-14",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "Leia: “A proposta parecia simples. Na prática, exigiu integração entre setores, revisão de rotinas e treinamento.” O segundo período:",
+    "options": [
+      "contrasta a impressão inicial com a complexidade da execução.",
+      "confirma que a proposta não exigia planejamento.",
+      "apresenta a causa da simplicidade da proposta.",
+      "nega que tenha havido mudanças nas rotinas.",
+      "descreve uma etapa anterior à proposta."
+    ],
+    "answer": 0,
+    "explanation": "“Na prática” contrapõe a aparência inicial à realidade mais complexa da implementação.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  },
+  {
+    "id": "exp-port-interp-auditor-15",
+    "role": "auditor",
+    "subject": "portugues",
+    "topic": "Compreensão e interpretação de textos de gêneros variados",
+    "statement": "“O servidor consultou a base normativa antes de responder, pois precisava fundamentar a orientação.” A conjunção “pois” introduz:",
+    "options": [
+      "a justificativa para a consulta realizada.",
+      "uma consequência da resposta.",
+      "uma condição para consultar a base.",
+      "uma oposição à fundamentação.",
+      "uma comparação entre orientações."
+    ],
+    "answer": 0,
+    "explanation": "“Pois” apresenta a razão pela qual o servidor consultou a base normativa.",
+    "origin": "Questão autoral · interpretação textual · nível intermediário"
+  }
+]
